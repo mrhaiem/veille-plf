@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat, 1re partie : TVA à 5,5 % pour le neuf Jeanbrun, taxe YouTube durcie, TVA Canal+ préservée",
-  "texte": "Le Sénat a supprimé la hausse de TVA de la télévision payante, durci la fiscalité des plateformes et voté une TVA à 5,5 % pour le neuf acquis en Jeanbrun ; l'examen de la 1re partie se poursuit le 28 novembre (articles 28 à 42 encore en discussion). Le vote sur la 1re partie est attendu avant l'ouverture de la 2e partie le 30 novembre.",
+  "titre": "Sénat, fin de la 1re partie : fraude durcie, rescrit « silence vaut accord » maintenu, carrières et navires verts",
+  "texte": "Le Sénat a achevé dans la nuit du 28 au 29 novembre l'examen des articles de la 1re partie, en durcissant les outils anti-fraude (L. 16 B, amende de 50 000 €) et en conservant l'expérimentation du rescrit tacite. La 2e partie (dépenses et articles non rattachés) s'ouvre le 30 novembre, avant le vote solennel du 9 décembre.",
   "alerte": "Si le Parlement ne s'est pas prononcé le 17 décembre, le Gouvernement pourrait mettre en vigueur le budget par ordonnances, a priori sur la base de son texte initial (dont la reconduction de la surtaxe d'IS, art. 15) : les amendements des députés, tous tombés, n'en feraient pas partie.",
-  "majLe": "2026-11-28T06:34:35Z",
+  "majLe": "2026-11-29T06:34:21Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -32,7 +32,7 @@ window.VEILLE = {
    },
    {
     "date": "20 nov.",
-    "label": "Sénat : séance publique sur la 1re partie (20 – 28/29 nov.)",
+    "label": "Sénat : séance publique sur la 1re partie (20 – 29 nov.)",
     "etat": "encours"
    },
    {
@@ -58,6 +58,139 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "senat-art30-amende-l80r",
+   "num": "Sénat n° 829 rect., 2545",
+   "titre": "Refus de communication (contrôle L. 80 R) : amende portée à 50 000 € par demande",
+   "objet": "L'article 30 du texte initial créait une amende de 10 000 € par demande en cas de refus de communiquer les documents demandés dans le cadre du contrôle de l'article L. 80 R du LPF (institutions financières, prestataires sur crypto-actifs, opérateurs de plateformes). Le Sénat a adopté le 28 novembre deux amendements identiques portant ce montant à 50 000 €.",
+   "pratique": "Les établissements financiers, PSCA et plateformes doivent formaliser leurs circuits de réponse aux demandes de l'administration ; le montant reste à confirmer en CMP.",
+   "statut": "adopte",
+   "articlePLF": "art. 30",
+   "cgi": "LPF art. L. 80 R",
+   "auteurs": "M. Dossus ; M. Barros",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-829.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
+  {
+   "id": "senat-l16b-facilitateurs",
+   "num": "Sénat n° 1575",
+   "titre": "Visites et saisies (L. 16 B) étendues aux fournisseurs de montages frauduleux",
+   "objet": "Adopté le 28 novembre, cet article additionnel complète le I de l'article L. 16 B du LPF pour permettre, sur autorisation du juge, des visites et saisies chez les personnes présumées mettre à la disposition de tiers des instruments de fraude fiscale, sans qu'un client fraudeur soit encore identifié.",
+   "pratique": "Mesure sensible pour les promoteurs et intermédiaires de schémas : elle déplacerait la cible de la procédure du contribuable vers le concepteur. À suivre en CMP, et au regard du contrôle constitutionnel.",
+   "statut": "adopte",
+   "articlePLF": "après art. 30",
+   "cgi": "LPF art. L. 16 B",
+   "auteurs": "Nathalie Goulet",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1575.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
+  {
+   "id": "senat-renseignement-anonymat",
+   "num": "Sénat n° 1570",
+   "titre": "Anonymat des agents du renseignement fiscal dans les procédures et devant le juge",
+   "objet": "Adopté le 28 novembre, l'amendement crée un article dans le LPF (après L. 286 B) garantissant l'anonymat des agents de l'unité de renseignement fiscal créée en 2024, dans les procédures fiscales et devant le juge.",
+   "pratique": "Pourrait limiter l'identification des auteurs de pièces issues du renseignement dans un contentieux ; à surveiller sous l'angle des droits de la défense.",
+   "statut": "adopte",
+   "articlePLF": "après art. 30",
+   "cgi": "LPF art. L. 286 B (nouvel article)",
+   "auteurs": "Nathalie Goulet",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1570.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
+  {
+   "id": "senat-carrieres-foncier",
+   "num": "Sénat n° 1915 rect. bis, 2967 rect. bis (sous-amdt 3161 rect.)",
+   "titre": "Carrières : taxe foncière recadrée après la jurisprudence du Conseil d'État de 2025",
+   "objet": "Le 28 novembre, le Sénat a adopté des amendements réaffirmant la lettre de l'article 1393 du CGI pour les carrières, après une jurisprudence de 2025 du Conseil d'État les ayant traitées comme des locaux industriels ; le sous-amendement n° 3161 rect. prévoit une minoration, par un coefficient fixé par décret, de la surface non utilisable pour l'activité.",
+   "pratique": "Les exploitants de carrières confrontés à des rehaussements de valeur locative devraient suivre le sort de cette mesure en CMP avant de transiger sur leurs contentieux en cours.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26",
+   "cgi": "CGI art. 1381, 1393",
+   "auteurs": "Mme Housseau ; M. Uzenat ; M. Labar (sous-amdt)",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1915.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
+  {
+   "id": "senat-vl-mutation",
+   "num": "Sénat n° 532 rect.",
+   "titre": "Valeurs locatives réévaluées à chaque mutation des locaux",
+   "objet": "Adopté le 28 novembre, cet article additionnel (nouvel article après l'article 1518 ter du CGI) prévoit de réévaluer la valeur locative des locaux lors de chaque mutation, pour la rapprocher des valeurs de marché.",
+   "pratique": "En cas de maintien, l'acquisition d'un local pourrait entraîner une hausse des impôts fonciers à intégrer dans les audits et les prix d'acquisition immobiliers ; texte d'application à attendre.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26",
+   "cgi": "CGI art. 1518 ter (nouvel article)",
+   "auteurs": "M. Delahaye",
+   "groupe": "Union Centriste et Indépendants",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-532.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
+  {
+   "id": "senat-navires-verts",
+   "num": "Sénat n° 2235 rect. bis, 3088",
+   "titre": "Suramortissement « navires verts » (39 decies C) prorogé jusqu'en 2030",
+   "objet": "À l'article 28, le Sénat a adopté le 28 novembre la prorogation jusqu'au 31 décembre 2030 (au lieu de 2027) du suramortissement des équipements permettant aux navires d'utiliser des énergies propres, ainsi qu'un amendement de la commission complétant sa mise en conformité avec le règlement européen « zéro net » (NZIA).",
+   "pratique": "Donne de la visibilité aux armateurs pour des commandes au-delà de 2027 ; prudence jusqu'au texte définitif.",
+   "statut": "adopte",
+   "articlePLF": "art. 28",
+   "cgi": "CGI art. 39 decies C",
+   "auteurs": "Mme Girardin ; Christine Lavarde (commission des finances)",
+   "groupe": "",
+   "gouv": "",
+   "theme": "invest",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2235.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
+  {
+   "id": "senat-rejets-cfe-pt",
+   "num": "Sénat n° 900 rect., 2689 rect., 2690 rect., 2691 rect. bis, 2529",
+   "titre": "Sénat : rejet des allègements de CFE et foncier industriels et de l'opposabilité des documentations prix de transfert",
+   "objet": "Le 28 novembre, le Sénat a rejeté la réduction de moitié de la valeur locative industrielle pour la CFE (n° 900 rect.), les réductions et le lissage sur cinq ans des valeurs locatives des terrains industriels (n° 2689 à 2691), ainsi qu'un amendement rendant la documentation prix de transfert opposable avec une amende plafonnée à 5 % des transactions (n° 2529).",
+   "pratique": "Pas de changement à attendre de ce côté : les méthodes d'évaluation des établissements industriels et les obligations de documentation prix de transfert restent celles du droit en vigueur.",
+   "statut": "rejete",
+   "articlePLF": "après art. 26 et 30",
+   "cgi": "CGI art. 1499, 1467 ; LPF art. L. 13 AA",
+   "auteurs": "Mme Leroy (UDR) ; M. Lozach ; M. Savoldelli (CRCE-K)",
+   "groupe": "",
+   "gouv": "",
+   "theme": "international",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2529.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-11-29T06:34:21Z"
+  },
   {
    "gouv": "",
    "groupe": "",
@@ -1089,7 +1222,7 @@ window.VEILLE = {
    "num": "Art. 29 (texte du Gouvernement)",
    "titre": "Rescrit : le silence de l'administration vaudrait accord (expérimentation)",
    "objet": "Jusqu'au 31 déc. 2028, pour les rescrits L. 80 A des entreprises partenaires et de certaines PME, l'absence de réponse motivée sous trois mois vaudrait acceptation, sauf saisine de la DLF ou du SJCF.",
-   "pratique": "Non examiné à l'Assemblée (texte rejeté) ; à suivre au Sénat. Utile pour sécuriser des opérations dans des délais de deal.",
+   "pratique": "Le 28 novembre, le Sénat a rejeté l'amendement de suppression n° 204 (CRCE-K) : l'expérimentation reste dans le texte du Sénat. Utile pour sécuriser des opérations dans des délais de deal, sous réserve de la CMP.",
    "statut": "attente",
    "articlePLF": "art. 29",
    "cgi": "LPF art. L. 80 A, L. 80 B",
@@ -1097,10 +1230,10 @@ window.VEILLE = {
    "groupe": "",
    "gouv": "",
    "theme": "procedure",
-   "etape": "Texte initial (non examiné à l'AN ; Sénat, commission le 12 nov.)",
-   "date": "2026-10-01",
-   "source": "https://blog.avocats.deloitte.fr/plf-2027-analyse-des-mesures-les-plus-significatives/",
-   "sourceTitre": "Deloitte Société d'Avocats",
+   "etape": "Sénat, séance publique 1re lecture (28 nov.)",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-204.html",
+   "sourceTitre": "Sénat — amendement",
    "ajoute": "2026-11-03T15:20:00Z"
   },
   {
@@ -1108,7 +1241,7 @@ window.VEILLE = {
    "num": "Art. 30 (texte du Gouvernement)",
    "titre": "Cessions de titres de sociétés à prépondérance immobilière : enregistrement de l'acte",
    "objet": "La formalité porterait directement sur l'acte (authentique, contresigné par avocat ou rédigé par un expert-comptable) ; ces cessions sortiraient de la déclaration mensuelle de l'art. 639. Amende de 10 000 € par demande en cas de défaut de communication des tiers ; saisie administrative étendue aux comptes-titres.",
-   "pratique": "Impacte directement la rédaction des actes de cession de SCI / SPI.",
+   "pratique": "Impacte directement la rédaction des actes de cession de SCI / SPI. Le 28 novembre, le Sénat a porté l'amende pour refus de communication de 10 000 € à 50 000 € par demande (n° 829 rect., 2545).",
    "statut": "attente",
    "articlePLF": "art. 30",
    "cgi": "CGI art. 639, 1729 quater (nouveau)",
@@ -1116,8 +1249,8 @@ window.VEILLE = {
    "groupe": "",
    "gouv": "",
    "theme": "enreg",
-   "etape": "Texte initial (non examiné à l'AN ; Sénat, commission le 12 nov.)",
-   "date": "2026-10-01",
+   "etape": "Sénat, séance publique 1re lecture (28 nov.)",
+   "date": "2026-11-28",
    "source": "https://blog.avocats.deloitte.fr/plf-2027-analyse-des-mesures-les-plus-significatives/",
    "sourceTitre": "Deloitte Société d'Avocats",
    "ajoute": "2026-11-03T15:20:00Z"
@@ -1127,7 +1260,7 @@ window.VEILLE = {
    "num": "Art. 31 (texte du Gouvernement)",
    "titre": "Contrôle des comptabilités informatisées : copies et traitements dématérialisés",
    "objet": "Modalités de copie fixées par arrêté ; résultats des traitements communiqués uniquement sous forme dématérialisée, pour les contrôles engagés à compter du 1er janvier 2027.",
-   "pratique": "À intégrer dans la préparation des contrôles L. 47 A et des FEC.",
+   "pratique": "À intégrer dans la préparation des contrôles L. 47 A et des FEC ; le Sénat n'a adopté qu'un amendement rédactionnel de la commission (n° 3097) le 28 novembre.",
    "statut": "attente",
    "articlePLF": "art. 31",
    "cgi": "LPF art. L. 47 A",
@@ -1135,8 +1268,8 @@ window.VEILLE = {
    "groupe": "",
    "gouv": "",
    "theme": "procedure",
-   "etape": "Texte initial (non examiné à l'AN ; Sénat, commission le 12 nov.)",
-   "date": "2026-10-01",
+   "etape": "Sénat, séance publique 1re lecture (28 nov.)",
+   "date": "2026-11-28",
    "source": "https://blog.avocats.deloitte.fr/plf-2027-analyse-des-mesures-les-plus-significatives/",
    "sourceTitre": "Deloitte Société d'Avocats",
    "ajoute": "2026-11-03T15:20:00Z"
@@ -1447,6 +1580,53 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2026-11-29",
+   "titre": "Sénat, fin de la 1re partie : fraude durcie, rescrit maintenu, carrières et navires verts",
+   "intro": "Le Sénat a achevé dans la nuit du 28 au 29 novembre l'examen des articles de la 1re partie (articles 27 à 54) ; la 2e partie s'ouvre le 30 novembre.",
+   "items": [
+    {
+     "phrase": "Fraude : le Sénat permet des visites et saisies L. 16 B chez les personnes présumées fournir des instruments de fraude à des tiers, sans client identifié.",
+     "num": "Sénat n° 1575",
+     "cle": "L. 16 B"
+    },
+    {
+     "phrase": "Article 30 : l'amende pour refus de communication dans le contrôle L. 80 R (banques, crypto-actifs, plateformes) passe de 10 000 € à 50 000 € par demande.",
+     "num": "Sénat n° 829 rect., 2545",
+     "cle": "L. 80 R"
+    },
+    {
+     "phrase": "Rescrit : l'amendement de suppression de l'article 29 a été rejeté, l'expérimentation « silence vaut accord » pour les entreprises partenaires reste dans le texte.",
+     "num": "Sénat n° 204",
+     "cle": "rescrit"
+    },
+    {
+     "phrase": "Carrières : la taxe foncière est recadrée après la jurisprudence de 2025, avec une minoration réglementaire de la surface inexploitable.",
+     "num": "Sénat n° 1915 rect. bis, 3161 rect.",
+     "cle": "carrières"
+    },
+    {
+     "phrase": "Suramortissement « navires verts » (39 decies C) prorogé jusqu'au 31 décembre 2030.",
+     "num": "Sénat n° 2235 rect. bis",
+     "cle": "39 decies C"
+    },
+    {
+     "phrase": "Valeurs locatives : le Sénat vote une réévaluation à chaque mutation, mais rejette les allègements de CFE et de foncier des établissements industriels.",
+     "num": "Sénat n° 532 rect., 900 rect.",
+     "cle": "valeur locative"
+    },
+    {
+     "phrase": "Prix de transfert : rejet de l'amendement rendant la documentation opposable avec une amende plafonnée à 5 % des transactions.",
+     "num": "Sénat n° 2529",
+     "cle": "prix de transfert"
+    },
+    {
+     "phrase": "Vérification : les statuts des 73 fiches de la sélection sont conformes aux bases officielles de l'Assemblée et du Sénat, aucune correction n'a été nécessaire.",
+     "num": "",
+     "cle": "Sénat"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "titre": "Sénat : taxe YouTube durcie, TVA Canal+ préservée, TVA à 5,5 % pour le neuf Jeanbrun",
@@ -2172,6 +2352,124 @@ window.VEILLE = {
   }
  ],
  "actus": [
+  {
+   "id": "2026-11-28-senat-fraude",
+   "date": "2026-11-28",
+   "titre": "Lutte contre la fraude : le Sénat durcit l'article 30 et vise les fournisseurs de montages",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1575.html",
+   "sourceTitre": "Sénat — amendement n° I-1575",
+   "theme": "procedure",
+   "resume": "<p>Le <b>28 novembre<\/b>, le Sénat a examiné les articles 29 à 31 du PLF 2027, consacrés aux procédures fiscales. Il a rejeté l'amendement de suppression de l'article 29 (<span class=\"ref\">Sénat n° 204<\/span>), qui instaure à titre expérimental jusqu'à fin 2028 un rescrit « silence vaut accord » pour les entreprises en partenariat fiscal.<\/p><p>À l'article 30, deux amendements identiques (<span class=\"ref\">Sénat n° 829 rect.<\/span> et <span class=\"ref\">n° 2545<\/span>) portent de <b>10 000 € à 50 000 € par demande<\/b> l'amende créée pour refus de communication dans le cadre du contrôle de l'article L. 80 R du LPF, qui vise institutions financières, prestataires sur crypto-actifs et plateformes.<\/p><p>Après l'article 30, le Sénat a adopté deux amendements de Nathalie Goulet : l'un étend les <b>visites et saisies de l'article L. 16 B<\/b> aux personnes présumées fournir à des tiers des instruments de fraude (<span class=\"ref\">Sénat n° 1575<\/span>), l'autre protège l'anonymat des agents du renseignement fiscal (<span class=\"ref\">Sénat n° 1570<\/span>). Il a en revanche rejeté l'opposabilité des documentations prix de transfert (<span class=\"ref\">Sénat n° 2529<\/span>).<\/p>",
+   "refs": [
+    "art. 29 PLF 2027",
+    "art. 30 PLF 2027",
+    "LPF art. L. 16 B",
+    "LPF art. L. 80 R"
+   ],
+   "retenir": "Les intermédiaires qui conçoivent ou commercialisent des schémas fiscaux pourraient faire l'objet de visites domiciliaires sans client fraudeur identifié : un risque nouveau à intégrer dans la conformité des cabinets.",
+   "amdts": [
+    "1575",
+    "829",
+    "2545",
+    "1570",
+    "art. 29"
+   ],
+   "cards": [
+    {
+     "q": "Que change l'amendement n° 1575 sur l'article L. 16 B ?",
+     "a": "<p>Aujourd'hui, la procédure de visite et de saisie suppose des présomptions de fraude visant un contribuable déterminé. L'amendement permettrait, sur autorisation du juge, d'intervenir chez la personne présumée mettre des instruments de fraude à la disposition de tiers, avant même l'identification de ses clients.<\/p>"
+    },
+    {
+     "q": "Quel est le sort du rescrit « silence vaut accord » ?",
+     "a": "<p>L'article 29 prévoit qu'à défaut de réponse motivée dans les trois mois, la demande de rescrit d'une entreprise partenaire serait réputée acceptée. Le Sénat a rejeté l'amendement de suppression du groupe CRCE-K : le dispositif expérimental reste dans le texte transmis à la CMP.<\/p>"
+    },
+    {
+     "q": "Qui est concerné par l'amende de 50 000 € ?",
+     "a": "<p>Les entités soumises au contrôle de l'article L. 80 R du LPF : institutions financières, prestataires de services sur crypto-actifs et opérateurs de plateformes. L'amende sanctionnerait chaque demande restée sans réponse, ce qui peut vite représenter des montants significatifs.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "À quel montant le Sénat a-t-il porté l'amende par demande prévue à l'article 30 ?",
+     "o": [
+      "10 000 €",
+      "50 000 €",
+      "150 000 €",
+      "100 000 €"
+     ],
+     "c": 1,
+     "e": "Les amendements identiques n° 829 rect. et 2545 remplacent 10 000 € par 50 000 €."
+    },
+    {
+     "q": "Quel amendement relatif aux prix de transfert le Sénat a-t-il rejeté le 28 novembre ?",
+     "o": [
+      "Une hausse du plafond de l'amende prévue à l'article L. 13 AA du LPF",
+      "Une documentation allégée pour les PME",
+      "L'opposabilité de la documentation à l'entreprise qui la produit",
+      "Une suppression du rescrit prix de transfert"
+     ],
+     "c": 2,
+     "e": "L'amendement n° 2529 (CRCE-K) rendait la documentation opposable, avec une amende plafonnée à 5 % des transactions ; il a été rejeté."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-senat-fiscalite-locale",
+   "date": "2026-11-28",
+   "titre": "Fiscalité locale des entreprises : carrières, valeurs locatives et navires verts au Sénat",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-3161.html",
+   "sourceTitre": "Sénat — sous-amendement n° I-3161",
+   "theme": "autre",
+   "resume": "<p>Le <b>28 novembre<\/b>, en fin d'examen des articles additionnels après l'article 26, le Sénat a adopté plusieurs mesures touchant la fiscalité locale des entreprises. Les amendements <span class=\"ref\">Sénat n° 1915 rect. bis<\/span> et <span class=\"ref\">n° 2967 rect. bis<\/span>, modifiés par le sous-amendement <span class=\"ref\">n° 3161 rect.<\/span>, recadrent l'imposition foncière des <b>carrières<\/b> après une jurisprudence de 2025 du Conseil d'État : la surface non utilisable pour l'activité serait minorée par un coefficient fixé par décret.<\/p><p>Le Sénat a aussi voté la <b>réévaluation des valeurs locatives à chaque mutation<\/b> (<span class=\"ref\">Sénat n° 532 rect.<\/span>). Il a en revanche rejeté la réduction de moitié de la valeur locative industrielle pour la CFE et le lissage des rehaussements de valeurs locatives industrielles.<\/p><p>À l'article 28, le suramortissement « navires verts » de l'article 39 decies C est prorogé jusqu'en <b>2030<\/b> (<span class=\"ref\">Sénat n° 2235 rect. bis<\/span>). Le même jour, le Sénat a supprimé l'article 35 sur le FCTVA.<\/p>",
+   "refs": [
+    "CGI art. 1381",
+    "CGI art. 1393",
+    "CGI art. 39 decies C",
+    "art. 28 PLF 2027"
+   ],
+   "retenir": "Les industriels et exploitants de carrières en contentieux de valeur locative doivent suivre la CMP : le recadrage voté pour les carrières ne vaut pas pour les autres établissements industriels.",
+   "amdts": [
+    "1915",
+    "3161",
+    "532",
+    "2235",
+    "900"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi le Sénat légifère-t-il sur les carrières ?",
+     "a": "<p>Selon les exposés des amendements, une jurisprudence du Conseil d'État de 2025 a conduit à évaluer les carrières comme des locaux industriels, y compris pour leurs surfaces non exploitées, provoquant d'importants rehaussements. Le texte voté minorerait la surface inutilisable par un coefficient réglementaire.<\/p>"
+    },
+    {
+     "q": "Quelle est la portée de la réévaluation à chaque mutation ?",
+     "a": "<p>L'amendement n° 532 rect. prévoit de mettre à jour la valeur locative d'un local lors de sa cession, pour la rapprocher du marché, de façon progressive. Pour l'acquéreur, cela pourrait signifier une hausse des impôts fonciers postérieure à l'opération.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Jusqu'à quelle date le Sénat a-t-il prorogé le suramortissement « navires verts » ?",
+     "o": [
+      "31 décembre 2028",
+      "31 décembre 2027",
+      "31 décembre 2032",
+      "31 décembre 2030"
+     ],
+     "c": 3,
+     "e": "L'amendement n° 2235 rect. bis remplace l'année 2027 par 2030 à l'article 39 decies C."
+    },
+    {
+     "q": "Comment la surface non exploitable d'une carrière serait-elle traitée selon le sous-amendement n° 3161 rect. ?",
+     "o": [
+      "Exonérée de toute taxe foncière",
+      "Minorée par un coefficient fixé par décret",
+      "Évaluée selon la méthode comptable des établissements industriels",
+      "Imposée à la CFE uniquement"
+     ],
+     "c": 1,
+     "e": "Le sous-amendement prévoit une minoration par un coefficient prévu par décret."
+    }
+   ]
+  },
   {
    "id": "2026-11-26-senat-plateformes",
    "date": "2026-11-26",
