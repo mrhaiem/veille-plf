@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat, fin de la 1re partie : fraude durcie, rescrit « silence vaut accord » maintenu, carrières et navires verts",
-  "texte": "Le Sénat a achevé dans la nuit du 28 au 29 novembre l'examen des articles de la 1re partie, en durcissant les outils anti-fraude (L. 16 B, amende de 50 000 €) et en conservant l'expérimentation du rescrit tacite. La 2e partie (dépenses et articles non rattachés) s'ouvre le 30 novembre, avant le vote solennel du 9 décembre.",
-  "alerte": "Si le Parlement ne s'est pas prononcé le 17 décembre, le Gouvernement pourrait mettre en vigueur le budget par ordonnances, a priori sur la base de son texte initial (dont la reconduction de la surtaxe d'IS, art. 15) : les amendements des députés, tous tombés, n'en feraient pas partie.",
-  "majLe": "2026-11-29T06:34:21Z",
+  "titre": "Sénat : partie « recettes » adoptée par 194 voix contre 119, place aux dépenses",
+  "texte": "Le Sénat a adopté le 29 novembre la première partie du PLF 2027, évitant le rejet définitif du texte et ouvrant l'examen des dépenses le 30 novembre. Le vote sur l'ensemble est prévu le 9 décembre, avant une CMP et l'échéance du 17 décembre.",
+  "alerte": "Une semaine de tractations s'ouvre pour le Premier ministre : à défaut d'accord, un 49.3 ou des ordonnances (après le 17 décembre) pourraient s'écarter du texte voté par le Sénat, y compris sur les mesures entreprises.",
+  "majLe": "2026-11-30T06:34:23Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -33,12 +33,17 @@ window.VEILLE = {
    {
     "date": "20 nov.",
     "label": "Sénat : séance publique sur la 1re partie (20 – 29 nov.)",
-    "etat": "encours"
+    "etat": "fait"
+   },
+   {
+    "date": "29 nov.",
+    "label": "Sénat : 1re partie adoptée (194 – 119)",
+    "etat": "fait"
    },
    {
     "date": "30 nov.",
     "label": "Sénat : séance publique sur la 2e partie (30 nov. – 9 déc.)",
-    "etat": ""
+    "etat": "encours"
    },
    {
     "date": "9 déc.",
@@ -58,6 +63,82 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "senat-aide-juridique",
+   "num": "Sénat n° 41, 3123 rect. ter (sous-amdt), 3168 (sous-amdt)",
+   "titre": "Contribution pour l'aide juridique étendue aux recours devant le juge administratif",
+   "objet": "À l'article 27, le Sénat a adopté le 28 novembre l'amendement de la commission des finances qui applique aux instances introduites devant les juridictions administratives la contribution pour l'aide juridique (CGI, art. 1635 bis Q) rétablie par la loi de finances pour 2026, qui les avait exclues. Le sous-amendement n° 3123 rect. ter module le montant selon la juridiction saisie (selon son exposé, 50 € devant les tribunaux et cours administratives d'appel, 100 € devant le Conseil d'État).",
+   "pratique": "Les recours contentieux d'assiette ou de recouvrement portés devant le tribunal administratif pourraient donner lieu au paiement de cette contribution : à anticiper dans les budgets de contentieux, sous réserve de la CMP et des exonérations prévues par le texte définitif.",
+   "statut": "adopte",
+   "articlePLF": "art. 27",
+   "cgi": "CGI, art. 1635 bis Q",
+   "auteurs": "Christine Lavarde (rapporteure générale) ; sous-amendement d'Antoine Lefèvre",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-41.html",
+   "sourceTitre": "Sénat — amendement n° I-41",
+   "ajoute": "2026-11-30T06:34:23Z"
+  },
+  {
+   "id": "senat-accise-controle",
+   "num": "Sénat n° 2772 rect., 92 rect.",
+   "titre": "Accise sur les énergies : transition d'un an pour les contrôles douaniers",
+   "objet": "Après l'article 30, le Sénat a adopté le 28 novembre un amendement du Gouvernement et un amendement de Stéphane Fouassin qui accompagnent l'unification, au 1er janvier 2027, des règles de gestion, de contrôle et de contentieux de l'accise sur les énergies liée au transfert de missions de la DGDDI vers la DGFiP. L'amendement n° 92 rect. maintient jusqu'au 31 décembre 2027 l'application du code des douanes aux contrôles réalisés par les douanes, hors charbons, gaz naturels et électricité.",
+   "pratique": "Pour les entreprises redevables de l'accise sur les produits pétroliers, la procédure applicable à un contrôle mené en 2027 dépendrait de son objet et de l'administration qui le conduit : vérifier le fondement procédural de chaque avis, sous réserve du texte définitif.",
+   "statut": "adopte",
+   "articlePLF": "après l'art. 30",
+   "cgi": "CIBS, art. L. 312-51 s.",
+   "auteurs": "Le Gouvernement ; Stéphane Fouassin",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-92.html",
+   "sourceTitre": "Sénat — amendement n° I-92",
+   "ajoute": "2026-11-30T06:34:23Z"
+  },
+  {
+   "id": "senat-frr-drom",
+   "num": "Sénat n° 1254",
+   "titre": "Zone France ruralités revitalisation étendue aux communes rurales des DROM",
+   "objet": "Le 28 novembre, le Sénat a adopté un amendement de Victorin Lurel (SER) qui modifie l'article 44 quindecies A du CGI pour étendre le zonage France ruralités revitalisation, aujourd'hui réservé aux communes de Guyane et des Hauts de La Réunion, à toutes les communes des DROM comprises dans la zone spéciale d'action rurale.",
+   "pratique": "Les petites entreprises qui s'installent dans ces communes ultramarines pourraient bénéficier de l'exonération temporaire d'impôt sur les bénéfices du régime FRR ; à vérifier au regard du zonage par décret et du texte issu de la CMP.",
+   "statut": "adopte",
+   "articlePLF": "après l'art. 26",
+   "cgi": "CGI, art. 44 quindecies A",
+   "auteurs": "Victorin Lurel",
+   "groupe": "SER (Sénat)",
+   "gouv": "",
+   "theme": "is",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1254.html",
+   "sourceTitre": "Sénat — amendement n° I-1254",
+   "ajoute": "2026-11-30T06:34:23Z"
+  },
+  {
+   "id": "senat-rejets-fraude-tva",
+   "num": "Sénat n° 1892, 1746 rect., 1319",
+   "titre": "Sénat : rejet de la TVA solidaire des entrepôts, de l'encadrement du « name and shame » et de l'agrément CumCum",
+   "objet": "Le 28 novembre, le Sénat a rejeté trois amendements sur la fraude : la mise à la charge des entrepôts participant sciemment à un circuit frauduleux de la TVA après alerte de l'administration (n° 1892), le report de la publication des manœuvres frauduleuses au caractère définitif de la sanction avec droit de réponse (n° 1746 rect.) et un agrément préalable des intermédiaires pratiquant l'exonération immédiate de retenue à la source sur dividendes (n° 1319).",
+   "pratique": "Le texte transmis à la CMP ne comporte pas ces garde-fous ni ces durcissements : la publication des sanctions resterait possible avant qu'elles soient définitives, point de vigilance réputationnel pour les entreprises contrôlées.",
+   "statut": "rejete",
+   "articlePLF": "art. 30 et après l'art. 30",
+   "cgi": "LPF ; CIBS, art. L. 217-8 ; CGI, art. 119 bis A",
+   "auteurs": "Marie-Claire Callet ; Audrey Bélim ; Florence Blatrix Contat",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-28",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1746.html",
+   "sourceTitre": "Sénat — amendement n° I-1746",
+   "ajoute": "2026-11-30T06:34:23Z"
+  },
   {
    "id": "senat-art30-amende-l80r",
    "num": "Sénat n° 829 rect., 2545",
@@ -1581,6 +1662,43 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-11-30",
+   "titre": "Sénat : la partie « recettes » adoptée (194 – 119), les dépenses s'ouvrent",
+   "intro": "Le Sénat a adopté le 29 novembre la première partie du PLF 2027 par 194 voix contre 119 ; l'examen de la seconde partie commence le 30 novembre, avant le vote sur l'ensemble du 9 décembre.",
+   "items": [
+    {
+     "phrase": "Vote clé : en adoptant la partie recettes, le Sénat évite le rejet définitif du texte, qui devient la base de la future CMP (surtaxe d'IS reconduite, pacte Papin, anti-fraude).",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Contentieux : la contribution pour l'aide juridique s'appliquerait aussi aux recours devant le juge administratif, montant modulé selon la juridiction.",
+     "num": "Sénat n° 41, 3123 rect. ter",
+     "cle": "1635 bis Q"
+    },
+    {
+     "phrase": "Accise sur les énergies : les contrôles douaniers resteraient régis par le code des douanes jusqu'à fin 2027 pendant le transfert vers la DGFiP.",
+     "num": "Sénat n° 92 rect., 2772 rect.",
+     "cle": "accise"
+    },
+    {
+     "phrase": "Zone France ruralités revitalisation (44 quindecies A) étendue à toutes les communes rurales des DROM.",
+     "num": "Sénat n° 1254",
+     "cle": "44 quindecies A"
+    },
+    {
+     "phrase": "Rejets : pas d'encadrement de la publication des sanctions pour fraude avant qu'elles soient définitives, ni de TVA solidaire des entrepôts, ni d'agrément « CumCum » des intermédiaires.",
+     "num": "Sénat n° 1746 rect., 1892, 1319",
+     "cle": "1746"
+    },
+    {
+     "phrase": "Vérification : les statuts des 80 fiches de la sélection sont conformes aux bases de l'Assemblée et du Sénat ; seule précision, une partie des rejets QPFC et CIR date du 25 et non du 26 novembre.",
+     "num": "Sénat n° 1242, 1244, 2442",
+     "cle": "QPFC"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "titre": "Sénat, fin de la 1re partie : fraude durcie, rescrit maintenu, carrières et navires verts",
    "intro": "Le Sénat a achevé dans la nuit du 28 au 29 novembre l'examen des articles de la 1re partie (articles 27 à 54) ; la 2e partie s'ouvre le 30 novembre.",
@@ -2352,6 +2470,65 @@ window.VEILLE = {
   }
  ],
  "actus": [
+  {
+   "id": "2026-11-29-senat-recettes",
+   "date": "2026-11-29",
+   "titre": "Le Sénat adopte la partie « recettes » du budget 2027 par 194 voix contre 119",
+   "source": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834",
+   "sourceTitre": "Ouest-France",
+   "theme": "autre",
+   "resume": "<p>Le <b>dimanche 29 novembre<\/b>, le Sénat a adopté la première partie du PLF 2027 par <b>194 voix contre 119<\/b>, le groupe socialiste votant contre. Un rejet aurait entraîné l'abandon définitif du texte, déjà rejeté à l'unanimité par l'Assemblée nationale le 4 novembre.<\/p><p>Les sénateurs ont réécrit la copie du Gouvernement : contribution des collectivités allégée d'<b>un milliard d'euros<\/b>, écrêtement de la TVA transférée limité à 2027 (<span class=\"ref\">Sénat n° 47<\/span>), plafonnement plus strict de l'abattement sur les pensions. Côté entreprises, la reconduction de la surtaxe d'IS, le pacte Papin et le durcissement anti-fraude des articles 29 à 31 figurent dans le texte voté.<\/p><p>Ce vote ouvre l'examen de la partie « dépenses ». Le vote sur l'ensemble est prévu le <b>9 décembre<\/b>, ce qui laisse huit jours avant l'échéance du <b>17 décembre<\/b>. Le ministre des Comptes publics David Amiel a salué des mesures « courageuses » tout en admettant des hypothèses économiques déjà dépassées ; une semaine de tractations s'ouvre pour le Premier ministre, et le recours au 49.3 ou aux ordonnances est évoqué.<\/p>",
+   "refs": [
+    "LOLF, art. 42",
+    "Constitution, art. 47",
+    "Constitution, art. 49.3"
+   ],
+   "retenir": "Le texte du Sénat devient la base de la CMP : les mesures entreprises qu'il contient, dont la surtaxe d'IS reconduite, sont désormais les plus probables pour 2027.",
+   "amdts": [
+    "surtaxe",
+    "Papin",
+    "L. 16 B",
+    "47"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi le vote du 29 novembre était-il décisif ?",
+     "a": "<p>L'Assemblée ayant rejeté la première partie le 4 novembre, le texte transmis au Sénat était celui du Gouvernement. Un second rejet aurait mis fin à la navette ; l'adoption permet d'examiner les dépenses, la LOLF interdisant d'en débattre avant le vote des recettes.<\/p>"
+    },
+    {
+     "q": "Quel est le calendrier jusqu'au 17 décembre ?",
+     "a": "<p>La seconde partie est examinée à partir du 30 novembre, avant un vote sur l'ensemble le 9 décembre. Viendrait ensuite une commission mixte paritaire. Faute de décision du Parlement au terme du délai de 70 jours, le Gouvernement pourrait recourir aux ordonnances.<\/p>"
+    },
+    {
+     "q": "Quelles conséquences pour les dossiers d'entreprise ?",
+     "a": "<p>Les mesures votées par le Sénat ne sont pas définitives : la CMP, un éventuel 49.3 ou des ordonnances peuvent les modifier. Il reste prudent de ne pas engager d'opérations reposant uniquement sur les nouvelles règles avant la publication de la loi.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Par quel score le Sénat a-t-il adopté la première partie du PLF 2027 ?",
+     "o": [
+      "201 voix contre 124",
+      "458 voix contre 0",
+      "194 voix contre 119",
+      "180 voix contre 140"
+     ],
+     "c": 2,
+     "e": "Le Sénat a adopté la partie recettes le 29 novembre par 194 voix contre 119."
+    },
+    {
+     "q": "Quelle date est prévue pour le vote du Sénat sur l'ensemble du texte ?",
+     "o": [
+      "Le 9 décembre",
+      "Le 4 novembre",
+      "Le 17 décembre",
+      "Le 1er décembre"
+     ],
+     "c": 0,
+     "e": "Le vote sur l'ensemble est prévu le 9 décembre, avant l'échéance du 17 décembre."
+    }
+   ]
+  },
   {
    "id": "2026-11-28-senat-fraude",
    "date": "2026-11-28",
