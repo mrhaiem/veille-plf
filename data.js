@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : partie « recettes » adoptée par 194 voix contre 119, place aux dépenses",
-  "texte": "Le Sénat a adopté le 29 novembre la première partie du PLF 2027, évitant le rejet définitif du texte et ouvrant l'examen des dépenses le 30 novembre. Le vote sur l'ensemble est prévu le 9 décembre, avant une CMP et l'échéance du 17 décembre.",
-  "alerte": "Une semaine de tractations s'ouvre pour le Premier ministre : à défaut d'accord, un 49.3 ou des ordonnances (après le 17 décembre) pourraient s'écarter du texte voté par le Sénat, y compris sur les mesures entreprises.",
-  "majLe": "2026-11-30T06:34:23Z",
+  "titre": "Sénat : examen des dépenses jusqu'au 9 décembre, consultations à Matignon",
+  "texte": "Après l'adoption de la partie recettes le 29 novembre, le Sénat examine les crédits du PLF 2027 jusqu'au vote sur l'ensemble du 9 décembre. Le Premier ministre consulte les groupes à Matignon jusqu'au 3 décembre pour bâtir un compromis sous un plafond de déficit de 5 %.",
+  "alerte": "Sans majorité à l'Assemblée, l'exécutif évalue un recours au 49.3 ou, après le 17 décembre, une ordonnance reprenant le projet initial : les mesures entreprises votées par le Sénat ne sont pas acquises.",
+  "majLe": "2026-12-01T06:33:35Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -42,7 +42,7 @@ window.VEILLE = {
    },
    {
     "date": "30 nov.",
-    "label": "Sénat : séance publique sur la 2e partie (30 nov. – 9 déc.)",
+    "label": "Sénat : 2e partie en séance (30 nov. – 9 déc.) ; consultations à Matignon (30 nov. – 3 déc.)",
     "etat": "encours"
    },
    {
@@ -63,6 +63,25 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "senat-abattage-sanitaire",
+   "num": "Sénat n° 2373 rect.",
+   "titre": "Abattages sanitaires : la vente des animaux abattus alignée sur les indemnités (75-0 A)",
+   "objet": "Le Sénat a adopté un article additionnel modifiant le b du 2 de l'article 75-0 A du CGI : le produit de la vente d'animaux abattus pour raisons sanitaires, lorsqu'ils restent propres à la consommation, suivrait le même traitement que les indemnités d'abattage, afin d'éviter une concentration de l'imposition sur l'année de la crise.",
+   "pratique": "Pour les exploitants et sociétés agricoles touchés par une crise sanitaire, l'étalement ouvert aux indemnités pourrait s'étendre aux recettes de vente des animaux abattus ; à confirmer dans le texte issu de la CMP avant d'en tenir compte.",
+   "statut": "adopte",
+   "articlePLF": "après art. 13",
+   "cgi": "CGI, art. 75-0 A",
+   "auteurs": "M. Lahellec",
+   "groupe": "CRCE - Kanaky",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Sénat, séance publique 1re lecture",
+   "date": "2026-11-30",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2373.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-01T06:33:35Z"
+  },
   {
    "id": "senat-aide-juridique",
    "num": "Sénat n° 41, 3123 rect. ter (sous-amdt), 3168 (sous-amdt)",
@@ -1662,6 +1681,38 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-01",
+   "titre": "Sénat : examen des dépenses, consultations à Matignon",
+   "intro": "Le Sénat examine depuis le 30 novembre la seconde partie du PLF 2027 (vote sur l'ensemble le 9 décembre), pendant que le Premier ministre consulte les groupes jusqu'au 3 décembre.",
+   "items": [
+    {
+     "phrase": "Navette : Sébastien Lecornu reçoit les groupes à Matignon du 30 novembre au 3 décembre, avec un plafond de déficit de 5 % et le 49.3 en toile de fond ; aucun des cinq thèmes de compromis ne touche la fiscalité des entreprises.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Agriculture : le Sénat aligne le traitement de la vente des animaux abattus pour raisons sanitaires sur celui des indemnités d'abattage (75-0 A), ce qui éviterait de concentrer l'imposition sur l'année de la crise.",
+     "num": "Sénat n° 2373 rect.",
+     "cle": "75-0 A"
+    },
+    {
+     "phrase": "Seconde délibération du 29 novembre : seuls des ajustements sans portée pour les entreprises (demi-part, IJ des ALD, TGAP déchets, équilibre) ; les mesures entreprises du texte sénatorial sont inchangées.",
+     "num": "",
+     "cle": "Papin"
+    },
+    {
+     "phrase": "Seconde partie : les articles fiscaux non rattachés (art. 59 et suivants) ne sont pas encore discutés ; aucun sort n'est publié à ce jour sur ces amendements.",
+     "num": "",
+     "cle": "CIR"
+    },
+    {
+     "phrase": "Vérification : les statuts de la sélection sont conformes aux bases de l'Assemblée et du Sénat ; la base de l'Assemblée n'a plus évolué depuis le rejet du 4 novembre.",
+     "num": "",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "titre": "Sénat : la partie « recettes » adoptée (194 – 119), les dépenses s'ouvrent",
    "intro": "Le Sénat a adopté le 29 novembre la première partie du PLF 2027 par 194 voix contre 119 ; l'examen de la seconde partie commence le 30 novembre, avant le vote sur l'ensemble du 9 décembre.",
@@ -2470,6 +2521,62 @@ window.VEILLE = {
   }
  ],
  "actus": [
+  {
+   "id": "2026-11-30-consultations-matignon",
+   "date": "2026-11-30",
+   "titre": "Budget 2027 : Sébastien Lecornu ouvre une semaine de consultations pour éviter le passage en force",
+   "source": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter",
+   "sourceTitre": "LCP",
+   "theme": "autre",
+   "resume": "<p>Depuis le <b>lundi 30 novembre<\/b> et jusqu'à jeudi, le Premier ministre reçoit à Matignon les groupes parlementaires sur les budgets de l'État et de la Sécurité sociale pour 2027 : les socialistes d'abord, puis communistes et RN mardi, écologistes et bloc central mercredi. La France insoumise a fait savoir qu'elle n'avait rien à négocier.<\/p><p>Ces rencontres prolongent la lettre adressée le <b>23 novembre<\/b> aux parlementaires, qui proposait cinq thèmes de compromis (agriculture, lycéens et étudiants, pouvoir d'achat, collectivités, logement) sous une condition : un déficit public ne dépassant pas <b>5 % du PIB<\/b> en 2027. Au Sénat, des élus de la majorité comme de l'opposition ont jugé le courrier peu crédible ou trop sectoriel.<\/p><p>L'enjeu est le recours à l'<span class=\"ref\">article 49.3<\/span> : faute de majorité à l'Assemblée, l'exécutif mesure le risque de censure. Le Sénat poursuit l'examen des dépenses jusqu'au vote du <b>9 décembre<\/b>, avant une CMP et l'échéance du <b>17 décembre<\/b>, au-delà de laquelle une ordonnance reprenant le projet initial reste évoquée.<\/p>",
+   "refs": [
+    "Constitution, art. 47",
+    "Constitution, art. 49.3"
+   ],
+   "retenir": "Aucun des cinq thèmes de compromis ne vise la fiscalité des entreprises : les mesures entreprises du texte du Sénat restent le point de départ, mais un 49.3 ou une ordonnance pourrait les remodeler.",
+   "amdts": [
+    "surtaxe",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "Quels sont les cinq thèmes de compromis proposés par le Premier ministre ?",
+     "a": "<p>La lettre du 23 novembre cite l'agriculture, les lycéens et étudiants, le pouvoir d'achat, les collectivités territoriales et le logement. Elle fixe un plafond de déficit de 5 % du PIB pour 2027, ce qui limite le coût des concessions possibles.<\/p>"
+    },
+    {
+     "q": "Pourquoi ces consultations intéressent-elles le conseil aux entreprises ?",
+     "a": "<p>Si un accord se dessine, le texte final pourrait être adopté par 49.3 sur la base d'un compromis négocié ; à défaut, une ordonnance pourrait reprendre le projet initial. Dans les deux cas, des mesures votées par le Sénat (surtaxe d'IS, pacte Papin, apport-cession) pourraient être modifiées.<\/p>"
+    },
+    {
+     "q": "Quelle est la position des groupes à ce stade ?",
+     "a": "<p>Selon LCP, le RN votera contre le budget en cas de vote sans annoncer de censure systématique en cas de 49.3, tandis que La France insoumise refuse de négocier. Les socialistes, reçus en premier, conditionnent leur attitude à des modifications du texte.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel plafond de déficit le Premier ministre pose-t-il comme condition d'un compromis ?",
+     "o": [
+      "4,5 % du PIB",
+      "5,4 % du PIB",
+      "5 % du PIB",
+      "5,1 % du PIB"
+     ],
+     "c": 2,
+     "e": "La lettre du 23 novembre fixe un déficit public ne dépassant pas 5 % du PIB en 2027."
+    },
+    {
+     "q": "Quel groupe a refusé de participer aux consultations de Matignon ?",
+     "o": [
+      "La France insoumise",
+      "Le groupe socialiste",
+      "Le Rassemblement national",
+      "Les écologistes"
+     ],
+     "c": 0,
+     "e": "La France insoumise a indiqué n'avoir rien à négocier avec l'exécutif ; les autres groupes sont reçus du lundi au mercredi."
+    }
+   ]
+  },
   {
    "id": "2026-11-29-senat-recettes",
    "date": "2026-11-29",
