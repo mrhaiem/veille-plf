@@ -2600,7 +2600,7 @@ window.VEILLE = {
    "cards": [
     {
      "q": "Pourquoi le vote du 29 novembre était-il décisif ?",
-     "a": "<p>L'Assemblée ayant rejeté la première partie le 4 novembre, le texte transmis au Sénat était celui du Gouvernement. Un second rejet aurait mis fin à la navette ; l'adoption permet d'examiner les dépenses, la LOLF interdisant d'en débattre avant le vote des recettes.<\/p>"
+     "a": "<p>L'Assemblée ayant rejeté la première partie le 4 novembre, le texte transmis au Sénat était celui du Gouvernement. Un rejet n'aurait pas arrêté la navette (CMP puis, en cas d'échec, nouvelle lecture et dernier mot de l'Assemblée), mais il aurait valu rejet de l'ensemble du projet par le Sénat, sans examen des dépenses ni version sénatoriale du texte : la LOLF interdit de débattre de la seconde partie avant l'adoption de la première.<\/p>"
     },
     {
      "q": "Quel est le calendrier jusqu'au 17 décembre ?",
