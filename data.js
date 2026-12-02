@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : examen des dépenses jusqu'au 9 décembre, consultations à Matignon",
-  "texte": "Après l'adoption de la partie recettes le 29 novembre, le Sénat examine les crédits du PLF 2027 jusqu'au vote sur l'ensemble du 9 décembre. Le Premier ministre consulte les groupes à Matignon jusqu'au 3 décembre pour bâtir un compromis sous un plafond de déficit de 5 %.",
-  "alerte": "Sans majorité à l'Assemblée, l'exécutif évalue un recours au 49.3 ou, après le 17 décembre, une ordonnance reprenant le projet initial : les mesures entreprises votées par le Sénat ne sont pas acquises.",
-  "majLe": "2026-12-01T06:33:35Z",
+  "titre": "Sénat : examen des dépenses jusqu'au 9 décembre ; Matignon prépare un 49.3",
+  "texte": "Le Sénat examine les crédits du PLF 2027 jusqu'au vote sur l'ensemble du 9 décembre. Sébastien Lecornu vise une adoption avant Noël, évoque le 49.3 au Conseil des ministres du 2 décembre et a fait préparer une loi spéciale par le Conseil d'État.",
+  "alerte": "Trois issues restent possibles (49.3 sur un compromis, ordonnance après le 17 décembre, loi spéciale) : les mesures entreprises votées par le Sénat ne sont pas acquises, et une loi spéciale n'en appliquerait aucune au 1er janvier.",
+  "majLe": "2026-12-02T06:32:51Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -43,6 +43,11 @@ window.VEILLE = {
    {
     "date": "30 nov.",
     "label": "Sénat : 2e partie en séance (30 nov. – 9 déc.) ; consultations à Matignon (30 nov. – 3 déc.)",
+    "etat": "encours"
+   },
+   {
+    "date": "2 déc.",
+    "label": "Conseil des ministres : recours au 49.3 évoqué ; loi spéciale préparée",
     "etat": "encours"
    },
    {
@@ -1681,6 +1686,38 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-02",
+   "titre": "Lecornu vise une adoption avant Noël, le 49.3 en Conseil des ministres",
+   "intro": "Le Sénat poursuit l'examen des crédits du PLF 2027 jusqu'au vote du 9 décembre, tandis que le Premier ministre prépare un 49.3 et une loi spéciale de secours.",
+   "items": [
+    {
+     "phrase": "Navette : Sébastien Lecornu veut un budget adopté avant Noël, n'exclut plus le 49.3 (évoqué au Conseil des ministres du 2 décembre) et a saisi le Conseil d'État d'une loi spéciale qui ne porterait aucune mesure fiscale nouvelle.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Matignon : les socialistes ressortent sans engagement du premier round et réclament plus de justice fiscale, ce qui pourrait peser sur la surtaxe d'IS et la taxation des holdings dans un compromis.",
+     "num": "",
+     "cle": "holding"
+    },
+    {
+     "phrase": "Déficit : selon Public Sénat, l'exécutif chiffre à 5,1 % du PIB le texte du Sénat, au-dessus du plafond de 5 % : les allègements entreprises votés par les sénateurs sont exposés.",
+     "num": "",
+     "cle": "Papin"
+    },
+    {
+     "phrase": "Sénat, 30 nov. – 1er déc. : seuls des amendements de crédits ont été adoptés (Fonds chaleur, missions locales, érosion côtière) ; aucune mesure fiscale des entreprises n'a été votée.",
+     "num": "",
+     "cle": "CIR"
+    },
+    {
+     "phrase": "Vérification : les statuts de la sélection restent conformes aux bases de l'Assemblée et du Sénat ; aucun nouvel amendement adopté en fiscalité des affaires à ajouter.",
+     "num": "",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "titre": "Sénat : examen des dépenses, consultations à Matignon",
    "intro": "Le Sénat examine depuis le 30 novembre la seconde partie du PLF 2027 (vote sur l'ensemble le 9 décembre), pendant que le Premier ministre consulte les groupes jusqu'au 3 décembre.",
@@ -2521,6 +2558,114 @@ window.VEILLE = {
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-01-lecornu-avant-noel",
+   "date": "2026-12-01",
+   "titre": "Budget 2027 : Sébastien Lecornu vise une adoption avant Noël et n'exclut plus le 49.3",
+   "source": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
+   "sourceTitre": "franceinfo",
+   "theme": "autre",
+   "resume": "<p>Dans un entretien publié le <b>mardi 1er décembre<\/b>, le Premier ministre fixe un objectif : faire adopter le budget de l'État pour 2027 <b>avant Noël<\/b>. Il présente l'absence de budget comme un risque de crise financière et de campagne présidentielle désordonnée.<\/p><p>Sur la méthode, il juge préférable un vote classique des deux assemblées mais estime que le contexte préélectoral le rend improbable ; il ne ferme donc plus la porte à l'<span class=\"ref\">article 49.3<\/span>, dont il doit évoquer la perspective au <b>Conseil des ministres du mercredi 2 décembre<\/b>, selon Capital.<\/p><p>En parallèle, le <b>Conseil d'État<\/b> a été saisi pour préparer une <b>loi spéciale<\/b>, filet de sécurité permettant de continuer à percevoir les impôts existants si aucun budget n'est voté au 31 décembre. L'objectif d'économies de <b>54 milliards d'euros<\/b> est maintenu. Le Sénat poursuit l'examen des crédits jusqu'au vote du 9 décembre.<\/p>",
+   "refs": [
+    "Constitution, art. 49.3",
+    "Constitution, art. 47",
+    "LOLF, art. 45 (loi spéciale)"
+   ],
+   "retenir": "Trois issues restent ouvertes (49.3 sur un texte de compromis, ordonnance, loi spéciale) : aucune mesure entreprises votée au Sénat ne doit être tenue pour acquise avant la publication au Journal officiel.",
+   "amdts": [
+    "surtaxe",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "Que change concrètement une loi spéciale pour les entreprises ?",
+     "a": "<p>Une loi spéciale autorise seulement la perception des impôts existants et le fonctionnement minimal de l'État. Elle ne porte aucune mesure fiscale nouvelle : ni les dispositifs du PLF (surtaxe d'IS, pacte Papin, apport-cession), ni leurs aménagements sénatoriaux n'entreraient en vigueur au 1er janvier.<\/p>"
+    },
+    {
+     "q": "Quel texte servirait de base en cas de 49.3 ?",
+     "a": "<p>Après la CMP ou en nouvelle lecture, le Gouvernement choisit le texte sur lequel il engage sa responsabilité et peut y retenir les amendements de son choix. Le texte du Sénat et les éventuelles concessions négociées à Matignon en seraient la matière première, sans garantie de reprise de chaque mesure.<\/p>"
+    },
+    {
+     "q": "Quel précédent éclaire le calendrier ?",
+     "a": "<p>Le budget 2025 avait d'abord donné lieu à une loi spéciale avant une adoption au début de l'année suivante. Pour 2026, le Gouvernement avait engagé sa responsabilité à plusieurs reprises, la dernière fois le 30 janvier 2026.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel organe a été saisi pour préparer une loi spéciale ?",
+     "o": [
+      "Le Conseil constitutionnel",
+      "La Cour des comptes",
+      "Le Conseil d'État",
+      "Le Haut Conseil des finances publiques"
+     ],
+     "c": 2,
+     "e": "Le Premier ministre a saisi le Conseil d'État pour préparer une loi spéciale au cas où aucun budget ne serait adopté avant la fin de l'année."
+    },
+    {
+     "q": "Quelle échéance le Premier ministre fixe-t-il pour l'adoption du budget 2027 ?",
+     "o": [
+      "Avant Noël",
+      "Avant le vote du Sénat du 9 décembre",
+      "Fin janvier 2027",
+      "Après l'élection présidentielle"
+     ],
+     "c": 0,
+     "e": "Il souhaite une adoption avant Noël, en invoquant le risque d'une crise financière et d'une campagne présidentielle désordonnée."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-ps-premier-round",
+   "date": "2026-12-01",
+   "titre": "Matignon : le « premier round » laisse les socialistes sur leur faim",
+   "source": "https://www.publicsenat.fr/actualites/politique/budget-2027-un-premier-round-de-negociations-avec-sebastien-lecornu-laisse-les-parlementaires-socialistes-sur-leur-faim",
+   "sourceTitre": "Public Sénat",
+   "theme": "autre",
+   "resume": "<p>Reçus <b>lundi 30 novembre au soir<\/b> à Matignon, les présidents des groupes socialistes de l'Assemblée et du Sénat sont ressortis sans engagement. Ils réclament davantage de <b>justice fiscale<\/b> dans le PLF 2027, et Patrick Kanner reproche au Gouvernement de revenir sur des concessions accordées l'an dernier.<\/p><p>Le contexte reste tendu : au Sénat, le groupe socialiste a voté contre la partie recettes adoptée le <b>29 novembre (194 voix contre 119)<\/b>. Selon Public Sénat, l'exécutif estime que les choix du Sénat porteraient le déficit 2027 à <b>5,1 % du PIB<\/b>, au-dessus du plafond de <b>5 %<\/b> posé comme condition d'un compromis.<\/p><p>Une <b>seconde rencontre<\/b> doit avoir lieu d'ici le début de la semaine prochaine. Les communistes ont été reçus le 1er décembre sans qu'aucune mesure ne leur soit promise ; les autres groupes suivent jusqu'au 3 décembre.<\/p>",
+   "refs": [
+    "Constitution, art. 49.3"
+   ],
+   "retenir": "La « justice fiscale » réclamée par la gauche pourrait conduire un compromis à durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
+   "amdts": [
+    "surtaxe",
+    "holding"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi l'écart entre 5,1 % et 5 % de déficit compte-t-il ?",
+     "a": "<p>Le Premier ministre conditionne tout compromis à un déficit ne dépassant pas 5 % du PIB. Si l'exécutif chiffre le texte du Sénat à 5,1 %, il devra trouver des recettes ou des économies supplémentaires, ce qui peut conduire à revenir sur des allègements votés par les sénateurs.<\/p>"
+    },
+    {
+     "q": "Quelle suite est prévue pour les discussions avec le PS ?",
+     "a": "<p>Public Sénat fait état d'une seconde rencontre d'ici le début de la semaine prochaine. Le ralliement, ou au moins l'abstention sur une censure, d'une partie de la gauche reste la condition d'un 49.3 sans chute du Gouvernement.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "À quel niveau l'exécutif estime-t-il le déficit 2027 issu des choix du Sénat ?",
+     "o": [
+      "4,7 % du PIB",
+      "5,1 % du PIB",
+      "5 % du PIB tout juste",
+      "5,4 % du PIB"
+     ],
+     "c": 1,
+     "e": "Selon Public Sénat, l'exécutif chiffre le déficit à 5,1 % du PIB avec les choix du Sénat, contre un plafond de 5 % fixé pour un compromis."
+    },
+    {
+     "q": "Qu'ont réclamé les socialistes lors de la première rencontre à Matignon ?",
+     "o": [
+      "Une baisse de la TVA",
+      "Le retrait de l'article 49.3",
+      "Une suspension du vote au Sénat",
+      "Davantage de justice fiscale"
+     ],
+     "c": 3,
+     "e": "Les présidents des groupes socialistes ont demandé davantage de justice fiscale dans le PLF 2027 et dénoncé un recul sur des concessions passées."
+    }
+   ]
+  },
   {
    "id": "2026-11-30-consultations-matignon",
    "date": "2026-11-30",
