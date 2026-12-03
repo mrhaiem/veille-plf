@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : examen des dépenses jusqu'au 9 décembre ; Matignon prépare un 49.3",
-  "texte": "Le Sénat examine les crédits du PLF 2027 jusqu'au vote sur l'ensemble du 9 décembre. Sébastien Lecornu vise une adoption avant Noël, évoque le 49.3 au Conseil des ministres du 2 décembre et a fait préparer une loi spéciale par le Conseil d'État.",
-  "alerte": "Trois issues restent possibles (49.3 sur un compromis, ordonnance après le 17 décembre, loi spéciale) : les mesures entreprises votées par le Sénat ne sont pas acquises, et une loi spéciale n'en appliquerait aucune au 1er janvier.",
-  "majLe": "2026-12-02T06:32:51Z",
+  "titre": "Sénat : examen des crédits jusqu'au 9 décembre ; le Conseil des ministres a autorisé un 49.3",
+  "texte": "Le Sénat examine la seconde partie du PLF 2027 jusqu'au vote sur l'ensemble du 9 décembre. Le Conseil des ministres du 2 décembre a délibéré sur un éventuel 49.3, sans choix définitif ni date, l'exécutif visant une adoption avant Noël.",
+  "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les mesures entreprises votées au Sénat ne sont pas acquises, et une loi spéciale n'en appliquerait aucune au 1er janvier.",
+  "majLe": "2026-12-03T06:33:05Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -47,8 +47,8 @@ window.VEILLE = {
    },
    {
     "date": "2 déc.",
-    "label": "Conseil des ministres : recours au 49.3 évoqué ; loi spéciale préparée",
-    "etat": "encours"
+    "label": "Conseil des ministres : délibération autorisant un éventuel 49.3 (sans date) ; loi spéciale préparée",
+    "etat": "fait"
    },
    {
     "date": "9 déc.",
@@ -1686,6 +1686,38 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-03",
+   "titre": "Le Conseil des ministres arme le 49.3, sans en fixer la date",
+   "intro": "Le Sénat poursuit l'examen des crédits jusqu'au vote du 9 décembre ; l'exécutif s'est donné juridiquement la possibilité d'un 49.3 sur les deux budgets.",
+   "items": [
+    {
+     "phrase": "Navette : le Conseil des ministres du 2 décembre a délibéré sur un éventuel 49.3 pour les budgets de l'État et de la Sécurité sociale, sans choix définitif ni date, de sorte que le contenu fiscal final reste ouvert.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Conjoncture : Sébastien Lecornu admet une croissance 2027 inférieure à 1 % tout en visant 5 % de déficit, ce qui accroît la pression sur les allègements entreprises votés au Sénat (pacte Papin, aménagements de la surtaxe d'IS).",
+     "num": "",
+     "cle": "Papin"
+    },
+    {
+     "phrase": "Censure : faute de majorité absolue, un 49.3 suppose l'abstention du RN ou des socialistes ; le RN fait de la désindexation des retraites une ligne rouge, et la gauche réclame plus de justice fiscale.",
+     "num": "",
+     "cle": "holding"
+    },
+    {
+     "phrase": "Sénat, 2 déc. : les 19 amendements adoptés portent sur des crédits et les APL étudiantes ; aucune mesure de fiscalité des affaires n'a été votée, les articles non rattachés viendront en fin d'examen.",
+     "num": "",
+     "cle": "CIR"
+    },
+    {
+     "phrase": "Vérification : les statuts de la sélection restent conformes aux bases de l'Assemblée et du Sénat ; aucun nouvel amendement adopté en fiscalité des affaires à ajouter.",
+     "num": "",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "titre": "Lecornu vise une adoption avant Noël, le 49.3 en Conseil des ministres",
    "intro": "Le Sénat poursuit l'examen des crédits du PLF 2027 jusqu'au vote du 9 décembre, tandis que le Premier ministre prépare un 49.3 et une loi spéciale de secours.",
@@ -2558,6 +2590,63 @@ window.VEILLE = {
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-02-conseil-ministres-493",
+   "date": "2026-12-02",
+   "titre": "Budget 2027 : le Conseil des ministres ouvre la voie au 49.3, sans décision arrêtée",
+   "source": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-pret-a-avoir-recours-au-49-3",
+   "sourceTitre": "Public Sénat",
+   "theme": "autre",
+   "resume": "<p>Le <b>mercredi 2 décembre<\/b>, le Conseil des ministres a délibéré sur un éventuel recours à l'<span class=\"ref\">article 49.3<\/span> pour les budgets de l'État et de la Sécurité sociale pour 2027. Le porte-parole Mathieu Lefèvre a précisé que cette délibération ne préjugeait pas du choix définitif du Gouvernement ; aucune date n'est arrêtée.<\/p><p>Sébastien Lecornu maintient son objectif d'un budget adopté <b>avant Noël<\/b>, avec un déficit ramené à <b>5 % du PIB<\/b> et une stabilité fiscale. Il a reconnu que la croissance 2027 n'atteindrait pas <b>1 %<\/b>, hypothèse initiale du Gouvernement.<\/p><p>Un 49.3 exposerait l'exécutif à une motion de censure, qui peut être déposée dans les <b>24 heures<\/b> : faute de majorité absolue, il lui faut l'abstention du RN ou des socialistes, d'où la poursuite des consultations. Le RN juge la désindexation des retraites inacceptable. Une <b>loi spéciale<\/b> préparée avec le Conseil d'État reste le filet de sécurité, les ordonnances de l'<span class=\"ref\">article 47<\/span> un ultime recours. Le Sénat vote l'ensemble du texte le <b>9 décembre<\/b>.<\/p>",
+   "refs": [
+    "Constitution, art. 49.3",
+    "Constitution, art. 47",
+    "LOLF, art. 45 (loi spéciale)"
+   ],
+   "retenir": "Le 49.3 est désormais juridiquement préparé : le texte engagé pourrait être celui issu de la CMP, si bien que les mesures entreprises votées au Sénat restent négociables jusqu'au dernier moment.",
+   "amdts": [
+    "surtaxe",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "La délibération du Conseil des ministres vaut-elle engagement de responsabilité ?",
+     "a": "<p>Non. La délibération est une étape préalable exigée par la Constitution ; elle autorise le Premier ministre à engager la responsabilité du Gouvernement, sans l'y obliger. Le porte-parole a indiqué que le choix définitif n'était pas fait et aucune date n'a été fixée.<\/p>"
+    },
+    {
+     "q": "Pourquoi la révision de la croissance compte-t-elle pour les entreprises ?",
+     "a": "<p>Une croissance inférieure à 1 % réduit les recettes attendues alors que l'exécutif vise toujours 5 % de déficit. Pour combler l'écart, un compromis pourrait toucher des mesures d'assiette ou des allègements entreprises votés au Sénat : prudence avant de les intégrer aux simulations 2027.<\/p>"
+    },
+    {
+     "q": "Que se passe-t-il si le Gouvernement est censuré après un 49.3 ?",
+     "a": "<p>Le texte n'est pas adopté et le Gouvernement tombe. Restent alors, selon le calendrier, la loi spéciale (perception des impôts existants, sans mesure nouvelle) ou les ordonnances au-delà du délai de 70 jours de l'article 47.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel jour le Conseil des ministres a-t-il délibéré sur un éventuel 49.3 pour le budget 2027 ?",
+     "o": [
+      "Le lundi 30 novembre, pendant le premier round de consultations",
+      "Le mercredi 2 décembre",
+      "Le mardi 9 décembre, jour du vote du Sénat",
+      "Le jeudi 17 décembre, à l'expiration du délai de 70 jours"
+     ],
+     "c": 1,
+     "e": "La délibération a eu lieu le mercredi 2 décembre, sans que la date d'un éventuel 49.3 soit arrêtée."
+    },
+    {
+     "q": "De quel soutien le Gouvernement a-t-il besoin pour survivre à un 49.3 ?",
+     "o": [
+      "D'un avis conforme du Conseil d'État sur le texte engagé",
+      "D'un vote conforme du Sénat sur le texte issu de la commission mixte paritaire",
+      "De l'abstention du RN ou des socialistes sur la motion de censure",
+      "D'une saisine préalable du Conseil constitutionnel"
+     ],
+     "c": 2,
+     "e": "Sans majorité absolue à l'Assemblée, l'exécutif doit éviter qu'une motion de censure réunisse la majorité : il lui faut l'abstention du RN ou du PS."
+    }
+   ]
+  },
   {
    "id": "2026-12-01-lecornu-avant-noel",
    "date": "2026-12-01",
