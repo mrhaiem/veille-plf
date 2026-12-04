@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : examen des crédits jusqu'au 9 décembre ; le Conseil des ministres a autorisé un 49.3",
-  "texte": "Le Sénat examine la seconde partie du PLF 2027 jusqu'au vote sur l'ensemble du 9 décembre. Le Conseil des ministres du 2 décembre a délibéré sur un éventuel 49.3, sans choix définitif ni date, l'exécutif visant une adoption avant Noël.",
+  "titre": "Sénat : fin de l'examen des crédits avant le vote du 9 décembre ; 49.3 autorisé, sans date",
+  "texte": "Le Sénat a adopté le 3 décembre 35 amendements, tous sur des crédits ou des dotations, sans toucher à la fiscalité des entreprises. Le vote sur l'ensemble est prévu le 9 décembre, l'exécutif visant une adoption avant Noël.",
   "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les mesures entreprises votées au Sénat ne sont pas acquises, et une loi spéciale n'en appliquerait aucune au 1er janvier.",
-  "majLe": "2026-12-03T06:33:05Z",
+  "majLe": "2026-12-04T06:32:34Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -1686,6 +1686,28 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-04",
+   "titre": "Sénat : une journée de crédits, rien de neuf sur la fiscalité des affaires",
+   "intro": "Le Sénat termine l'examen des missions avant le vote sur l'ensemble du 9 décembre ; le 49.3 reste autorisé mais sans date.",
+   "items": [
+    {
+     "phrase": "Sénat, 3 déc. : les 35 amendements adoptés portent sur des crédits (Sécurités, aide au développement, action extérieure) et des dotations locales ; aucune mesure de fiscalité des affaires n'a été votée.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Navette : aucune date de 49.3 n'a été annoncée ; le contenu fiscal final (surtaxe d'IS, pacte Papin) dépendra de la CMP ou du texte engagé par le Gouvernement.",
+     "num": "",
+     "cle": "Papin"
+    },
+    {
+     "phrase": "Vérification : la base de l'Assemblée est inchangée depuis hier (aucun sort modifié) et les statuts de la sélection restent conformes ; aucun nouvel amendement adopté à ajouter.",
+     "num": "",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "titre": "Le Conseil des ministres arme le 49.3, sans en fixer la date",
    "intro": "Le Sénat poursuit l'examen des crédits jusqu'au vote du 9 décembre ; l'exécutif s'est donné juridiquement la possibilité d'un 49.3 sur les deux budgets.",
@@ -2590,6 +2612,58 @@ window.VEILLE = {
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-03-senat-missions-credits",
+   "date": "2026-12-03",
+   "titre": "Sénat, 3 décembre : 35 amendements adoptés, tous sur des crédits ou des dotations",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/accueil.html",
+   "sourceTitre": "Sénat – amendements au PLF 2027 (texte n° 155)",
+   "theme": "autre",
+   "resume": "<p>Le <b>jeudi 3 décembre<\/b>, le Sénat a poursuivi l'examen de la seconde partie du PLF 2027. D'après le jeu d'amendements publié par le Sénat, <b>35 amendements<\/b> ont été adoptés et <b>125<\/b> rejetés ce jour-là.<\/p><p>Les adoptions modifient presque toutes les crédits des missions (<span class=\"ref\">art. 58, état B<\/span>) : investissements des services d'incendie et de secours et gendarmerie (mission « Sécurités »), aide publique au développement, action extérieure et coopération régionale des outre-mer. S'y ajoutent un amendement sur la gestion de la DETR (<b>II-237<\/b>, après l'article 87), un autre sur la voirie des collectivités (<b>II-1983<\/b>) et un amendement sur la part française des projets financés par l'AFD (<b>II-1780<\/b>, état G).<\/p><p><b>Aucune mesure de fiscalité des affaires<\/b> n'a été votée : IS, plus-values, Dutreil et crédits d'impôt ont été tranchés en première partie, adoptée le 29 novembre. Le vote sur l'ensemble reste fixé au <b>9 décembre<\/b>, avant une éventuelle CMP.<\/p>",
+   "refs": [
+    "PLF 2027, art. 58 (état B)",
+    "PLF 2027, art. 61 (état G)"
+   ],
+   "retenir": "La seconde partie au Sénat ne modifie pas, à ce stade, le volet fiscal entreprises : les simulations 2027 doivent se fonder sur la première partie sénatoriale, sous réserve de la CMP ou d'un 49.3.",
+   "amdts": [
+    "surtaxe",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "Les votes du 3 décembre touchent-ils la fiscalité des entreprises ?",
+     "a": "<p>Non. Les 35 amendements adoptés portent sur des crédits budgétaires, des dotations aux collectivités et l'AFD. Les dispositions fiscales entreprises (surtaxe d'IS, pacte Papin, quote-part, Dutreil) relèvent de la première partie, que le Sénat a adoptée le 29 novembre.<\/p>"
+    },
+    {
+     "q": "Que reste-t-il à examiner au Sénat ?",
+     "a": "<p>Les dernières missions et les articles rattachés de la seconde partie, dont plusieurs amendements encore en discussion sur les articles 82 et 89. Le vote sur l'ensemble du projet est prévu le 9 décembre ; la commission mixte paritaire suivrait, sauf échec ou recours au 49.3.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien d'amendements le Sénat a-t-il adoptés le 3 décembre selon sa base d'amendements ?",
+     "o": [
+      "19 amendements, tous sur les APL étudiantes",
+      "35 amendements, essentiellement sur des crédits",
+      "125 amendements, dont plusieurs mesures d'IS",
+      "Aucun amendement, la séance ayant été suspendue"
+     ],
+     "c": 1,
+     "e": "La base du Sénat recense 35 adoptions le 3 décembre, presque toutes sur les crédits des missions (état B)."
+    },
+    {
+     "q": "Quand le Sénat doit-il voter sur l'ensemble du PLF 2027 ?",
+     "o": [
+      "Le 29 novembre, avec la première partie",
+      "Le 17 décembre, à l'expiration du délai de 70 jours",
+      "Le 9 décembre",
+      "Le 2 décembre, en même temps que le Conseil des ministres"
+     ],
+     "c": 2,
+     "e": "Le vote solennel sur l'ensemble est fixé au 9 décembre ; le 29 novembre correspond au vote de la première partie."
+    }
+   ]
+  },
   {
    "id": "2026-12-02-conseil-ministres-493",
    "date": "2026-12-02",
