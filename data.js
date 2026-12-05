@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : fin de l'examen des crédits avant le vote du 9 décembre ; 49.3 autorisé, sans date",
-  "texte": "Le Sénat a adopté le 3 décembre 35 amendements, tous sur des crédits ou des dotations, sans toucher à la fiscalité des entreprises. Le vote sur l'ensemble est prévu le 9 décembre, l'exécutif visant une adoption avant Noël.",
-  "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les mesures entreprises votées au Sénat ne sont pas acquises, et une loi spéciale n'en appliquerait aucune au 1er janvier.",
-  "majLe": "2026-12-04T06:32:34Z",
+  "titre": "Sénat : derniers crédits avant le vote du 9 décembre ; annonces jeunesse de Lecornu le 7 décembre",
+  "texte": "Les 4 et 5 décembre, le Sénat a voté des crédits (enseignement, agriculture, outre-mer) sans toucher à la fiscalité des entreprises. Matignon annonce pour le 7 décembre des mesures pour les lycéens et étudiants à intégrer au budget, tandis que les négociations avec le PS se poursuivent.",
+  "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
+  "majLe": "2026-12-05T06:33:45Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -49,6 +49,11 @@ window.VEILLE = {
     "date": "2 déc.",
     "label": "Conseil des ministres : délibération autorisant un éventuel 49.3 (sans date) ; loi spéciale préparée",
     "etat": "fait"
+   },
+   {
+    "date": "7 déc.",
+    "label": "Conférence de presse du Premier ministre : mesures lycéens et étudiants intégrées au budget",
+    "etat": ""
    },
    {
     "date": "9 déc.",
@@ -1686,6 +1691,33 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-05",
+   "titre": "Sénat : crédits jeunesse et agriculture ; annonces de Matignon lundi",
+   "intro": "Le Sénat achève la seconde partie avant le vote du 9 décembre ; le Premier ministre présentera le 7 décembre des mesures jeunesse à intégrer au budget.",
+   "items": [
+    {
+     "phrase": "Sénat, 4-5 déc. : 79 amendements adoptés, tous sur des crédits (enseignement, agriculture, outre-mer) ou des dotations ; aucune mesure de fiscalité des affaires n'a été votée.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Négociations : Matignon annonce pour le 7 décembre des mesures lycéens-étudiants ; le PS réclame des gestes de « justice fiscale », qui pourraient viser la surtaxe d'IS ou les holdings.",
+     "num": "",
+     "cle": "holding"
+    },
+    {
+     "phrase": "Navette : 49.3 toujours autorisé mais sans date ; vote du Sénat le 9 décembre, puis CMP éventuelle avant l'échéance du 17 décembre.",
+     "num": "",
+     "cle": "Papin"
+    },
+    {
+     "phrase": "Vérification : la base de l'Assemblée est inchangée (aucun sort modifié depuis le 4 nov.) ; les statuts de la sélection restent conformes, sans nouvel amendement adopté à ajouter.",
+     "num": "",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "titre": "Sénat : une journée de crédits, rien de neuf sur la fiscalité des affaires",
    "intro": "Le Sénat termine l'examen des missions avant le vote sur l'ensemble du 9 décembre ; le 49.3 reste autorisé mais sans date.",
@@ -2567,51 +2599,117 @@ window.VEILLE = {
      "cle": "suramortissement"
     }
    ]
-  },
-  {
-   "date": "2026-11-03",
-   "titre": "Jour de vote solennel sur la partie recettes",
-   "intro": "Ce qu'il faut retenir des amendements adoptés à l'Assemblée avant le vote de cet après-midi. Tout tombe si la 1re partie est rejetée.",
-   "items": [
-    {
-     "phrase": "La surtaxe d'IS des grandes entreprises (art. 15) a été supprimée à deux voix près : un rétablissement au Sénat est probable.",
-     "num": "Art. 15",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Apport-cession : la succession ne mettrait plus fin au report d'imposition et le paiement pourrait être étalé sur 10 ans. Un sous-amendement étend la réforme aux apports antérieurs au 7 octobre.",
-     "num": "I-3089",
-     "cle": "150-0 B ter"
-    },
-    {
-     "phrase": "Le suramortissement « industrie 4.0 » est voté quasi à l'unanimité et élargi à l'IA et à la cybersécurité : c'est la mesure entreprise la plus solide du texte.",
-     "num": "I-3654",
-     "cle": "suramortissement"
-    },
-    {
-     "phrase": "Pacte Papin : le crédit-vendeur permettrait une imposition fractionnée de la plus-value, et la reprise via une société de salariés serait éligible.",
-     "num": "I-3335",
-     "cle": "Papin"
-    },
-    {
-     "phrase": "Dutreil : un donataire devrait avoir entre 18 et 60 ans, alors qu'un autre amendement ouvre une exonération totale pour les non-cotées. Signal contradictoire.",
-     "num": "I-3784",
-     "cle": "Dutreil"
-    },
-    {
-     "phrase": "Exit tax : le délai de dégrèvement passerait à 15 ans, ce qui rend l'expatriation des dirigeants-actionnaires beaucoup plus coûteuse.",
-     "num": "I-462",
-     "cle": "167 bis"
-    },
-    {
-     "phrase": "Les rachats d'actions des cotées de plus de 7 Md€ seraient frappés d'un droit de 10 % sur les annulations, contre l'avis du Gouvernement.",
-     "num": "I-1387",
-     "cle": "rachat"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-05-senat-credits-agriculture",
+   "date": "2026-12-05",
+   "titre": "Sénat, 4 et 5 décembre : enseignement, agriculture et outre-mer, toujours rien sur la fiscalité des affaires",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/accueil.html",
+   "sourceTitre": "Sénat – amendements au PLF 2027 (texte n° 155)",
+   "theme": "autre",
+   "resume": "<p>Le Sénat a poursuivi l'examen de la seconde partie du PLF 2027. D'après le jeu d'amendements publié par le Sénat, <b>52 amendements<\/b> ont été adoptés et <b>197<\/b> rejetés le <b>4 décembre<\/b> ; <b>27<\/b> adoptions et <b>23<\/b> rejets sont datés du <b>5 décembre<\/b>.<\/p><p>Les adoptions portent sur les crédits des missions (<span class=\"ref\">art. 58, état B<\/span>) : enseignement scolaire (Pacte enseignant, postes du premier degré, dispositif 3018), agriculture (fonds d'allègement des charges, aide au redressement des exploitations) et outre-mer. Le Gouvernement a fait adopter plusieurs amendements de crédits, dont des mesures en faveur de la jeunesse (<b>II-2834<\/b> à <b>II-2837<\/b>) et un nouveau fonds de prêts agricoles (<b>II-2949<\/b>, après l'article 77). Le Sénat a aussi supprimé l'<span class=\"ref\">art. 77<\/span>, qui mettait fin à la dotation annuelle de 100 M€ versée aux régions pour l'installation agricole (<b>II-41<\/b> et identiques).<\/p><p><b>Aucune mesure de fiscalité des affaires<\/b> n'a été votée : IS, plus-values, Dutreil et crédits d'impôt restent fixés par la première partie adoptée le 29 novembre. Le vote sur l'ensemble est attendu le <b>9 décembre<\/b>.<\/p>",
+   "refs": [
+    "PLF 2027, art. 58 (état B)",
+    "PLF 2027, art. 77"
+   ],
+   "retenir": "La seconde partie sénatoriale ne retouche pas la fiscalité des entreprises : le texte de référence pour vos simulations reste la première partie adoptée par le Sénat le 29 novembre, sous réserve du compromis final.",
+   "amdts": [
+    "surtaxe",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "Les votes des 4 et 5 décembre au Sénat modifient-ils la fiscalité des entreprises ?",
+     "a": "<p>Non. Les amendements adoptés portent sur des crédits budgétaires (enseignement, agriculture, outre-mer) et sur la dotation agricole des régions (art. 77). La surtaxe d'IS, le pacte Papin ou la quote-part de frais et charges relèvent de la première partie, déjà adoptée le 29 novembre.<\/p>"
+    },
+    {
+     "q": "Pourquoi suivre les amendements du Gouvernement en seconde partie ?",
+     "a": "<p>Ils traduisent en crédits les engagements pris pour bâtir un compromis (jeunesse, agriculture). Leur coût devra être financé dans le cadre d'un déficit plafonné à 5 % du PIB, ce qui peut peser sur l'arbitrage final des recettes, y compris les impôts des entreprises.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien d'amendements le Sénat a-t-il adoptés le 4 décembre selon sa base d'amendements ?",
+     "o": [
+      "35, tous sur l'aide au développement",
+      "197, dont plusieurs mesures d'IS",
+      "52, essentiellement sur des crédits",
+      "Aucun, la séance ayant été reportée"
+     ],
+     "c": 2,
+     "e": "La base du Sénat recense 52 adoptions et 197 rejets le 4 décembre, essentiellement sur des crédits."
+    },
+    {
+     "q": "Quel article le Sénat a-t-il supprimé par l'amendement II-41 et ses identiques ?",
+     "o": [
+      "L'article 77, sur la dotation agricole des régions",
+      "L'article 10, sur le pacte Papin",
+      "L'article 15, sur la surtaxe d'impôt sur les sociétés des grandes entreprises",
+      "L'article 58, état B des crédits"
+     ],
+     "c": 0,
+     "e": "L'article 77 supprimait la dotation annuelle de 100 M€ versée aux régions ; le Sénat l'a supprimé pour maintenir cette dotation."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-lecornu-annonces-jeunesse",
+   "date": "2026-12-04",
+   "titre": "Budget 2027 : Lecornu annoncera le 7 décembre des mesures pour les lycéens et étudiants, intégrées au budget",
+   "source": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576",
+   "sourceTitre": "Ouest-France",
+   "theme": "autre",
+   "resume": "<p>Matignon a annoncé le <b>vendredi 4 décembre<\/b> que le Premier ministre tiendra une conférence de presse le <b>lundi 7 décembre<\/b> pour présenter des mesures en faveur des lycéens et des étudiants, qui seront <b>intégrées au budget 2027<\/b>.<\/p><p>La jeunesse figure parmi les cinq thèmes de compromis proposés par Sébastien Lecornu aux parlementaires, avec l'agriculture, le pouvoir d'achat, le logement et les collectivités, dans la limite d'un déficit de <b>5 % du PIB<\/b>. Selon la presse, le Gouvernement reste tenté de recourir au <span class=\"ref\">49.3<\/span>, au risque d'une censure, en misant sur la retenue du PS et du RN. Côté socialiste, le président du groupe au Sénat, Patrick Kanner, a fait savoir que le Gouvernement devait offrir des contreparties, les discussions portant sur la « justice fiscale ».<\/p><p>Pour la fiscalité des affaires, <b>rien n'est annoncé<\/b> à ce stade : la surtaxe d'IS et la taxation des holdings restent les leviers les plus souvent cités dans les négociations.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 47"
+   ],
+   "retenir": "Les concessions budgétaires annoncées (jeunesse, agriculture) devront être financées : surveillez si le compromis final cherche ces recettes dans la surtaxe d'IS ou la taxation des holdings.",
+   "amdts": [
+    "surtaxe",
+    "holding"
+   ],
+   "cards": [
+    {
+     "q": "Que doit annoncer le Premier ministre le 7 décembre ?",
+     "a": "<p>Des mesures en faveur des lycéens et des étudiants, que Matignon présente comme destinées à être intégrées au budget 2027. Leur contenu précis n'est pas connu à ce stade ; elles relèvent de la dépense et non, a priori, de la fiscalité des entreprises.<\/p>"
+    },
+    {
+     "q": "Quel lien avec la fiscalité des entreprises ?",
+     "a": "<p>Indirect mais réel : chaque concession doit être financée sous le plafond de déficit de 5 % du PIB, et le PS conditionne sa retenue à des gestes de « justice fiscale ». Un compromis pourrait donc retoucher la surtaxe d'IS ou la taxation des holdings votées au Sénat.<\/p>"
+    },
+    {
+     "q": "Quels scénarios restent ouverts pour l'adoption ?",
+     "a": "<p>Après le vote du Sénat le 9 décembre et une éventuelle CMP, le Gouvernement peut engager sa responsabilité (49.3) sur un texte de compromis. À défaut d'adoption dans le délai de 70 jours, une ordonnance ou une loi spéciale restent envisageables.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quand le Premier ministre doit-il présenter ses mesures pour les lycéens et les étudiants ?",
+     "o": [
+      "Le 9 décembre, lors du vote solennel sur l'ensemble au Sénat",
+      "Le 7 décembre, lors d'une conférence de presse",
+      "Le 17 décembre, à la fin du délai de 70 jours",
+      "Le 4 décembre, lors du Conseil des ministres"
+     ],
+     "c": 1,
+     "e": "Matignon a annoncé le 4 décembre une conférence de presse du Premier ministre pour le lundi 7 décembre."
+    },
+    {
+     "q": "Quel plafond de déficit le Premier ministre fixe-t-il au compromis budgétaire pour 2027 ?",
+     "o": [
+      "4,5 % du PIB",
+      "5,4 % du PIB",
+      "3 % du PIB",
+      "5 % du PIB"
+     ],
+     "c": 3,
+     "e": "Le cadrage du compromis proposé par Sébastien Lecornu maintient un déficit public de 5 % du PIB en 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-03-senat-missions-credits",
    "date": "2026-12-03",
