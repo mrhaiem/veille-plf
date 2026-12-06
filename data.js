@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : derniers crédits avant le vote du 9 décembre ; annonces jeunesse de Lecornu le 7 décembre",
-  "texte": "Les 4 et 5 décembre, le Sénat a voté des crédits (enseignement, agriculture, outre-mer) sans toucher à la fiscalité des entreprises. Matignon annonce pour le 7 décembre des mesures pour les lycéens et étudiants à intégrer au budget, tandis que les négociations avec le PS se poursuivent.",
+  "titre": "Sénat : outre-mer et solidarités le week-end, vote solennel le 9 décembre ; annonces de Matignon le 7",
+  "texte": "Les 5 et 6 décembre, le Sénat a voté des crédits (agriculture, outre-mer) et des mesures sur l'AAH, sans aucune mesure de fiscalité des entreprises. Les mesures jeunesse du Premier ministre sont attendues le 7 décembre, avant le vote sur l'ensemble du 9 décembre.",
   "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
-  "majLe": "2026-12-05T06:33:45Z",
+  "majLe": "2026-12-06T06:31:48Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -1691,6 +1691,28 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-06",
+   "titre": "Sénat : un week-end sans fiscalité des affaires avant le vote du 9 décembre",
+   "intro": "Le Sénat termine la seconde partie (agriculture, solidarités, outre-mer) ; vote sur l'ensemble le 9 décembre, annonces de Matignon le 7.",
+   "items": [
+    {
+     "phrase": "Sénat, 5-6 déc. : 116 amendements adoptés, sur des crédits (agriculture, outre-mer) ou l'AAH ; aucune mesure d'IS, de plus-values ou de crédit d'impôt n'a été votée.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Négociations : faute d'accord formalisé avec le PS, l'éventuel compromis (49.3 ou CMP) pourrait encore retoucher la surtaxe d'IS ou la taxation des holdings votées au Sénat.",
+     "num": "",
+     "cle": "holding"
+    },
+    {
+     "phrase": "Vérification : la base de l'Assemblée est inchangée (dernier sort au 4 nov.) ; les statuts de la sélection restent conformes, aucun nouvel amendement adopté à ajouter.",
+     "num": "",
+     "cle": "Papin"
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "titre": "Sénat : crédits jeunesse et agriculture ; annonces de Matignon lundi",
    "intro": "Le Sénat achève la seconde partie avant le vote du 9 décembre ; le Premier ministre présentera le 7 décembre des mesures jeunesse à intégrer au budget.",
@@ -2572,36 +2594,61 @@ window.VEILLE = {
      "cle": "dividende social"
     }
    ]
-  },
-  {
-   "date": "2026-11-04",
-   "titre": "Vote reporté, examen prolongé jusqu'à vendredi",
-   "intro": "Le vote sur la partie recettes n'a pas eu lieu le 3 novembre : l'Assemblée finit l'examen d'ici au 6 novembre et votera ensuite ; un rejet reste probable.",
-   "items": [
-    {
-     "phrase": "Le vote solennel du 3 novembre est reporté faute d'avoir épuisé les amendements : tout ce qui a été voté depuis le 13 octobre reste suspendu au vote final de la partie recettes.",
-     "num": "Calendrier",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Holdings patrimoniales : la taxe de l'art. 235 ter C s'étendrait à la trésorerie et aux placements au taux de 2 %, sauf réinvestissement sous trois ans, contre l'avis du Gouvernement.",
-     "num": "I-3807",
-     "cle": "I-3807"
-    },
-    {
-     "phrase": "Correction : l'abattement de 500 000 € du dirigeant partant serait ouvert aux associés de sociétés d'exercice libéral, et non à toutes les sociétés de personnes.",
-     "num": "I-239",
-     "cle": "I-239"
-    },
-    {
-     "phrase": "Rappel : le suramortissement 4.0, voté à 160 voix contre 4, reste la mesure entreprise la plus solide ; sécuriser les dates de commande ferme postérieures au 1er octobre 2026.",
-     "num": "I-3654",
-     "cle": "suramortissement"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-06-senat-outremer-solidarites",
+   "date": "2026-12-06",
+   "titre": "Sénat, 5 et 6 décembre : agriculture, solidarités et outre-mer, la fiscalité des affaires reste hors champ",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/accueil.html",
+   "sourceTitre": "Sénat – amendements au PLF 2027 (texte n° 155)",
+   "theme": "autre",
+   "resume": "<p>Le Sénat a poursuivi la seconde partie du PLF 2027. Selon le jeu d'amendements publié par le Sénat, <b>107 amendements<\/b> ont été adoptés et <b>142<\/b> rejetés le <b>5 décembre<\/b> ; le <b>6 décembre<\/b>, <b>9<\/b> adoptions et <b>17<\/b> rejets.<\/p><p>Les adoptions concernent surtout les crédits des missions (<span class=\"ref\">art. 58, état B<\/span>) : agriculture, solidarités et outre-mer (fonds de secours, service militaire adapté, observatoires des prix). Après l'<span class=\"ref\">art. 87<\/span>, deux articles additionnels touchent l'allocation aux adultes handicapés (<b>II-122 rect.<\/b>, <b>II-1349 rect. bis<\/b>). Des amendements instaurant une dégressivité du RSA ont été rejetés (<b>II-2485 rect. bis<\/b>, <b>II-388 rect. ter<\/b>).<\/p><p><b>Aucune disposition d'IS, de plus-values, de transmission ou de crédit d'impôt<\/b> n'a été votée : le volet fiscal reste celui de la première partie adoptée le 29 novembre. Le vote sur l'ensemble est prévu le <b>9 décembre<\/b>.<\/p>",
+   "refs": [
+    "PLF 2027, art. 58 (état B)",
+    "PLF 2027, art. additionnels après l'art. 87"
+   ],
+   "retenir": "Les votes du week-end ne modifient pas la fiscalité des entreprises : l'aléa porte désormais sur le compromis politique (CMP, 49.3) plutôt que sur la suite de la discussion au Sénat.",
+   "amdts": [
+    "surtaxe",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "Les séances des 5 et 6 décembre changent-elles quelque chose pour les entreprises ?",
+     "a": "<p>Non. Les adoptions portent sur des crédits budgétaires (agriculture, outre-mer) et sur des prestations sociales comme l'AAH. La surtaxe d'IS, le pacte Papin ou la quote-part de frais et charges relèvent de la première partie, votée le 29 novembre.<\/p>"
+    },
+    {
+     "q": "Quel est le prochain point de vigilance pour le conseil ?",
+     "a": "<p>Les annonces du Premier ministre prévues le 7 décembre puis le vote solennel du Sénat le 9 décembre. Les concessions recherchées pour éviter une censure pourraient ensuite modifier, en CMP ou par 49.3, les mesures fiscales votées par le Sénat.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien d'amendements le Sénat a-t-il adoptés le 5 décembre selon sa base d'amendements ?",
+     "o": [
+      "9, tous sur l'outre-mer",
+      "107, surtout sur des crédits",
+      "142, dont la surtaxe d'IS",
+      "Aucun, la séance ayant été levée"
+     ],
+     "c": 1,
+     "e": "La base du Sénat recense 107 adoptions et 142 rejets le 5 décembre, essentiellement sur des crédits."
+    },
+    {
+     "q": "Quel sort ont connu les amendements de dégressivité du RSA (II-2485 rect. bis, II-388 rect. ter) ?",
+     "o": [
+      "Adoptés après l'article 87",
+      "Retirés avant la discussion",
+      "Rejetés",
+      "Renvoyés à la commission mixte paritaire"
+     ],
+     "c": 2,
+     "e": "Ces deux amendements ont été rejetés par le Sénat."
+    }
+   ]
+  },
   {
    "id": "2026-12-05-senat-credits-agriculture",
    "date": "2026-12-05",
