@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : outre-mer et solidarités le week-end, vote solennel le 9 décembre ; annonces de Matignon le 7",
-  "texte": "Les 5 et 6 décembre, le Sénat a voté des crédits (agriculture, outre-mer) et des mesures sur l'AAH, sans aucune mesure de fiscalité des entreprises. Les mesures jeunesse du Premier ministre sont attendues le 7 décembre, avant le vote sur l'ensemble du 9 décembre.",
+  "titre": "Sénat : article 82 (photovoltaïque) réécrit le 6 décembre, annonces de Matignon le 7, vote solennel le 9",
+  "texte": "Le 6 décembre, le Sénat a supprimé à l'unanimité la résiliation des contrats solaires S06 et S10 et la révision des contrats S21, sans toucher à la fiscalité des entreprises. Le Premier ministre présente ce 7 décembre des mesures pour lycéens et étudiants intégrées au budget, avant le vote sur l'ensemble du 9 décembre.",
   "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
-  "majLe": "2026-12-06T06:31:48Z",
+  "majLe": "2026-12-07T06:40:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -53,7 +53,7 @@ window.VEILLE = {
    {
     "date": "7 déc.",
     "label": "Conférence de presse du Premier ministre : mesures lycéens et étudiants intégrées au budget",
-    "etat": ""
+    "etat": "encours"
    },
    {
     "date": "9 déc.",
@@ -1691,6 +1691,33 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-07",
+   "titre": "Sénat : le photovoltaïque sauvé, Matignon annonce ses mesures jeunesse avant le vote du 9 décembre",
+   "intro": "Le Sénat achève la seconde partie et vote l'ensemble le 9 décembre ; le Premier ministre présente ce 7 décembre (15 h 30) des mesures pour lycéens et étudiants intégrées au budget.",
+   "items": [
+    {
+     "phrase": "Art. 82, 6 déc. : le Sénat supprime à l'unanimité la résiliation des contrats solaires S06 et S10 et la révision des tarifs S21, sans supprimer l'article ; risque de retour en CMP pour les sociétés de projet.",
+     "num": "",
+     "cle": "photovolta"
+    },
+    {
+     "phrase": "Correction : la base du Sénat, complétée, compte 100 amendements adoptés le 6 décembre (et non 9), sur l'art. 82, le CPF (art. 89) et des crédits ; toujours aucune mesure d'IS ou de plus-values.",
+     "num": "",
+     "cle": "photovolta"
+    },
+    {
+     "phrase": "Négociations : aucun accord formalisé avec le PS à ce stade ; les concessions attendues (justice fiscale) pourraient encore toucher la surtaxe d'IS ou la taxation des holdings.",
+     "num": "",
+     "cle": "holding"
+    },
+    {
+     "phrase": "Vérification : base de l'Assemblée inchangée (dernier sort au 4 nov.), statuts de la sélection conformes, aucun nouvel adopté de fiscalité des affaires à ajouter.",
+     "num": "",
+     "cle": "Papin"
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "titre": "Sénat : un week-end sans fiscalité des affaires avant le vote du 9 décembre",
    "intro": "Le Sénat termine la seconde partie (agriculture, solidarités, outre-mer) ; vote sur l'ensemble le 9 décembre, annonces de Matignon le 7.",
@@ -2552,59 +2579,74 @@ window.VEILLE = {
      "cle": "I-3658"
     }
    ]
-  },
-  {
-   "date": "2026-11-05",
-   "titre": "CumCum, sanction des conseils, règlements d'ensemble : les votes qui comptent",
-   "intro": "Hier (4 novembre), l'Assemblée a terminé la partie recettes sur les taxes affectées (CCI, agences de l'eau, frais d'inscription en classes préparatoires) : aucun vote structurant pour un fiscaliste d'affaires. Les votes à retenir sont ceux des 2 et 3 novembre, tous suspendus au vote final de la partie recettes.",
-   "items": [
-    {
-     "phrase": "Dividendes : un nouvel article 119 bis A du CGI s'attaque aux arbitrages « CumCum » et subordonnerait l'exonération de retenue à la source pratiquée par les établissements financiers à un agrément retirable en cas d'abus.",
-     "num": "I-3808, I-2434",
-     "cle": "I-2434"
-    },
-    {
-     "phrase": "Conseils : l'amende pour les professionnels qui facilitent intentionnellement un manquement fiscal grave passerait de 50 % à 100 % des honoraires (CGI art. 1740 A bis).",
-     "num": "I-3243",
-     "cle": "1740 A bis"
-    },
-    {
-     "phrase": "Contentieux : les règlements d'ensemble conclus après un contrôle fiscal recevraient un cadre légal (nouvel art. L. 247-00 A du LPF).",
-     "num": "I-3925",
-     "cle": "I-3925"
-    },
-    {
-     "phrase": "Marchés : la taxe sur les transactions financières serait étendue aux opérations intra-journalières et au trading haute fréquence, et recouvrée par l'administration (CGI art. 235 ter ZD).",
-     "num": "I-2527",
-     "cle": "I-2527"
-    },
-    {
-     "phrase": "Établissements financiers : l'amende pour défaut de réponse aux demandes de l'administration au titre de L. 80 R passerait de 10 000 € à 50 000 € par demande.",
-     "num": "I-3723",
-     "cle": "I-3723"
-    },
-    {
-     "phrase": "Groupes cotés : deux amendements d'appel créent une contribution exceptionnelle sur la valorisation boursière de « grandes entreprises stratégiques » ; constitutionnalité très douteuse, mais signal politique à suivre.",
-     "num": "I-1063, I-1061",
-     "cle": "valorisation boursière"
-    },
-    {
-     "phrase": "Distributions : un « dividende social » (1 € aux salariés pour 1 € aux actionnaires) serait instauré dans les entreprises soumises à la participation.",
-     "num": "I-1328",
-     "cle": "dividende social"
-    }
-   ]
   }
  ],
  "actus": [
   {
+   "id": "2026-12-07-senat-photovoltaique-art82",
+   "date": "2026-12-07",
+   "titre": "Article 82 : le Sénat refuse la remise en cause des contrats d'achat d'électricité solaire",
+   "source": "https://tecsol-quotidien.fr/plf-2027-le-senat-vote-a-lunanimite-le-maintien-des-contrats-photovoltaiques-historiques-s6-et-s10/",
+   "sourceTitre": "Tecsol Quotidien – PLF 2027 : maintien des contrats photovoltaïques S6 et S10",
+   "theme": "autre",
+   "resume": "<p>Le <b>6 décembre<\/b>, le Sénat a examiné l'<span class=\"ref\">art. 82<\/span> du PLF 2027, par lequel le Gouvernement voulait réduire le coût du soutien public au photovoltaïque. Selon la presse, les amendements de suppression totale de l'article ont été rejetés (<b>245 voix contre 45<\/b>).<\/p><p>Le Sénat a en revanche supprimé, par des amendements identiques votés à l'unanimité (<b>341 voix contre 0<\/b>), la <b>résiliation en 2027 des contrats d'achat S06 et S10<\/b> (alinéas 1 à 13 : <b>II-301 rect. bis<\/b>, <b>II-675 rect. bis<\/b>). Il a aussi supprimé la <b>révision des tarifs des contrats S21<\/b> (alinéas 14 à 19 : <b>II-49<\/b> de la commission des finances et amendements identiques) et la baisse des primes en cas de prix négatifs, selon le cabinet Gossement. Un amendement du Gouvernement (<b>II-1184 rect.<\/b>) ouvre une indexation pour des lauréats d'appels d'offres.<\/p><p>Le Premier ministre attendait près de <b>1,8 Md€<\/b> d'économies de la mesure : le point devrait revenir en CMP ou dans un texte retenu au 49.3.<\/p>",
+   "refs": [
+    "PLF 2027, art. 82",
+    "Code de l'énergie, art. L. 314-1 s."
+   ],
+   "retenir": "Pour les producteurs et les fonds investis dans le solaire, la remise en cause des contrats S06, S10 et S21 est écartée au Sénat, mais l'arbitrage final reste ouvert jusqu'à la CMP.",
+   "amdts": [
+    "photovolta",
+    "II-301",
+    "II-49"
+   ],
+   "cards": [
+    {
+     "q": "Qu'a supprimé le Sénat dans l'article 82 ?",
+     "a": "<p>La résiliation des contrats d'achat S06 et S10 (amendements II-301 rect. bis et II-675 rect. bis, votés à l'unanimité selon la presse), la révision des tarifs des contrats S21 (II-49 et identiques) et, selon le cabinet Gossement, la baisse des primes versées en période de prix négatifs. L'article lui-même n'est pas supprimé.<\/p>"
+    },
+    {
+     "q": "Pourquoi le sujet intéresse-t-il le conseil d'affaires ?",
+     "a": "<p>Les revenus garantis de ces contrats fondent la valorisation des sociétés de projet et des portefeuilles solaires, ainsi que leur financement bancaire. Tant que le texte définitif n'est pas connu, les due diligences et les garanties de passif en cours doivent intégrer le risque d'une révision rétablie en CMP ou par 49.3.<\/p>"
+    },
+    {
+     "q": "La mesure peut-elle revenir ?",
+     "a": "<p>Oui. Le Gouvernement en attendait près de 1,8 Md€ d'économies et la version du Sénat n'est pas définitive : la commission mixte paritaire, ou un texte retenu par le Gouvernement en cas de 49.3, pourra rétablir tout ou partie du dispositif.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel a été le sort des amendements de suppression totale de l'article 82 au Sénat ?",
+     "o": [
+      "Adoptés à l'unanimité",
+      "Rejetés",
+      "Retirés par leurs auteurs",
+      "Déclarés irrecevables"
+     ],
+     "c": 1,
+     "e": "Selon la presse, la suppression totale a été rejetée par 245 voix contre 45 ; le Sénat a préféré supprimer certains alinéas."
+    },
+    {
+     "q": "Quels contrats le Sénat a-t-il soustraits à la résiliation prévue en 2027 ?",
+     "o": [
+      "Les contrats S21 seulement",
+      "Les contrats éoliens en mer",
+      "Les contrats S06 et S10",
+      "Les contrats de complément de rémunération"
+     ],
+     "c": 2,
+     "e": "Les amendements II-301 rect. bis et II-675 rect. bis suppriment les alinéas 1 à 13, qui prévoyaient la résiliation des contrats S06 et S10."
+    }
+   ]
+  },
+  {
    "id": "2026-12-06-senat-outremer-solidarites",
    "date": "2026-12-06",
-   "titre": "Sénat, 5 et 6 décembre : agriculture, solidarités et outre-mer, la fiscalité des affaires reste hors champ",
+   "titre": "Sénat, 5 et 6 décembre : crédits, solidarités, photovoltaïque et CPF, sans mesure d'IS",
    "source": "https://www.senat.fr/amendements/2026-2027/155/accueil.html",
    "sourceTitre": "Sénat – amendements au PLF 2027 (texte n° 155)",
    "theme": "autre",
-   "resume": "<p>Le Sénat a poursuivi la seconde partie du PLF 2027. Selon le jeu d'amendements publié par le Sénat, <b>107 amendements<\/b> ont été adoptés et <b>142<\/b> rejetés le <b>5 décembre<\/b> ; le <b>6 décembre<\/b>, <b>9<\/b> adoptions et <b>17<\/b> rejets.<\/p><p>Les adoptions concernent surtout les crédits des missions (<span class=\"ref\">art. 58, état B<\/span>) : agriculture, solidarités et outre-mer (fonds de secours, service militaire adapté, observatoires des prix). Après l'<span class=\"ref\">art. 87<\/span>, deux articles additionnels touchent l'allocation aux adultes handicapés (<b>II-122 rect.<\/b>, <b>II-1349 rect. bis<\/b>). Des amendements instaurant une dégressivité du RSA ont été rejetés (<b>II-2485 rect. bis<\/b>, <b>II-388 rect. ter<\/b>).<\/p><p><b>Aucune disposition d'IS, de plus-values, de transmission ou de crédit d'impôt<\/b> n'a été votée : le volet fiscal reste celui de la première partie adoptée le 29 novembre. Le vote sur l'ensemble est prévu le <b>9 décembre<\/b>.<\/p>",
+   "resume": "<p>Le Sénat a poursuivi la seconde partie du PLF 2027. Selon le jeu d'amendements publié par le Sénat, <b>107 amendements<\/b> ont été adoptés et <b>142<\/b> rejetés le <b>5 décembre<\/b> ; le <b>6 décembre<\/b>, <b>100<\/b> adoptions et <b>123<\/b> rejets (chiffres corrigés le 7 décembre, la base ayant été complétée), dont l'<span class=\"ref\">art. 82<\/span> sur le photovoltaïque et l'<span class=\"ref\">art. 89<\/span> sur le CPF.<\/p><p>Les adoptions concernent surtout les crédits des missions (<span class=\"ref\">art. 58, état B<\/span>) : agriculture, solidarités et outre-mer (fonds de secours, service militaire adapté, observatoires des prix). Après l'<span class=\"ref\">art. 87<\/span>, deux articles additionnels touchent l'allocation aux adultes handicapés (<b>II-122 rect.<\/b>, <b>II-1349 rect. bis<\/b>). Des amendements instaurant une dégressivité du RSA ont été rejetés (<b>II-2485 rect. bis<\/b>, <b>II-388 rect. ter<\/b>).<\/p><p><b>Aucune disposition d'IS, de plus-values, de transmission ou de crédit d'impôt<\/b> n'a été votée : le volet fiscal reste celui de la première partie adoptée le 29 novembre. Le vote sur l'ensemble est prévu le <b>9 décembre<\/b>.<\/p>",
    "refs": [
     "PLF 2027, art. 58 (état B)",
     "PLF 2027, art. additionnels après l'art. 87"
