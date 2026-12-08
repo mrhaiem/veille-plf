@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : article 82 (photovoltaïque) réécrit le 6 décembre, annonces de Matignon le 7, vote solennel le 9",
-  "texte": "Le 6 décembre, le Sénat a supprimé à l'unanimité la résiliation des contrats solaires S06 et S10 et la révision des contrats S21, sans toucher à la fiscalité des entreprises. Le Premier ministre présente ce 7 décembre des mesures pour lycéens et étudiants intégrées au budget, avant le vote sur l'ensemble du 9 décembre.",
+  "titre": "Sénat : fin de la seconde partie et vote sur l'ensemble le 9 décembre ; 2 Md€ de mesures jeunesse annoncées le 7",
+  "texte": "Le 7 décembre, le Premier ministre a annoncé environ 2 Md€ de crédits pour lycéens et étudiants, à intégrer par amendements du Gouvernement. Le Sénat vote l'ensemble du PLF le 9 décembre, avant une CMP ; aucune nouvelle mesure de fiscalité des entreprises n'a été votée depuis le 6 décembre.",
   "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
-  "majLe": "2026-12-07T06:40:00Z",
+  "majLe": "2026-12-08T06:32:49Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -52,8 +52,8 @@ window.VEILLE = {
    },
    {
     "date": "7 déc.",
-    "label": "Conférence de presse du Premier ministre : mesures lycéens et étudiants intégrées au budget",
-    "etat": "encours"
+    "label": "Conférence de presse du Premier ministre : environ 2 Md€ pour lycéens et étudiants, par amendements",
+    "etat": "fait"
    },
    {
     "date": "9 déc.",
@@ -1691,6 +1691,28 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-08",
+   "titre": "Mesures jeunesse : 2 Md€ de dépenses nouvelles, toujours rien sur l'IS avant le vote du Sénat le 9 décembre",
+   "intro": "Le Sénat termine la seconde partie et vote l'ensemble le 9 décembre ; le Gouvernement ajoute par amendements des crédits pour lycéens et étudiants.",
+   "items": [
+    {
+     "phrase": "7 déc. : le Premier ministre annonce environ 2 Md€ de crédits pour l'éducation et le supérieur, par amendements du Gouvernement, sans financement précisé ; la pression sur les recettes (surtaxe d'IS, holdings) persiste.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Sénat, 7-8 déc. : les amendements adoptés portent sur des crédits de missions, l'art. 80 (harkis) et France 2030 ; aucune mesure d'IS, de plus-values ou de transmission.",
+     "num": "",
+     "cle": "holding"
+    },
+    {
+     "phrase": "Vérification : base de l'Assemblée inchangée (dernier sort au 4 nov.), statuts de la sélection conformes ; la « niche Copé » (I-CF1737) reste adoptée en commission mais rejetée en séance.",
+     "num": "I-CF1737",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "titre": "Sénat : le photovoltaïque sauvé, Matignon annonce ses mesures jeunesse avant le vote du 9 décembre",
    "intro": "Le Sénat achève la seconde partie et vote l'ensemble le 9 décembre ; le Premier ministre présente ce 7 décembre (15 h 30) des mesures pour lycéens et étudiants intégrées au budget.",
@@ -2547,41 +2569,61 @@ window.VEILLE = {
      "cle": "I-3699"
     }
    ]
-  },
-  {
-   "date": "2026-11-06",
-   "titre": "Le PLF 2027 rejeté à l'Assemblée : tous les amendements tombent",
-   "intro": "Mercredi 4 novembre au soir, l'Assemblée a rejeté la partie recettes par 458 voix contre 0 ; le Sénat examinera le texte initial du Gouvernement à partir du 20 novembre.",
-   "items": [
-    {
-     "phrase": "Rejet : la première partie n'ayant pas été adoptée, le projet est rejeté en première lecture et la seconde partie n'est pas examinée ; aucun amendement voté par les députés n'est conservé.",
-     "num": "",
-     "cle": ""
-    },
-    {
-     "phrase": "Transmission : retour à la rédaction initiale, y compris pour les articles que les députés avaient supprimés (reconduction de la contribution exceptionnelle des grandes entreprises, plafonnement LMNP).",
-     "num": "",
-     "cle": ""
-    },
-    {
-     "phrase": "Apport-cession : la réécriture du rapporteur général (I-3089) tombe ; c'est l'article 5 initial qui est sur la table au Sénat.",
-     "num": "I-3089",
-     "cle": "I-3089"
-    },
-    {
-     "phrase": "Holdings patrimoniales : l'extension de la taxe à la trésorerie (I-3807) tombe et paraît peu susceptible d'être reprise.",
-     "num": "I-3807",
-     "cle": "I-3807"
-    },
-    {
-     "phrase": "Innovation : CIR « jeunes docteurs » (I-3658) et crédit d'impôt innovation pour les ETI (I-3659) tombent, mais ont de bonnes chances d'être redéposés au Sénat.",
-     "num": "I-3658",
-     "cle": "I-3658"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-07-lecornu-mesures-jeunesse",
+   "date": "2026-12-07",
+   "titre": "Lycéens et étudiants : environ 2 Md€ de crédits ajoutés au budget 2027 par amendements du Gouvernement",
+   "source": "https://franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html",
+   "sourceTitre": "franceinfo – Sébastien Lecornu annonce une série de mesures pour les lycées et les universités",
+   "theme": "autre",
+   "resume": "<p>Lors de sa conférence de presse du <b>7 décembre<\/b>, le Premier ministre a présenté des mesures pour répondre à la mobilisation des lycéens et des étudiants. Selon la presse, environ <b>2 Md€<\/b> de crédits supplémentaires seraient ouverts sur 2026-2027 pour l'Éducation nationale et l'Enseignement supérieur, par une série d'<b>amendements du Gouvernement<\/b> au PLF 2027.<\/p><p>Parmi les mesures rapportées : <b>100 000 boursiers de plus<\/b> à compter de la rentrée 2027 et l'<b>indexation sur les prix<\/b> des montants et des plafonds de ressources des bourses, des places supplémentaires dans le supérieur, un plan immobilier universitaire et un fonds d'urgence pour des lycées prioritaires.<\/p><p>Les articles consultés ne précisent pas le <b>financement<\/b> de ces dépenses. Aucune mesure de <b>fiscalité des entreprises<\/b> n'est annoncée ; le texte doit être voté par le Sénat le <b>9 décembre<\/b>, avant une CMP ou un éventuel <span class=\"ref\">49.3<\/span>.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 47"
+   ],
+   "retenir": "Ces dépenses nouvelles, non gagées à ce stade, accroissent la pression pour trouver des recettes dans le compromis final : la surtaxe d'IS et la taxation des holdings restent à surveiller.",
+   "amdts": [
+    "surtaxe",
+    "holding"
+   ],
+   "cards": [
+    {
+     "q": "Comment ces mesures entreront-elles dans le budget ?",
+     "a": "<p>Par des amendements du Gouvernement au PLF 2027, selon la presse, pour environ 2 Md€ de crédits sur 2026-2027. Le Sénat achevant la seconde partie, ces ajouts pourraient aussi être repris dans un texte de compromis en CMP ou retenu au titre du 49.3.<\/p>"
+    },
+    {
+     "q": "Quel impact pour la fiscalité des affaires ?",
+     "a": "<p>Aucun impact direct : il s'agit de dépenses. Mais le Gouvernement maintient un objectif de déficit de 5 % du PIB, et le financement n'est pas précisé dans les sources consultées. Les arbitrages de recettes avec le PS pourraient donc encore toucher l'IS ou les holdings.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Selon la presse, quel montant de crédits supplémentaires le Gouvernement a-t-il annoncé le 7 décembre pour l'éducation et le supérieur ?",
+     "o": [
+      "Environ 6 Md€, prélevés sur les économies supplémentaires",
+      "Environ 2 Md€ sur 2026-2027",
+      "Environ 500 M€ sur la seule année 2027",
+      "Aucun crédit, seulement des mesures réglementaires"
+     ],
+     "c": 1,
+     "e": "La presse fait état d'environ 2 Md€ de crédits supplémentaires sur 2026-2027, ouverts par amendements du Gouvernement."
+    },
+    {
+     "q": "Quelle mesure sur les bourses a été rapportée ?",
+     "o": [
+      "Leur suppression pour les étudiants de master",
+      "Leur gel en 2027",
+      "Leur indexation sur les prix et 100 000 boursiers de plus",
+      "Leur transformation en crédit d'impôt remboursable pour les familles modestes"
+     ],
+     "c": 2,
+     "e": "Montants et plafonds de ressources seraient indexés sur les prix, avec 100 000 boursiers supplémentaires dès la rentrée 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-07-senat-photovoltaique-art82",
    "date": "2026-12-07",
