@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : fin de la seconde partie et vote sur l'ensemble le 9 décembre ; 2 Md€ de mesures jeunesse annoncées le 7",
-  "texte": "Le 7 décembre, le Premier ministre a annoncé environ 2 Md€ de crédits pour lycéens et étudiants, à intégrer par amendements du Gouvernement. Le Sénat vote l'ensemble du PLF le 9 décembre, avant une CMP ; aucune nouvelle mesure de fiscalité des entreprises n'a été votée depuis le 6 décembre.",
-  "alerte": "Un 49.3 sur un texte de compromis, une ordonnance après le 17 décembre ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
-  "majLe": "2026-12-08T06:32:49Z",
+  "titre": "Sénat : vote sur l'ensemble du PLF le 9 décembre, CMP ensuite ; rien de nouveau sur la fiscalité des affaires les 8 et 9",
+  "texte": "Le Sénat a terminé les missions le 8 décembre et examiné le 9 au matin les articles de la seconde partie, sans adopter de mesure d'IS, de plus-values ou de transmission. Après le vote sur l'ensemble prévu le 9 décembre, une CMP doit se réunir ; le décompte du délai de 70 jours (10 ou 17 décembre) est discuté.",
+  "alerte": "Un 49.3 sur un texte de compromis, des ordonnances (art. 47 C) ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
+  "majLe": "2026-12-09T06:45:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -43,7 +43,7 @@ window.VEILLE = {
    {
     "date": "30 nov.",
     "label": "Sénat : 2e partie en séance (30 nov. – 9 déc.) ; consultations à Matignon (30 nov. – 3 déc.)",
-    "etat": "encours"
+    "etat": "fait"
    },
    {
     "date": "2 déc.",
@@ -57,8 +57,8 @@ window.VEILLE = {
    },
    {
     "date": "9 déc.",
-    "label": "Sénat : vote solennel",
-    "etat": ""
+    "label": "Sénat : articles de la seconde partie puis vote sur l'ensemble",
+    "etat": "encours"
    },
    {
     "date": "mi-déc.",
@@ -67,7 +67,7 @@ window.VEILLE = {
    },
    {
     "date": "17 déc.",
-    "label": "Fin du délai de 70 jours (art. 47 C) : ordonnances possibles",
+    "label": "Fin du délai de 70 jours (art. 47 C) selon le décompte le plus courant (une autre lecture retient le 10 déc.) : ordonnances possibles",
     "etat": ""
    }
   ]
@@ -1687,9 +1687,60 @@ window.VEILLE = {
    "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-29.html",
    "sourceTitre": "Sénat — amendement",
    "ajoute": "2026-11-16T06:30:00Z"
+  },
+  {
+   "id": "senat-ii1604-aides-etnc",
+   "num": "Sénat n° II-1604",
+   "titre": "Aides publiques aux entreprises liées à un État non coopératif : le Sénat refuse la conditionnalité",
+   "objet": "L'amendement interdisait que les crédits 2027 financent des subventions directes, avances remboursables ou prêts nouveaux au profit d'entreprises liées à des États et territoires non coopératifs au sens de la loi fiscale. Il a été rejeté en séance le 9 décembre.",
+   "pratique": "Pas de nouvelle condition d'implantation fiscale pour l'accès aux aides directes de l'État en 2027 dans le texte du Sénat ; le sujet de la conditionnalité des aides pourrait toutefois revenir dans la négociation finale.",
+   "statut": "rejete",
+   "articlePLF": "après art. 70",
+   "cgi": "CGI, art. 238-0 A",
+   "auteurs": "Fabien Gay",
+   "groupe": "CRCE-K",
+   "gouv": "",
+   "theme": "international",
+   "etape": "Sénat, séance publique 1re lecture (2e partie)",
+   "date": "2026-12-09",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1604.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-09T06:45:00Z"
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-09",
+   "titre": "Sénat : texte figé avant le vote du 9 décembre, aucune mesure nouvelle d'IS ; débat sur les ordonnances",
+   "intro": "Le Sénat a achevé les missions le 8 décembre et les articles de la seconde partie le 9 au matin ; le vote sur l'ensemble et la CMP suivent.",
+   "items": [
+    {
+     "phrase": "Sénat, 9 déc. : la conditionnalité des aides directes de l'État aux entreprises liées à un État non coopératif (II-1604) est rejetée ; pas de nouvelle condition d'implantation fiscale dans le texte du Sénat.",
+     "num": "Sénat n° II-1604",
+     "cle": "II-1604"
+    },
+    {
+     "phrase": "Sénat, 9 déc. : suppression de la faculté de rétablir par décret des économies suspendues pour 2027 (II-2604, art. 74) ; la commission refuse le budget « réversible ».",
+     "num": "",
+     "cle": "Sénat"
+    },
+    {
+     "phrase": "Sénat, 9 déc. : 20 % de l'IFER des parcs éoliens et solaires renouvelés réservés aux communes d'accueil (II-505), sans changement du montant dû par les exploitants.",
+     "num": "",
+     "cle": "IFER"
+    },
+    {
+     "phrase": "Procédure : vote sur l'ensemble le 9 déc., puis CMP ; le délai de 70 jours est décompté au 17 déc. (ou au 10 déc. selon une autre lecture) et la possibilité d'une ordonnance après censure est discutée.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Vérification : base de l'Assemblée inchangée (dernier sort au 4 nov.), statuts de la sélection conformes ; la « niche Copé » (I-CF1737) reste adoptée en commission mais rejetée en séance.",
+     "num": "I-CF1737",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "titre": "Mesures jeunesse : 2 Md€ de dépenses nouvelles, toujours rien sur l'IS avant le vote du Sénat le 9 décembre",
@@ -2542,36 +2593,125 @@ window.VEILLE = {
      "cle": "Sénat"
     }
    ]
-  },
-  {
-   "date": "2026-11-07",
-   "titre": "Entre l'Assemblée et le Sénat : tri des derniers votes des 3 et 4 novembre",
-   "intro": "Le texte rejeté le 4 novembre attend l'examen du Sénat sur la rédaction initiale du Gouvernement ; aucune nouvelle étape n'est intervenue depuis hier.",
-   "items": [
-    {
-     "phrase": "Sélection vérifiée contre la base officielle : statuts et dates concordent, aucun amendement adopté en séance n'a été rejeté depuis ; I-CF1737 reste rejeté en séance après son adoption en commission.",
-     "num": "I-CF1737",
-     "cle": "I-CF1737"
-    },
-    {
-     "phrase": "Facturation électronique : des amendements adoptés le 3 novembre dispensaient de plateforme agréée les assujettis sans TVA collectée ; ils tombent, mais le sujet reste ouvert pour le Sénat.",
-     "num": "I-1729, I-2894",
-     "cle": "I-1729"
-    },
-    {
-     "phrase": "Plateformes numériques : agrégation des comptes multiples et déclaration de la catégorie des biens vendus (art. 1649 ter A), adoptées puis tombées.",
-     "num": "I-3873, I-3874",
-     "cle": "I-3874"
-    },
-    {
-     "phrase": "Retenue à la source sur droits d'auteur versés à des organismes étrangers (art. 31) : ajustements adoptés le 3 novembre, sans effet depuis le rejet du texte.",
-     "num": "I-3699, I-3639",
-     "cle": "I-3699"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-09-senat-seconde-partie-fin",
+   "date": "2026-12-09",
+   "titre": "Sénat, 8 et 9 décembre : fin des missions et articles de la seconde partie, sans mesure de fiscalité des affaires",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/accueil.html",
+   "sourceTitre": "Sénat — amendements au PLF 2027 (texte n° 155)",
+   "theme": "procedure",
+   "resume": "<p>Le <b>8 décembre<\/b>, le Sénat a terminé l'examen des crédits des missions (recherche et enseignement supérieur, sport et jeunesse, anciens combattants, médias) : selon le jeu d'amendements publié, <b>44 adoptions<\/b> pour 146 rejets, dont les amendements du Gouvernement traduisant les mesures pour les étudiants (<b>II-2917 à II-2921<\/b>) et la revalorisation des plafonds d'emplois de l'État (<b>II-2943<\/b>), réduite par le sous-amendement de la commission (<b>II-2966<\/b>).<\/p><p>Le <b>9 décembre<\/b> au matin, les articles de la seconde partie ont été examinés : la commission a fait supprimer la faculté de rétablir par décret des économies suspendues pour 2027 (<b>II-2604<\/b>, art. 74), critiquant le budget dit « réversible ». Un amendement répartit autrement l'<span class=\"ref\">IFER<\/span> des parcs éoliens et solaires renouvelés au profit des communes (<b>II-505<\/b>).<\/p><p>Ont été rejetés la conditionnalité des aides directes aux entreprises liées à un <b>État non coopératif<\/b> (<b>II-1604<\/b>) et l'extension du rapport annuel sur les aides aux entreprises aux interventions de <b>Bpifrance<\/b> (<b>II-2802<\/b>). Aucune mesure d'IS, de plus-values ou de transmission.<\/p>",
+   "refs": [
+    "CGI, art. 1519 D",
+    "CGI, art. 238-0 A",
+    "LOLF, art. 34"
+   ],
+   "retenir": "Le texte du Sénat qui servira de base à la CMP est désormais figé : il ne contient aucune nouvelle mesure de fiscalité des affaires depuis le vote de la première partie le 29 novembre.",
+   "amdts": [
+    "II-1604",
+    "Sénat",
+    "IFER"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi la suppression de la clause « réversible » (II-2604) compte-t-elle ?",
+     "a": "<p>L'article 74 permettait de rétablir par décret, en cours d'année, certaines revalorisations suspendues pour 2027. La commission des finances du Sénat estime qu'une économie votée ne peut être présentée comme provisoire. Le signal concerne la méthode budgétaire du Gouvernement, pas directement la fiscalité des entreprises.<\/p>"
+    },
+    {
+     "q": "Quel impact pour les entreprises de l'IFER renouvelée (II-505) ?",
+     "a": "<p>L'amendement ne modifie pas le montant de l'imposition forfaitaire sur les entreprises de réseaux : il réserve aux communes d'accueil 20 % du produit pour les parcs éoliens ou photovoltaïques renouvelés, y compris à puissance égale ou inférieure. L'enjeu est surtout l'acceptabilité locale des projets de renouvellement.<\/p>"
+    },
+    {
+     "q": "Que devient la conditionnalité des aides publiques ?",
+     "a": "<p>L'amendement II-1604 aurait interdit les subventions, avances et prêts nouveaux de l'État aux entreprises liées à un État ou territoire non coopératif. Son rejet laisse le droit inchangé dans le texte du Sénat, mais le thème, porté à gauche, pourrait revenir dans une négociation de compromis.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel était l'objet de l'amendement II-2604 adopté le 9 décembre ?",
+     "o": [
+      "Supprimer la faculté de rétablir par décret des économies suspendues pour 2027",
+      "Créer une surtaxe d'IS pour les grandes entreprises",
+      "Relever le plafond d'emplois de l'État de 1 831 ETPT",
+      "Étendre le pacte Papin aux sociétés coopératives et à leurs salariés repreneurs en 2027"
+     ],
+     "c": 0,
+     "e": "II-2604 supprime le second alinéa de l'article 74, qui permettait de revenir par décret sur certaines économies (aides au logement, prime d'activité)."
+    },
+    {
+     "q": "Qu'a décidé le Sénat sur la conditionnalité des aides aux entreprises liées à un État non coopératif (II-1604) ?",
+     "o": [
+      "Il l'a adoptée contre l'avis du Gouvernement",
+      "Il l'a renvoyée à un rapport",
+      "Il l'a rejetée",
+      "Il l'a transformée en amende fiscale"
+     ],
+     "c": 2,
+     "e": "L'amendement II-1604 a été rejeté en séance le 9 décembre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-ordonnance-apres-censure",
+   "date": "2026-12-09",
+   "titre": "Budget 2027 : une ordonnance resterait-elle possible après une censure ? Le débat sur l'article 47",
+   "source": "https://www.village-justice.com/articles/budget-2027-ordonnance-ultime-recours-meme-apres-une-censure,59727.html",
+   "sourceTitre": "Village de la Justice – Budget 2027 : l'ordonnance, ultime recours même après une censure ? (F. Boulin)",
+   "theme": "procedure",
+   "resume": "<p>Dans une tribune, un avocat s'interroge sur la possibilité de mettre en vigueur le budget par <b>ordonnance<\/b> après une motion de censure. L'<span class=\"ref\">article 47, al. 3, de la Constitution<\/span> ne l'autorise que si le Parlement ne s'est pas prononcé dans un délai de <b>70 jours<\/b> : toute la question est de savoir si une censure vaut rejet implicite du texte, ce qui fermerait cette voie.<\/p><p>Le décompte du délai lui-même est discuté : la presse retient majoritairement le <b>17 décembre à minuit<\/b>, une autre lecture le fixe au <b>10 décembre<\/b>. Selon Public Sénat, le Premier ministre présente l'ordonnance comme un outil de dernier recours, et le PS a annoncé qu'il censurerait le Gouvernement s'il y recourait.<\/p><p>Pour les entreprises, la voie retenue (CMP, <span class=\"ref\">49.3<\/span>, ordonnance ou loi spéciale) déterminera quelles mesures fiscales entreront en vigueur au 1er janvier 2027.<\/p>",
+   "refs": [
+    "Constitution, art. 47, al. 3",
+    "Constitution, art. 49, al. 3",
+    "LOLF, art. 45"
+   ],
+   "retenir": "Tant que la voie d'adoption n'est pas connue, il faut raisonner sur plusieurs scénarios pour les opérations de fin d'année : texte de compromis, ordonnance reprenant le projet ou loi spéciale sans mesure nouvelle.",
+   "amdts": [
+    "surtaxe",
+    "holding",
+    "Papin"
+   ],
+   "cards": [
+    {
+     "q": "Que prévoit l'article 47, al. 3, de la Constitution ?",
+     "a": "<p>Si le Parlement ne s'est pas prononcé dans les 70 jours suivant le dépôt du projet de loi de finances, ses dispositions peuvent être mises en vigueur par ordonnance. La tribune se demande si une censure du Gouvernement doit être regardée comme une prise de position du Parlement, ce qui priverait l'exécutif de cette voie.<\/p>"
+    },
+    {
+     "q": "Pourquoi deux dates (10 ou 17 décembre) ?",
+     "a": "<p>Les sources ne retiennent pas le même point de départ ni les mêmes suspensions pour calculer les 70 jours. Public Sénat et la plupart des médias visent le 17 décembre à minuit ; une autre analyse retient le 10 décembre. L'écart conditionne la date à partir de laquelle une ordonnance serait juridiquement envisageable.<\/p>"
+    },
+    {
+     "q": "Quelle conséquence pratique pour le conseil ?",
+     "a": "<p>Selon le scénario, le contenu fiscal applicable en 2027 diffère : une ordonnance reprendrait le projet (éventuellement amendé), une loi spéciale ne permettrait que la perception des impôts existants. Il est prudent de différer les décisions dépendant des mesures en discussion (Papin, surtaxe d'IS, holdings) jusqu'au texte définitif.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle condition l'article 47, al. 3, pose-t-il au recours à l'ordonnance ?",
+     "o": [
+      "L'accord préalable du Conseil constitutionnel",
+      "Que le Parlement ne se soit pas prononcé dans les 70 jours",
+      "Un vote conforme du Sénat",
+      "Le rejet du texte en commission mixte paritaire, quel que soit le délai écoulé depuis le dépôt"
+     ],
+     "c": 1,
+     "e": "L'ordonnance n'est possible que si le Parlement ne s'est pas prononcé dans le délai de 70 jours."
+    },
+    {
+     "q": "Selon Public Sénat, comment le PS réagirait-il à une mise en vigueur du budget par ordonnance ?",
+     "o": [
+      "Il voterait la censure",
+      "Il s'abstiendrait",
+      "Il saisirait le Conseil d'État",
+      "Il demanderait une seconde délibération"
+     ],
+     "c": 0,
+     "e": "Le PS a annoncé qu'il censurerait le Gouvernement en cas de recours aux ordonnances pour le budget 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-07-lecornu-mesures-jeunesse",
    "date": "2026-12-07",
