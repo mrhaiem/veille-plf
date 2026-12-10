@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : vote sur l'ensemble du PLF le 9 décembre, CMP ensuite ; rien de nouveau sur la fiscalité des affaires les 8 et 9",
-  "texte": "Le Sénat a terminé les missions le 8 décembre et examiné le 9 au matin les articles de la seconde partie, sans adopter de mesure d'IS, de plus-values ou de transmission. Après le vote sur l'ensemble prévu le 9 décembre, une CMP doit se réunir ; le décompte du délai de 70 jours (10 ou 17 décembre) est discuté.",
-  "alerte": "Un 49.3 sur un texte de compromis, des ordonnances (art. 47 C) ou une loi spéciale restent possibles : les concessions fiscales attendues par le PS pourraient durcir la surtaxe d'IS ou la taxation des holdings par rapport au texte du Sénat.",
-  "majLe": "2026-12-09T06:45:00Z",
+  "titre": "Sénat : PLF 2027 adopté le 9 décembre (188 – 123) ; CMP en échec, nouvelle lecture et 49.3 attendus à l'Assemblée le 11 décembre",
+  "texte": "Le Sénat a adopté l'ensemble du PLF le 9 décembre, puis la commission mixte paritaire a échoué le soir même. Le texte revient en nouvelle lecture à l'Assemblée, où le Premier ministre devrait recourir au 49.3 le 11 décembre, avant des motions de censure le 14 et une adoption définitive envisagée vers les 18-19 décembre.",
+  "alerte": "Le texte soumis au 49.3 peut s'écarter de la version du Sénat (surtaxe d'IS, holdings, Dutreil) pour obtenir la non-censure ; ordonnances (art. 47) possibles si le délai de 70 jours expire le 17 décembre.",
+  "majLe": "2026-12-10T06:45:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -57,17 +57,27 @@ window.VEILLE = {
    },
    {
     "date": "9 déc.",
-    "label": "Sénat : articles de la seconde partie puis vote sur l'ensemble",
+    "label": "Sénat : PLF adopté en 1re lecture (188 – 123) ; CMP en échec le soir même",
+    "etat": "fait"
+   },
+   {
+    "date": "11 déc.",
+    "label": "Assemblée : nouvelle lecture, 49.3 annoncé",
     "etat": "encours"
    },
    {
-    "date": "mi-déc.",
-    "label": "Commission mixte paritaire",
+    "date": "14 déc.",
+    "label": "Examen des motions de censure",
     "etat": ""
    },
    {
     "date": "17 déc.",
-    "label": "Fin du délai de 70 jours (art. 47 C) selon le décompte le plus courant (une autre lecture retient le 10 déc.) : ordonnances possibles",
+    "label": "Fin du délai de 70 jours (art. 47 C) : ordonnances possibles au-delà",
+    "etat": ""
+   },
+   {
+    "date": "18-19 déc.",
+    "label": "Lecture définitive envisagée, puis Conseil constitutionnel",
     "etat": ""
    }
   ]
@@ -1710,6 +1720,33 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-10",
+   "titre": "Sénat : PLF adopté (188 – 123) ; CMP en échec, 49.3 attendu le 11 décembre",
+   "intro": "Le Sénat a voté le PLF 2027 le 9 décembre ; la CMP du soir a échoué et le texte revient en nouvelle lecture à l'Assemblée.",
+   "items": [
+    {
+     "phrase": "Sénat, 9 déc. : le PLF 2027 est adopté par 188 voix contre 123 (32 abstentions), avec la surtaxe d'IS des grands groupes (environ 5 Md€) et le pacte Papin dans sa version.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "CMP, 9 déc. au soir : échec en une heure environ ; le texte repart en nouvelle lecture à l'Assemblée, où le Gouvernement choisira les apports du Sénat qu'il garde.",
+     "num": "",
+     "cle": "Sénat"
+    },
+    {
+     "phrase": "Calendrier : 49.3 annoncé le vendredi 11 déc., motions de censure le 14, fin du délai de 70 jours le 17 et adoption définitive envisagée vers les 18-19 déc. : ne pas figer d'opérations sur le texte du Sénat.",
+     "num": "",
+     "cle": "Dutreil"
+    },
+    {
+     "phrase": "Vérification : base de l'Assemblée inchangée (dernier sort au 4 nov.), aucun nouvel amendement adopté à trier, statuts de la sélection conformes ; la « niche Copé » (I-CF1737) reste adoptée en commission mais rejetée en séance.",
+     "num": "I-CF1737",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "titre": "Sénat : texte figé avant le vote du 9 décembre, aucune mesure nouvelle d'IS ; débat sur les ordonnances",
    "intro": "Le Sénat a achevé les missions le 8 décembre et les articles de la seconde partie le 9 au matin ; le vote sur l'ensemble et la CMP suivent.",
@@ -2576,26 +2613,121 @@ window.VEILLE = {
      "cle": "Art. 29"
     }
    ]
-  },
-  {
-   "date": "2026-11-08",
-   "titre": "Pause avant le Sénat : contrôle de la sélection",
-   "intro": "Aucune nouvelle étape depuis le rejet du 4 novembre ; la commission des finances du Sénat doit examiner les articles de la première partie le 12 novembre selon son site, la séance publique étant annoncée à partir du 20 novembre selon les sources consultées.",
-   "items": [
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle : les statuts et dates concordent, sauf quatre numéros introuvables sous cette forme dans la base (I-2305, I-784, I-4006, I-2592), à vérifier avant de s'y référer.",
-     "num": "I-2305, I-784, I-4006, I-2592",
-     "cle": "I-2305"
-    },
-    {
-     "phrase": "Aucun nouvel amendement adopté depuis le 4 novembre dans la base de l'Assemblée : tous ceux déjà listés sont tombés avec le rejet du texte et ne valent que comme pistes à surveiller au Sénat.",
-     "num": "",
-     "cle": "Sénat"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-09-senat-adopte-plf",
+   "date": "2026-12-09",
+   "titre": "Le Sénat adopte le PLF 2027 en première lecture (188 voix contre 123)",
+   "source": "https://www.franceinfo.fr/economie/budget/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-sur-lequel-le-premier-ministre-devrait-avoir-recours-au-49-3-a-l-assemblee_8322426.html",
+   "sourceTitre": "franceinfo — Budget 2027 : le Sénat adopte le projet de loi de finances",
+   "theme": "procedure",
+   "resume": "<p>Le <b>9 décembre 2026<\/b>, le Sénat a adopté l'ensemble du projet de loi de finances pour 2027 par <b>188 voix contre 123<\/b>, avec <b>32 abstentions<\/b>, au terme d'un scrutin public à la tribune. La lecture avait commencé au Palais du Luxembourg le 20 novembre ; la partie recettes avait été votée le 29 novembre (194 voix contre 119).<\/p><p>Selon le Gouvernement, le texte issu du Sénat porte le déficit public à <b>5,1 % du PIB<\/b>, pour un objectif maintenu à 5 % en 2027. Pour la fiscalité des affaires, la version sénatoriale conserve notamment la <span class=\"ref\">surtaxe d'IS<\/span> des grandes entreprises (environ 5 Md€, chiffre d'affaires d'au moins 1,5 Md€), la contribution du fret maritime plafonnée à 300 M€ et le <b>pacte Papin<\/b> de reprise par les salariés.<\/p><p>Ce vote n'est qu'une étape : faute d'accord en CMP le soir même, l'Assemblée aura le dernier mot, et le Premier ministre devrait engager sa responsabilité (49.3) sur un texte qui peut s'écarter de celui du Sénat.<\/p>",
+   "refs": [
+    "Constitution, art. 45",
+    "Constitution, art. 49, al. 3",
+    "CGI, art. 235 ter ZAA"
+   ],
+   "retenir": "La version du Sénat n'est pas le texte final : l'Assemblée, via un 49.3, retiendra la rédaction choisie par le Gouvernement, qui peut reprendre ou écarter les apports sénatoriaux.",
+   "amdts": [
+    "surtaxe",
+    "Papin",
+    "Sénat"
+   ],
+   "cards": [
+    {
+     "q": "Le vote du Sénat fige-t-il les mesures fiscales des entreprises ?",
+     "a": "<p>Non. Après l'échec de la CMP, le texte repart en nouvelle lecture à l'Assemblée. Le Gouvernement choisira, dans le texte sur lequel il engage sa responsabilité, les amendements du Sénat qu'il conserve. Les clients doivent donc attendre la lecture définitive avant d'arrêter leurs décisions.<\/p>"
+    },
+    {
+     "q": "Quelles mesures du texte sénatorial intéressent le plus les entreprises ?",
+     "a": "<p>La reconduction de la surtaxe d'IS des grands groupes, allégée par rapport à 2026 (environ 5 Md€), la contribution du fret maritime plafonnée à 300 M€ et la création du pacte Papin pour faciliter la reprise par les salariés. Ces dispositifs restent soumis à l'arbitrage final.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Par combien de voix le Sénat a-t-il adopté le PLF 2027 le 9 décembre ?",
+     "o": [
+      "194 voix contre 119",
+      "188 voix contre 123",
+      "458 voix contre 0",
+      "171 voix contre 140"
+     ],
+     "c": 1,
+     "e": "Le scrutin sur l'ensemble a donné 188 voix pour et 123 contre, avec 32 abstentions ; 194 – 119 était le vote sur la partie recettes du 29 novembre."
+    },
+    {
+     "q": "Quel déficit public le Gouvernement associe-t-il au texte voté par le Sénat ?",
+     "o": [
+      "4,7 % du PIB",
+      "5,4 % du PIB",
+      "5,1 % du PIB",
+      "5 % du PIB, soit l'objectif"
+     ],
+     "c": 2,
+     "e": "Le Gouvernement chiffre le déficit à 5,1 % du PIB avec le texte du Sénat, pour un objectif de 5 % en 2027."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-cmp-echec-493",
+   "date": "2026-12-09",
+   "titre": "Échec de la CMP sur le PLF 2027 : nouvelle lecture et 49.3 attendu à l'Assemblée",
+   "source": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-deputes-et",
+   "sourceTitre": "LCP — Budget 2027 : vers un nouveau 49.3 après l'échec des négociations",
+   "theme": "procedure",
+   "resume": "<p>Réunie le <b>9 décembre au soir<\/b>, la commission mixte paritaire n'est pas parvenue à un texte commun sur le PLF 2027 ; selon Public Sénat, les échanges ont duré environ une heure. Le texte revient donc en <b>nouvelle lecture<\/b> à l'Assemblée nationale.<\/p><p>Sébastien Lecornu, qui ne dispose pas d'une majorité, devrait recourir à l'<span class=\"ref\">article 49, alinéa 3<\/span> le <b>vendredi 11 décembre<\/b>, comme il l'a fait le 8 décembre sur le budget de la Sécurité sociale. Selon LCP, les motions de censure en réponse seraient examinées le <b>lundi 14 décembre<\/b>. Le délai de 70 jours de l'article 47 de la Constitution expire à minuit le <b>17 décembre<\/b> ; le président de la commission des finances, Éric Coquerel, envisage une adoption définitive vers les 18 et 19 décembre.<\/p><p>Le Rassemblement national a indiqué qu'il ne voterait pas les motions de censure de la gauche visant le budget de la Sécurité sociale, ce qui réduit le risque immédiat de chute du Gouvernement.<\/p>",
+   "refs": [
+    "Constitution, art. 45",
+    "Constitution, art. 47",
+    "Constitution, art. 49, al. 3"
+   ],
+   "retenir": "Le contenu fiscal définitif dépendra du texte retenu par le Gouvernement pour le 49.3 du 11 décembre : surveiller surtaxe d'IS, holdings et Dutreil dans cette version.",
+   "amdts": [
+    "surtaxe",
+    "Dutreil",
+    "holding"
+   ],
+   "cards": [
+    {
+     "q": "Que se passe-t-il après l'échec de la CMP ?",
+     "a": "<p>Le texte repart en nouvelle lecture à l'Assemblée, puis au Sénat, avant une lecture définitive où l'Assemblée a le dernier mot. Le Gouvernement peut engager sa responsabilité à chaque étape, et retenir dans son texte des amendements adoptés par l'une ou l'autre chambre.<\/p>"
+    },
+    {
+     "q": "Pourquoi le 17 décembre compte-t-il ?",
+     "a": "<p>C'est la fin du délai de 70 jours ouvert au Parlement par l'article 47 de la Constitution, selon le décompte retenu par la presse. Au-delà, les dispositions du projet pourraient être mises en vigueur par ordonnance, ce qui entretient la pression sur le calendrier des lectures.<\/p>"
+    },
+    {
+     "q": "Quel conseil donner aux clients dans l'intervalle ?",
+     "a": "<p>Éviter de figer des opérations sensibles (distributions, cessions, transmissions) sur la seule base du texte du Sénat. Les dates d'entrée en vigueur et les seuils peuvent encore changer dans la version soumise au 49.3, puis être contrôlés par le Conseil constitutionnel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quand le Premier ministre devrait-il engager sa responsabilité sur le PLF 2027 en nouvelle lecture ?",
+     "o": [
+      "Le 9 décembre au soir",
+      "Le 17 décembre à minuit",
+      "Le 14 décembre",
+      "Le vendredi 11 décembre"
+     ],
+     "c": 3,
+     "e": "La presse annonce un 49.3 le vendredi 11 décembre ; les motions de censure seraient examinées le lundi 14."
+    },
+    {
+     "q": "Quelle est l'issue de la CMP du 9 décembre sur le PLF 2027 ?",
+     "o": [
+      "Un échec, faute de texte commun",
+      "Un accord sur la partie recettes seulement, les crédits étant renvoyés en nouvelle lecture",
+      "Un accord complet sur l'ensemble du texte",
+      "Un report de la réunion à la semaine suivante"
+     ],
+     "c": 0,
+     "e": "Députés et sénateurs n'ont pas trouvé de version commune ; le texte revient en nouvelle lecture à l'Assemblée."
+    }
+   ]
+  },
   {
    "id": "2026-12-09-senat-seconde-partie-fin",
    "date": "2026-12-09",
