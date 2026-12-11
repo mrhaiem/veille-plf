@@ -530,6 +530,12 @@ def main(out="amendements.json", mode=""):
             r["par"] = by_uid[pu]
     print("sous-amendements rattachés :", sum(1 for r in rows if r.get("par")), flush=True)
     debats(rows, nums or ("3210",))
+    if nl:
+        for r in rows:
+            if r["s"] in ("R", ""):
+                r["s"] = "En attente d'examen"   # code brut de l'open data : recevable, pas encore de sort
+            if r.get("uid"):
+                r["u"] = f"{BASE}/dyn/opendata/{r['uid']}.html"
     for r in rows:
         r.pop("uid", None); r.pop("o", None); r.pop("_sd", None)
     from collections import Counter
