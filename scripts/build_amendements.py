@@ -534,8 +534,12 @@ def main(out="amendements.json", mode=""):
         for r in rows:
             if r["s"] in ("R", ""):
                 r["s"] = "En attente d'examen"   # code brut de l'open data : recevable, pas encore de sort
-            if r.get("uid"):
-                r["u"] = f"{BASE}/dyn/opendata/{r['uid']}.html"
+            # Lien vers la fiche publique de l'amendement. En nouvelle lecture le texte n'est pas
+            # scindé en parties (uid « …B3609P0… ») : pas de suffixe A/B après le numéro du texte.
+            m = re.search(r"B(\d+)P(\d)D\d+N0*(\d+)", r.get("uid") or "")
+            if m and r.get("u"):
+                suffixe = {"1": "A", "2": "B"}.get(m.group(2), "")
+                r["u"] = re.sub(r"/amendements/[^/]+/", f"/amendements/{m.group(1)}{suffixe}/", r["u"], count=1)
     for r in rows:
         r.pop("uid", None); r.pop("o", None); r.pop("_sd", None)
     from collections import Counter
