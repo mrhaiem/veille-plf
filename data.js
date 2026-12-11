@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Sénat : PLF 2027 adopté le 9 décembre (188 – 123) ; CMP en échec, nouvelle lecture et 49.3 attendus à l'Assemblée le 11 décembre",
-  "texte": "Le Sénat a adopté l'ensemble du PLF le 9 décembre, puis la commission mixte paritaire a échoué le soir même. Le texte revient en nouvelle lecture à l'Assemblée, où le Premier ministre devrait recourir au 49.3 le 11 décembre, avant des motions de censure le 14 et une adoption définitive envisagée vers les 18-19 décembre.",
-  "alerte": "Le texte soumis au 49.3 peut s'écarter de la version du Sénat (surtaxe d'IS, holdings, Dutreil) pour obtenir la non-censure ; ordonnances (art. 47) possibles si le délai de 70 jours expire le 17 décembre.",
-  "majLe": "2026-12-10T06:45:00Z",
+  "titre": "Nouvelle lecture du PLF 2027 à l'Assemblée le 11 décembre : 49.3 attendu sur la partie recettes ; le Sénat demande la reprise de sa copie",
+  "texte": "Après l'échec de la CMP du 9 décembre, la commission des finances de l'Assemblée a examiné le texte le 10 décembre et la séance reprend le 11 décembre à 9 heures, avec un 49.3 annoncé sur la partie recettes. La rapporteure générale du Sénat, Christine Lavarde, demande au Gouvernement de reprendre les mesures sénatoriales (apport-cession, Dutreil, LMNP, plus-values immobilières).",
+  "alerte": "Le texte retenu pour le 49.3 peut écarter tout ou partie des apports du Sénat (apport-cession recentré, Dutreil, surtaxe d'IS) ; motions de censure attendues le 14 décembre et ordonnances possibles après le 17.",
+  "majLe": "2026-12-11T06:50:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -62,7 +62,7 @@ window.VEILLE = {
    },
    {
     "date": "11 déc.",
-    "label": "Assemblée : nouvelle lecture, 49.3 annoncé",
+    "label": "Assemblée : nouvelle lecture (commission le 10 déc., séance le 11 à 9 h), 49.3 annoncé sur la partie recettes",
     "etat": "encours"
    },
    {
@@ -1720,6 +1720,33 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-11",
+   "titre": "Nouvelle lecture à l'Assemblée : 49.3 attendu ce matin sur la partie recettes",
+   "intro": "Après l'échec de la CMP, le PLF 2027 revient en séance à l'Assemblée le 11 décembre à 9 heures, après un passage en commission des finances le 10.",
+   "items": [
+    {
+     "phrase": "Séance du 11 déc. : le Premier ministre devrait engager sa responsabilité (49.3) sur la partie recettes ; le texte retenu fixera le sort de la surtaxe d'IS, de l'apport-cession et du Dutreil.",
+     "num": "",
+     "cle": "surtaxe"
+    },
+    {
+     "phrase": "Sénat, 10 déc. : la rapporteure générale Christine Lavarde demande au Gouvernement de reprendre la copie sénatoriale (apport-cession, Dutreil, LMNP, plus-values immobilières) : rien n'est acquis tant que le texte du 49.3 n'est pas publié.",
+     "num": "",
+     "cle": "Dutreil"
+    },
+    {
+     "phrase": "Calendrier inchangé : motions de censure le 14 déc., fin du délai de 70 jours le 17 et lecture définitive visée vers les 18-19 déc. ; ordonnances possibles en cas de censure.",
+     "num": "",
+     "cle": "Sénat"
+    },
+    {
+     "phrase": "Vérification : base de l'Assemblée inchangée (13 894 amendements, dernier sort au 4 nov.), aucun nouvel amendement adopté à trier ; statuts de la sélection conformes, la « niche Copé » (I-CF1737) reste adoptée en commission mais rejetée en séance.",
+     "num": "I-CF1737",
+     "cle": "I-CF1737"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "titre": "Sénat : PLF adopté (188 – 123) ; CMP en échec, 49.3 attendu le 11 décembre",
    "intro": "Le Sénat a voté le PLF 2027 le 9 décembre ; la CMP du soir a échoué et le texte revient en nouvelle lecture à l'Assemblée.",
@@ -2581,41 +2608,68 @@ window.VEILLE = {
      "cle": "art. 15"
     }
    ]
-  },
-  {
-   "date": "2026-11-11",
-   "titre": "Veille de la commission des finances du Sénat",
-   "intro": "Pas de nouveau vote depuis le rejet du 4 novembre : la commission des finances du Sénat examine demain, 12 novembre, les articles de la première partie sur le texte initial du Gouvernement.",
-   "items": [
-    {
-     "phrase": "Correction : la fiche sur l'article 15 laissait entendre qu'il n'y aurait plus de surtaxe d'IS en 2027 ; la suppression votée à l'Assemblée est tombée, la reconduction de la contribution exceptionnelle figure dans le texte transmis au Sénat, et les provisions ne doivent pas être levées.",
-     "num": "I-69, I-563, I-648, I-944, I-1009, I-1326",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "La rapporteure générale Christine Lavarde juge imprudente la croissance de 1 % retenue et reproche au texte de miser sur les prélèvements plutôt que sur les économies : les mesures de rendement visant les entreprises sont à surveiller dans les amendements de la commission.",
-     "num": "",
-     "cle": "Sénat"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle : statuts et dates concordent ; tous les amendements adoptés en séance à l'Assemblée sont désormais signalés comme tombés.",
-     "num": "",
-     "cle": "tombé"
-    },
-    {
-     "phrase": "Aucun nouvel amendement adopté dans la base de l'Assemblée depuis le 4 novembre ; les amendements de seconde partie adoptés en commission concernent des crédits et des demandes de rapport, sans mesure de fiscalité des affaires à retenir.",
-     "num": "",
-     "cle": "II-CF"
-    },
-    {
-     "phrase": "Les articles 29 (rescrit), 30 (SPI) et 31 (FEC) n'ont jamais été examinés en séance à l'Assemblée et seront discutés pour la première fois au Sénat.",
-     "num": "",
-     "cle": "Art. 29"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-10-senat-defend-copie",
+   "date": "2026-12-10",
+   "titre": "Après l'échec de la CMP, le Sénat demande au Gouvernement de reprendre sa copie fiscale",
+   "source": "https://fiscalonline.com/outils-fiscaux/echec-cmp-plf-2027-senat-defend-copie",
+   "sourceTitre": "Fiscalonline — Échec de la CMP sur le PLF 2027 : le Sénat défend sa copie",
+   "theme": "procedure",
+   "resume": "<p>La commission mixte paritaire réunie le <b>9 décembre au soir<\/b> n'a pas abouti à un texte commun sur le PLF 2027. La rapporteure générale de la commission des finances du Sénat, <b>Christine Lavarde<\/b>, regrette cet échec et invite le Gouvernement à <b>reprendre en nouvelle lecture<\/b> les mesures votées par les sénateurs.<\/p><p>Selon Fiscalonline, la première partie réécrite par le Sénat porte notamment sur le régime de l'<b>apport-cession<\/b> (<span class=\"ref\">CGI, art. 150-0 B ter<\/span>), le <b>pacte Dutreil<\/b> (<span class=\"ref\">CGI, art. 787 B<\/span>), le <b>LMNP<\/b>, les plus-values immobilières et les indemnités journalières. La commission des finances du Sénat soutient, selon la presse, qu'un déficit de 5 % en 2027 ne serait pas atteignable sans ses mesures.<\/p><p>Le texte revient à l'Assemblée : la commission des finances l'a examiné le <b>10 décembre<\/b>, et la séance reprend le <b>11 décembre à 9 heures<\/b>, où le Premier ministre devrait engager sa responsabilité (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>) sur la partie recettes. Avec un 49.3, c'est le Gouvernement qui choisit les amendements retenus.<\/p>",
+   "refs": [
+    "CGI, art. 150-0 B ter",
+    "CGI, art. 787 B",
+    "Constitution, art. 45",
+    "Constitution, art. 49, al. 3"
+   ],
+   "retenir": "Les apports du Sénat sur l'apport-cession et le Dutreil ne valent que s'ils figurent dans le texte soumis au 49.3 : vérifier cette version avant tout conseil sur une opération de transmission ou de réinvestissement.",
+   "amdts": [
+    "150-0 B ter",
+    "Dutreil",
+    "apport-cession"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi la demande de la rapporteure générale du Sénat compte-t-elle ?",
+     "a": "<p>Après l'échec de la CMP, l'Assemblée repart de son propre texte en nouvelle lecture. En cas de 49.3, le Gouvernement peut intégrer des amendements adoptés par le Sénat, mais il n'y est pas tenu : la demande de Christine Lavarde vise à peser sur ce choix.<\/p>"
+    },
+    {
+     "q": "Quels sujets d'affaires sont en jeu dans la copie du Sénat ?",
+     "a": "<p>Selon Fiscalonline, l'apport-cession et le pacte Dutreil figurent parmi les dispositifs réécrits par le Sénat en première partie. Pour un avocat fiscaliste, ce sont les deux régimes dont les conditions finales peuvent changer d'ici la lecture définitive.<\/p>"
+    },
+    {
+     "q": "Que faire dans l'intervalle ?",
+     "a": "<p>Prévenir les clients que la version du Sénat n'est pas acquise et que des différences avec le texte final sont probables. Les opérations dont la date de réalisation est libre (apports, donations, réinvestissements) gagnent à attendre la publication du texte retenu pour le 49.3, puis la décision du Conseil constitutionnel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Que demande la rapporteure générale du Sénat après l'échec de la CMP ?",
+     "o": [
+      "Le report de l'examen du budget à janvier, par le vote d'une loi spéciale avant le 19 décembre",
+      "Que le Gouvernement reprenne en nouvelle lecture les mesures votées par le Sénat",
+      "Une seconde réunion de la CMP",
+      "Le retrait de la surtaxe d'IS des grands groupes"
+     ],
+     "c": 1,
+     "e": "Christine Lavarde invite le Gouvernement à reprendre en nouvelle lecture les mesures adoptées par les sénateurs."
+    },
+    {
+     "q": "Selon Fiscalonline, quel dispositif figure parmi ceux réécrits par le Sénat en première partie ?",
+     "o": [
+      "Le crédit d'impôt recherche",
+      "La CVAE",
+      "Le pacte Dutreil",
+      "Le régime mère-fille"
+     ],
+     "c": 2,
+     "e": "Le pacte Dutreil figure, avec l'apport-cession, le LMNP, les plus-values immobilières et les indemnités journalières, parmi les sujets cités."
+    }
+   ]
+  },
   {
    "id": "2026-12-09-senat-adopte-plf",
    "date": "2026-12-09",
