@@ -297,7 +297,7 @@ def plain(h):
     return h
 
 
-def commission_links(rows):
+def commission_links(rows, nums=("3210",)):
     """Commission des finances : comptes rendus des réunions (open data « Agenda » → compteRenduRef),
     puis recherche de la première mention de chaque amendement I-CF / II-CF ; lien avec fragment de texte."""
     cf = [r for r in rows if re.match(r"^I+-CF\d+$", r["n"])]
@@ -313,7 +313,7 @@ def commission_links(rows):
             if not name.endswith(".json"):
                 continue
             raw = z.read(name)
-            if CF_ORGANE.encode() not in raw or b"3210" not in raw:
+            if CF_ORGANE.encode() not in raw or not any(x.encode() in raw for x in nums):
                 continue
             try:
                 ru = json.loads(raw).get("reunion", {})
@@ -352,13 +352,13 @@ def commission_links(rows):
     print(f"liens débats commission : {n} / {len(cf)} amendements de commission", flush=True)
 
 
-def debats(rows):
+def debats(rows, nums=("3210",)):
     try:
         seance_links(rows)
     except Exception as e:
         print("!! liens séance :", e, flush=True)
     try:
-        commission_links(rows)
+        commission_links(rows, nums)
     except Exception as e:
         print("!! liens commission :", e, flush=True)
 
@@ -403,9 +403,36 @@ def rapport_links():
 
 
 TEXTES = []
+TXT_RE = re.compile(r"B(?:TC)?(\d{3,5})$")
 
 
-def main(out="amendements.json"):
+def detect_nouvelle_lecture(names):
+    """Textes de nouvelle lecture du PLF 2027 : dans l'archive, chaque amendement est rangé sous
+    <dossier législatif>/<texte>/ ; on prend les autres textes du dossier qui contient le texte n° 3210.
+    La variable d'environnement NL_TEXTES (ex. « B3350,BTC3361 ») force le choix si besoin."""
+    forced = [t.strip() for t in os.environ.get("NL_TEXTES", "").split(",") if t.strip()]
+    if forced:
+        print("textes de nouvelle lecture imposés :", forced, flush=True)
+        return forced
+    print("exemples de chemins :", names[:3], flush=True)
+    dossiers = {p for n in names if TEXTE in n for p in n.split("/")[:-1] if p.startswith("DL")}
+    print("dossier(s) du PLF 2027 :", dossiers, flush=True)
+    found = {}
+    for n in names:
+        parts = n.split("/")[:-1]
+        if not dossiers & set(parts):
+            continue
+        for p in parts:
+            m = TXT_RE.search(p)
+            if m and int(m.group(1)) > 3210 and not p.startswith("RAPP"):
+                k = "B" + p.rsplit("L17B", 1)[1] if "L17B" in p else p
+                found[k] = found.get(k, 0) + 1
+    print("textes trouvés après le n° 3210 :", found, flush=True)
+    return sorted(found)
+
+
+def main(out="amendements.json", mode=""):
+    nl = mode == "--nl"
     data = first(*AMDT_URLS)
     if not data:
         print("ERREUR : open data indisponible", flush=True)
@@ -415,8 +442,17 @@ def main(out="amendements.json"):
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         names = [n for n in z.namelist() if n.endswith(".json")]
         print("fichiers dans l'archive :", len(names), flush=True)
-        cand = [n for n in names if TEXTE in n]
-        print("fichiers du texte", TEXTE, ":", len(cand), flush=True)
+        textes = detect_nouvelle_lecture(names) if nl else [TEXTE]
+        nums = tuple(TXT_RE.search(t).group(1) for t in textes if TXT_RE.search(t))
+        if nl and not textes:
+            print("Aucun amendement de nouvelle lecture publié pour l'instant.", flush=True)
+            meta = {"maj": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "texte": "PLF 2027 (AN, nouvelle lecture)",
+                    "total": 0, "source": "Open data de l'Assemblée nationale (nouvelle lecture)"}
+            with open(out, "w", encoding="utf-8") as f:
+                json.dump({"meta": meta, "amendements": []}, f, ensure_ascii=False, separators=(",", ":"))
+            return
+        cand = [n for n in names if any(t in n for t in textes)]
+        print("fichiers des textes", textes, ":", len(cand), flush=True)
         scan = cand if cand else names
         for name in scan:
             try:
@@ -425,8 +461,10 @@ def main(out="amendements.json"):
                 continue
             a = j.get("amendement", j)
             ref = json.dumps(get(a, "texteLegislatifRef") or a.get("texteLegislatifRef") or name)
-            if TEXTE not in ref and TEXTE not in name:
+            hit = next((t for t in textes if t in ref or t in name), None)
+            if not hit:
                 continue
+            ntexte = TXT_RE.search(hit).group(1) if TXT_RE.search(hit) else "3210"
             if sample is None:
                 sample = a
                 print("EXEMPLE BRUT :", json.dumps(a, ensure_ascii=False)[:3000], flush=True)
@@ -468,9 +506,9 @@ def main(out="amendements.json"):
             partie = "B" if str(num).startswith("II-") else "A"
             m_num = re.search(r"(\d+)", re.sub(r"^I+-", "", str(num)))
             n_only = m_num.group(1) if m_num else ""
-            url = f"https://www.assemblee-nationale.fr/dyn/{LEG}/amendements/3210{partie}/{'CION_FIN/CF' if cf else 'AN/'}{n_only}" if (n_only and not autre_org) else ""
+            url = f"https://www.assemblee-nationale.fr/dyn/{LEG}/amendements/{ntexte}{partie}/{'CION_FIN/CF' if cf else 'AN/'}{n_only}" if (n_only and not autre_org) else ""
             puid = S(a.get("amendementParentRef"))
-            if str(num).startswith("I-"):
+            if str(num).startswith("I-") and not nl:
                 TEXTES.append({"n": num, "art": art, "e": text(expo_full, 2500), "p": text(disp_full, 2500)})
             rows.append({
                 "n": num, "o": ordre, "uid": uid, "_puid": puid, "_sd": S(a.get("seanceDiscussionRef")),
@@ -478,6 +516,7 @@ def main(out="amendements.json"):
                 "s": statut, "art": art, "aut": aut if aut else typeaut,
                 "g": grp.get(gref, ""), "r": res, "k": refs, "x": expo, "p": disp,
                 "c": "commission" if (cf or autre_org) else "séance", "u": url,
+                **({"ch": "N"} if nl else {}),
             })
     if sample is not None:
         print("EXEMPLE (clés) :", list(sample.keys()), flush=True)
@@ -490,17 +529,32 @@ def main(out="amendements.json"):
         if pu and pu in by_uid:
             r["par"] = by_uid[pu]
     print("sous-amendements rattachés :", sum(1 for r in rows if r.get("par")), flush=True)
-    debats(rows)
+    debats(rows, nums or ("3210",))
     for r in rows:
         r.pop("uid", None); r.pop("o", None); r.pop("_sd", None)
     from collections import Counter
     print("amendements :", len(rows), "| statuts :", Counter(r["s"] for r in rows).most_common(12), flush=True)
     if not rows:
-        print("ERREUR : aucun amendement trouvé pour", TEXTE, flush=True)
+        print("ERREUR : aucun amendement trouvé pour", textes, flush=True)
         sys.exit(1)
     from collections import Counter as _C
     print("statuts après vérification :", _C(r["s"] for r in rows).most_common(10), flush=True)
     print("amendements avec références CGI/LPF :", sum(1 for r in rows if r.get("k")), flush=True)
+    if nl:
+        try:
+            res = json.load(open("resumes_nl.json", encoding="utf-8"))
+        except Exception:
+            res = {}
+        for r in rows:
+            if res.get(r["n"]):
+                r["r"] = res[r["n"]]; r["rs"] = 1
+        meta = {"maj": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                "texte": "PLF 2027 (AN, nouvelle lecture, n° " + ", ".join(nums) + ")",
+                "total": len(rows), "source": "Open data de l'Assemblée nationale (nouvelle lecture)"}
+        with open(out, "w", encoding="utf-8") as f:
+            json.dump({"meta": meta, "amendements": rows}, f, ensure_ascii=False, separators=(",", ":"))
+        print("écrit", out, os.path.getsize(out) // 1024, "Ko", flush=True)
+        return
     # textes intégraux de la 1re partie (pour la rédaction des résumés) et résumés rédigés
     os.makedirs("textes", exist_ok=True)
     stat = {r["n"]: r["s"] for r in rows}

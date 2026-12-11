@@ -230,7 +230,7 @@ body.searching .side{display:none}
   <section id="pane-brief"><div id="brief-now"></div><details class="past hidden" id="past"><summary>Points précédents</summary><div id="brief-past"></div></details></section>
 
   <section id="pane-search" class="hidden">
-    <p class="hint">Tape dans la barre en haut : mot-clé, article du CGI (219, 150-0 B ter, 787 B, 39 decies H…), numéro d'amendement (I-3089), député ou groupe. La recherche porte sur les amendements déposés à l'Assemblée et au Sénat, classés par pertinence. Ou touche une suggestion :</p>
+    <p class="hint">Tape dans la barre en haut : mot-clé, article du CGI (219, 150-0 B ter, 787 B, 39 decies H…), numéro d'amendement (I-3089), député ou groupe. La recherche porte sur les amendements déposés à l'Assemblée (1re lecture et nouvelle lecture en cours) et au Sénat, classés par pertinence. Ou touche une suggestion :</p>
     <div class="chips" id="sugg"></div>
     <div id="sel-sec" class="hidden"><div id="s-count"></div><div id="s-results"></div></div>
     <div id="all-sec" class="hidden">
@@ -392,8 +392,10 @@ function loadAll(){
   if(ALLp) return ALLp;
   $("#all-count").textContent = "Chargement des amendements…";
   const sen = fetch("senat.json").then(r => r.ok ? r.json() : null).catch(() => null);
-  ALLp = fetch("amendements.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => sen.then(s => {
+  const nl = fetch("an_nouvelle_lecture.json").then(r => r.ok ? r.json() : null).catch(() => null);
+  ALLp = fetch("amendements.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => Promise.all([sen, nl]).then(([s, n]) => {
     IDX = Object.fromEntries(j.amendements.map(r => [r.n, r]));
+    if(n && Array.isArray(n.amendements)){ n.amendements.forEach(r => r.ch = "N"); j.amendements = n.amendements.concat(j.amendements); j.metaN = n.meta; }
     if(s && Array.isArray(s.amendements)){ s.amendements.forEach(r => r.ch = "S"); j.amendements = j.amendements.concat(s.amendements); j.metaS = s.meta; }
     j.amendements.forEach(r => { const t = [r.n, r.art, r.aut, r.g, r.r, r.x, r.p, (r.k||[]).map(k => "article " + k + " du cgi").join(" ; ")].join(" | "); r._h = fold(t); r._c = compact(t); r._rs = fold(r.r || ""); r._hn = normT(t); r._g = grpS(r.s); });
     ALL = j; renderAll(); fillDl();
@@ -592,25 +594,25 @@ function renderAll(){
     if(strict || rel.cov >= need){ r._sc = rel.score + (strict ? 15 : 0); base.push(r); }
   }
   const cnt = k => base.filter(r => r._g===k).length;
-  const lieu = r => !allL || (allL==="S" ? r.ch==="S" : (!r.ch && r.c===allL));
+  const lieu = r => !allL || (allL==="S" || allL==="N" ? r.ch===allL : (!r.ch && r.c===allL));
   $("#all-f").innerHTML = [["","Tous",base.length],["adopte","Adoptés",cnt("adopte")],["rejete","Rejetés",cnt("rejete")],["autre","Non soutenus, tombés, retirés…",cnt("autre")]]
     .map(([k,l,n]) => `<button class="chip" data-af="${k}" aria-pressed="${allF===k}">${l} (${n})</button>`).join("");
-  $("#all-l").innerHTML = [["","Assemblée et Sénat"],["séance","Assemblée – séance"],["commission","Assemblée – commission"],["S","Sénat"]]
-    .map(([k,l]) => `<button class="chip" data-al="${k}" aria-pressed="${allL===k}">${l}${k==="S"?" ("+base.filter(r=>r.ch==="S").length+")":""}</button>`).join("");
+  $("#all-l").innerHTML = [["","Toutes les lectures"],["N","Assemblée – nouvelle lecture (en cours)"],["séance","Assemblée 1re lecture – séance"],["commission","Assemblée 1re lecture – commission"],["S","Sénat"]]
+    .map(([k,l]) => `<button class="chip" data-al="${k}" aria-pressed="${allL===k}">${l}${k==="S"||k==="N"?" ("+base.filter(r=>r.ch===k).length+")":""}</button>`).join("");
   const rows = base.filter(r => (!allF || r._g===allF) && lieu(r))
     .sort((x,y) => (y._sc - x._sc) || (x._g==="adopte"?0:1)-(y._g==="adopte"?0:1) || (x.c==="séance"?0:1)-(y.c==="séance"?0:1) || String(y.ds||y.d).localeCompare(String(x.ds||x.d)));
   $("#all-count").textContent = rows.length ? `${rows.length} amendement${rows.length>1?"s":""}` : "Aucun amendement ne correspond.";
   const cls = {adopte:"b-adopte", rejete:"b-rejete", autre:"b-autre"};
   $("#all-res").innerHTML = rows.slice(0, allLim).map(r => `<article class="arow">
     <div class="top">${r.u?`<a class="num" href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:`<span class="num">${esc(r.n)}</span>`}${r.dl?`<a class="dbt" href="${esc(r.dl)}" target="_blank" rel="noopener" title="Compte rendu des débats sur cet amendement">Débats</a>`:""}
-      ${r.ch==="S"?`<span class="badge b-senat">Sénat</span>`:""}<span class="badge ${cls[r._g]}">${esc(r.s||"—")}</span>${r._g==="adopte"&&!r.ch?`<span class="caduc" title="Le projet a été rejeté en 1re lecture le 4 novembre 2026 : les amendements adoptés à l'Assemblée sont tombés">caduc depuis le rejet du 4/11</span>`:""}<span class="theme">${esc(r.art)}${r.ch?"":" · "+esc(r.c)}</span>${r.ch?"":rapLinks(r)}</div>
+      ${r.ch==="S"?`<span class="badge b-senat">Sénat</span>`:r.ch==="N"?`<span class="badge b-senat">AN nouvelle lecture</span>`:""}<span class="badge ${cls[r._g]}">${esc(r.s||"—")}</span>${r._g==="adopte"&&!r.ch?`<span class="caduc" title="Le projet a été rejeté en 1re lecture le 4 novembre 2026 : les amendements adoptés à l'Assemblée sont tombés">caduc depuis le rejet du 4/11</span>`:""}<span class="theme">${esc(r.art)}${r.ch==="S"?"":" · "+esc(r.c)}</span>${r.ch?"":rapLinks(r)}</div>
     <div class="meta">${esc(r.aut)}${r.g?" ("+esc(r.g)+")":""}${(r.ds||r.d)?" · "+fdate(r.ds||r.d):""}</div>
     ${r.r ? `<p class="res"><b>En bref :</b> ${hl(r.r, q)}</p>` : ""}
     ${(() => { const ps = passage(r, q); return ps ? `<p class="psg"><span>Passage contenant « ${esc(q)} » :</span> ${hl(ps, q)}</p>` : ""; })()}
     ${!r.r ? `<p>${hl(snip(r.x || r.p, q), q)}</p>` : ""}</article>`).join("");
   $("#all-more").classList.toggle("hidden", rows.length <= allLim);
   const fd = m => new Date(m.maj).toLocaleString("fr-FR",{dateStyle:"long",timeStyle:"short"});
-  $("#all-src").textContent = ALL.meta ? `Sources : ${ALL.meta.source}, ${ALL.meta.total} amendements, mise à jour du ${fd(ALL.meta)}` + (ALL.metaS ? ` ; ${ALL.metaS.source}, ${ALL.metaS.total} amendements, mise à jour du ${fd(ALL.metaS)}.` : ".") : "";
+  $("#all-src").textContent = ALL.meta ? `Sources : ${ALL.meta.source}, ${ALL.meta.total} amendements, mise à jour du ${fd(ALL.meta)}` + (ALL.metaN ? ` ; ${ALL.metaN.source}, ${ALL.metaN.total} amendements, mise à jour du ${fd(ALL.metaN)}` : "") + (ALL.metaS ? ` ; ${ALL.metaS.source}, ${ALL.metaS.total} amendements, mise à jour du ${fd(ALL.metaS)}.` : ".") : "";
 }
 function renderSearch(){
   const q = $("#sq").value.trim();
