@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "Nouvelle lecture du PLF 2027 à l'Assemblée le 11 décembre : 49.3 attendu sur la partie recettes ; le Sénat demande la reprise de sa copie",
-  "texte": "Après l'échec de la CMP du 9 décembre, la commission des finances de l'Assemblée a examiné le texte le 10 décembre et la séance reprend le 11 décembre à 9 heures, avec un 49.3 annoncé sur la partie recettes. La rapporteure générale du Sénat, Christine Lavarde, demande au Gouvernement de reprendre les mesures sénatoriales (apport-cession, Dutreil, LMNP, plus-values immobilières).",
-  "alerte": "Le texte retenu pour le 49.3 peut écarter tout ou partie des apports du Sénat (apport-cession recentré, Dutreil, surtaxe d'IS) ; motions de censure attendues le 14 décembre et ordonnances possibles après le 17.",
-  "majLe": "2026-12-11T06:50:00Z",
+  "titre": "49.3 engagé le 11 décembre sur la partie recettes du PLF 2027 : motions de censure le 14 décembre",
+  "texte": "En nouvelle lecture, le Gouvernement a engagé sa responsabilité sur la première partie, à partir de la copie du Sénat retouchée par ses propres amendements (surtaxe d'IS relevée, apport-cession réécrit, exit tax et suramortissement revus). Faute de censure le 14 décembre, la partie recettes sera réputée adoptée, avant un 49.3 attendu sur la seconde partie et une lecture définitive visée vers les 18-19 décembre.",
+  "alerte": "Surtaxe d'IS relevée à 17,9 % et 35,8 % par l'amendement du Gouvernement n° 1860 ; texte final suspendu aux motions de censure du 14 décembre puis au Conseil constitutionnel.",
+  "majLe": "2026-12-12T06:45:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -62,12 +62,17 @@ window.VEILLE = {
    },
    {
     "date": "11 déc.",
-    "label": "Assemblée : nouvelle lecture (commission le 10 déc., séance le 11 à 9 h), 49.3 annoncé sur la partie recettes",
-    "etat": "encours"
+    "label": "Assemblée : nouvelle lecture, 49.3 engagé sur la partie recettes (texte du Sénat + amendements du Gouvernement)",
+    "etat": "fait"
    },
    {
     "date": "14 déc.",
-    "label": "Examen des motions de censure",
+    "label": "Examen de quatre motions de censure (dont deux sur la partie recettes du PLF)",
+    "etat": "encours"
+   },
+   {
+    "date": "après le 14 déc.",
+    "label": "49.3 attendu sur la 2e partie, puis nouvelle lecture au Sénat",
     "etat": ""
    },
    {
@@ -1716,9 +1721,184 @@ window.VEILLE = {
    "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1604.html",
    "sourceTitre": "Sénat — amendement",
    "ajoute": "2026-12-09T06:45:00Z"
+  },
+  {
+   "id": "nl-1860-surtaxe",
+   "num": "AN NL n° 1860",
+   "titre": "Surtaxe d'IS : le Gouvernement relève les taux à 17,9 % et 35,8 % en nouvelle lecture",
+   "objet": "À l'article 15, qui reconduit pour un an la contribution exceptionnelle sur les bénéfices des grandes entreprises, l'amendement porte les taux de 15,7 % à 17,9 % et de 31,4 % à 35,8 %. L'exposé invoque les modifications apportées au texte pendant la navette et l'objectif de déficit ; rendement supplémentaire estimé à environ 0,7 Md€ en 2027.",
+   "pratique": "Pour les groupes redevables, la charge 2027 serait sensiblement plus lourde que dans la version du Sénat : à intégrer dans les prévisions d'IS et les acomptes, sous réserve de la publication du texte considéré comme adopté et du Conseil constitutionnel.",
+   "statut": "attente",
+   "articlePLF": "art. 15",
+   "cgi": "Contribution exceptionnelle sur les bénéfices des grandes entreprises",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "is",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1860",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1845-apport",
+   "num": "AN NL n° 1845",
+   "titre": "Apport-cession : le Gouvernement réécrit l'article 5 en nouvelle lecture",
+   "objet": "L'amendement propose une nouvelle rédaction de l'article 5 (régime de l'article 150-0 B ter). Selon l'exposé, il reprend des ajustements proposés par le rapporteur général Philippe Juvin, entend préserver le rôle de soutien à l'investissement du régime et répondre aux préoccupations exprimées en matière de transmission d'entreprises.",
+   "pratique": "La version sénatoriale de l'article 5 n'est donc pas reprise telle quelle : avant toute donation de titres de holding ou tout réinvestissement, relire le texte intégral de l'amendement (dispositif tronqué dans la base) et la version finalement retenue.",
+   "statut": "attente",
+   "articlePLF": "art. 5",
+   "cgi": "CGI, art. 150-0 B ter",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "plusvalues",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1845",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1703-exittax",
+   "num": "AN NL n° 1703",
+   "titre": "Exit tax : le Gouvernement supprime l'allongement des délais voté par le Sénat",
+   "objet": "L'article 5 bis, adopté par le Sénat, doublait les délais de détention ouvrant droit au dégrèvement d'exit tax pour les titres de sociétés contrôlées ayant reçu au moins 100 000 € d'aides publiques depuis leur création. L'amendement supprime l'article et maintient le droit actuel.",
+   "pratique": "Pour les fondateurs de sociétés aidées envisageant une expatriation, le délai de dégrèvement resterait celui du droit en vigueur si l'amendement figure dans le texte retenu ; à confirmer avant tout calendrier de départ.",
+   "statut": "attente",
+   "articlePLF": "art. 5 bis",
+   "cgi": "CGI, art. 167 bis",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "international",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-10",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1703",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1814-suramort",
+   "num": "AN NL n° 1814",
+   "titre": "Suramortissement « industrie 4.0 » : le plafond de 20 M€ du Sénat supprimé",
+   "objet": "À l'article 9, l'amendement supprime plusieurs paramètres introduits par le Sénat dans le suramortissement « industrie 4.0 », dont le plafonnement des dépenses éligibles à 20 M€ par an, jugé trop restrictif pour les investissements structurants.",
+   "pratique": "Les programmes industriels importants ne seraient plus bridés par un plafond annuel ; vérifier dans le texte retenu le sort des autres ajouts du Sénat (biens reconditionnés notamment) avant de chiffrer l'avantage.",
+   "statut": "attente",
+   "articlePLF": "art. 9",
+   "cgi": "CGI, art. 39 decies (nouveau dispositif)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "invest",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1814",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1812-c3iv",
+   "num": "AN NL n° 1812",
+   "titre": "C3IV : l'extension à la filière nucléaire retirée par le Gouvernement",
+   "objet": "L'amendement supprime, à l'article 9, l'extension du crédit d'impôt au titre des investissements dans l'industrie verte à la production de technologies nucléaires de fission (équipements, composants, combustibles, systèmes de sécurité, matières premières critiques) introduite au Sénat.",
+   "pratique": "Les industriels du nucléaire ne devraient pas compter sur le C3IV pour leurs projets 2027 si l'amendement est retenu ; les autres filières éligibles ne sont pas visées.",
+   "statut": "attente",
+   "articlePLF": "art. 9",
+   "cgi": "CGI, art. 244 quater I",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "innovation",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1812",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1831-amende",
+   "num": "AN NL n° 1831",
+   "titre": "Contrôle des obligations de diligence : amende pour refus de communication ramenée à 10 000 €",
+   "objet": "À l'article 30, l'amende sanctionnant le refus de communiquer documents et renseignements lors du contrôle des obligations de diligence des déclarants hors ACPR et AMF (institutions financières, prestataires sur crypto-actifs, plateformes d'économie collaborative) passerait de 50 000 € à 10 000 €.",
+   "pratique": "Moins de risque financier pour les PME et plateformes concernées, mais le contrôle de leurs obligations déclaratives est confirmé : documenter les procédures de diligence reste indispensable.",
+   "statut": "attente",
+   "articlePLF": "art. 30",
+   "cgi": "CGI / LPF (obligations de diligence des déclarants)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "procedure",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1831",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1808-l16b",
+   "num": "AN NL n° 1808",
+   "titre": "Visites domiciliaires : le Gouvernement supprime le nouveau cas de L. 16 B ajouté par le Sénat",
+   "objet": "L'article 30 bis, introduit par le Sénat, créait un cas autonome de visite domiciliaire fiscale fondé sur la fourniture à des tiers de certains moyens, sans manquement fiscal précisément identifié. L'amendement le supprime, au motif que ces procédures doivent rester réservées aux manquements d'une particulière gravité.",
+   "pratique": "Si la suppression est retenue, le champ de l'article L. 16 B du LPF resterait inchangé, ce qui limite le risque de perquisition fiscale pour les prestataires de montages ou de services aux contribuables.",
+   "statut": "attente",
+   "articlePLF": "art. 30 bis",
+   "cgi": "LPF, art. L. 16 B",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "procedure",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1808",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-12T06:45:00Z"
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-12",
+   "titre": "49.3 engagé sur la partie recettes : la copie du Sénat retouchée par le Gouvernement",
+   "intro": "Le 11 décembre, le Gouvernement a engagé sa responsabilité sur la partie recettes du PLF 2027 en nouvelle lecture ; les motions de censure sont examinées le 14 décembre.",
+   "items": [
+    {
+     "phrase": "Le 49.3 du 11 déc. porte sur la version du Sénat modifiée par les amendements du Gouvernement : elle sera réputée adoptée si aucune des motions examinées le 14 déc. n'est votée.",
+     "num": "",
+     "cle": "49.3"
+    },
+    {
+     "phrase": "Surtaxe d'IS : l'amendement gouvernemental n° 1860 relève les taux de la contribution exceptionnelle à 17,9 % et 35,8 % (au lieu de 15,7 % et 31,4 %), pour environ 0,7 Md€ de plus en 2027.",
+     "num": "AN NL n° 1860",
+     "cle": "1860"
+    },
+    {
+     "phrase": "Apport-cession : le n° 1845 réécrit l'article 5 (150-0 B ter) en reprenant des ajustements du rapporteur Juvin sur les transmissions : la version du Sénat n'est pas reprise telle quelle.",
+     "num": "AN NL n° 1845",
+     "cle": "1845"
+    },
+    {
+     "phrase": "Exit tax : le n° 1703 supprime l'article 5 bis du Sénat qui doublait les délais de dégrèvement pour les sociétés aidées ; le droit actuel serait maintenu.",
+     "num": "AN NL n° 1703",
+     "cle": "1703"
+    },
+    {
+     "phrase": "Investissement : le Gouvernement retire le plafond de 20 M€ du suramortissement « industrie 4.0 » (n° 1814) et l'extension du C3IV au nucléaire (n° 1812).",
+     "num": "AN NL n° 1814",
+     "cle": "1814"
+    },
+    {
+     "phrase": "Contrôle : l'amende pour refus de communication dans les contrôles de diligence passe à 10 000 € (n° 1831) et le nouveau cas de visite domiciliaire L. 16 B du Sénat est supprimé (n° 1808).",
+     "num": "AN NL n° 1808",
+     "cle": "1808"
+    },
+    {
+     "phrase": "Vérification : base de 1re lecture inchangée (13 894 amendements, aucun nouveau sort) ; la base de nouvelle lecture (1 930 amendements) n'affiche encore aucun sort, d'où le statut « en attente » des nouvelles fiches.",
+     "num": "",
+     "cle": "nouvelle lecture"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "titre": "Nouvelle lecture à l'Assemblée : 49.3 attendu ce matin sur la partie recettes",
@@ -2576,41 +2756,127 @@ window.VEILLE = {
      "cle": "II-"
     }
    ]
-  },
-  {
-   "date": "2026-11-12",
-   "titre": "Jour de commission au Sénat",
-   "intro": "La commission des finances du Sénat examine aujourd'hui les articles de la première partie sur le texte initial ; aucun nouveau vote n'est encore publié.",
-   "items": [
-    {
-     "phrase": "Légifiscal juge peu probable le retour au Sénat de l'exit tax portée à 15 ans et de la contribution sur les super-dividendes : pour les départs et les distributions, le droit en vigueur et le texte initial restent la base de conseil.",
-     "num": "I-462, I-3944",
-     "cle": "exit tax"
-    },
-    {
-     "phrase": "La question de l'exonération temporaire des dons reste ouverte, et des sénateurs de droite pourraient redéposer des amendements pro-investisseurs (LMNP, PTZ) : à vérifier dans les liasses de la commission et de la séance.",
-     "num": "",
-     "cle": "Sénat"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle : aucun changement de sort sur les fiches suivies ; tous les amendements adoptés à l'Assemblée restent tombés depuis le rejet du 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    },
-    {
-     "phrase": "Tri de la base : aucun nouvel amendement adopté depuis la veille ; la seule modification (I-1, abattement des retraités) relève de la fiscalité des particuliers et n'est pas retenue.",
-     "num": "",
-     "cle": "I-1"
-    },
-    {
-     "phrase": "L'article 15 du texte initial (reconduction de la contribution exceptionnelle des grandes entreprises) est le premier point à surveiller dans les votes de la commission sénatoriale.",
-     "num": "",
-     "cle": "art. 15"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-11-493-recettes",
+   "date": "2026-12-11",
+   "titre": "PLF 2027 : le Gouvernement engage sa responsabilité sur la partie recettes en nouvelle lecture",
+   "source": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html",
+   "sourceTitre": "LegiFiscal — PLF 2027 : le Gouvernement engage sa responsabilité sur la partie recettes (49.3)",
+   "theme": "procedure",
+   "resume": "<p>Le vendredi <b>11 décembre<\/b>, le Premier ministre Sébastien Lecornu a engagé la responsabilité du Gouvernement (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>) sur la <b>première partie<\/b> du PLF 2027, examinée en nouvelle lecture à l'Assemblée après l'échec de la CMP. Selon LegiFiscal, le texte retenu part de la <b>version adoptée par le Sénat<\/b>, retouchée par des <b>amendements du Gouvernement<\/b>.<\/p><p>Faute de motion de censure adoptée, la partie recettes sera considérée comme adoptée sans vote. Selon la presse, <b>quatre motions<\/b> sont inscrites le <b>lundi 14 décembre<\/b> à partir de 9 heures : deux visent le PLFSS, deux la partie recettes du PLF. Le RN, dont les voix sont décisives, a lié sa position à l'abattement fiscal des retraités.<\/p><p>Si le Gouvernement est maintenu, un nouveau 49.3 est attendu sur la <b>seconde partie<\/b>, avant une nouvelle lecture au Sénat et une lecture définitive visée vers les <b>18-19 décembre<\/b>, puis la saisine probable du Conseil constitutionnel.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 45",
+    "Constitution, art. 47"
+   ],
+   "retenir": "Le texte fiscal de référence est désormais la copie du Sénat corrigée par les amendements du Gouvernement : c'est elle qu'il faut analyser pour l'IS, l'apport-cession et le Dutreil, sous réserve de censure.",
+   "amdts": [
+    "surtaxe",
+    "150-0 B ter",
+    "AN NL"
+   ],
+   "cards": [
+    {
+     "q": "Quel texte est réputé adopté en cas d'échec des motions de censure ?",
+     "a": "<p>Selon LegiFiscal, la partie recettes reprend la version du Sénat, modifiée par les amendements déposés par le Gouvernement en nouvelle lecture. Les amendements des députés ne figurent dans le texte que si le Gouvernement les a retenus.<\/p>"
+    },
+    {
+     "q": "Quel est le calendrier des prochains jours ?",
+     "a": "<p>Les motions de censure sont examinées le 14 décembre. En l'absence de censure, un 49.3 est attendu sur la seconde partie, puis le texte repasse au Sénat avant la lecture définitive visée vers les 18-19 décembre et un probable contrôle du Conseil constitutionnel.<\/p>"
+    },
+    {
+     "q": "Quel conseil donner aux clients dès maintenant ?",
+     "a": "<p>Travailler sur la base des amendements du Gouvernement (surtaxe d'IS, apport-cession, exit tax, suramortissement) plutôt que sur la copie du Sénat seule, tout en signalant que la censure ou une décision du Conseil constitutionnel pourrait encore modifier l'issue.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Sur quelle base repose la partie recettes soumise au 49.3 le 11 décembre, selon LegiFiscal ?",
+     "o": [
+      "Le texte initial du Gouvernement déposé le 1er octobre, sans aucune modification",
+      "La version du Sénat modifiée par des amendements du Gouvernement",
+      "Le texte adopté par la commission des finances de l'Assemblée",
+      "Un texte de compromis issu de la CMP réunie le 9 décembre au soir"
+     ],
+     "c": 1,
+     "e": "La CMP a échoué ; le Gouvernement est reparti de la version du Sénat, retouchée par ses propres amendements."
+    },
+    {
+     "q": "Quand les motions de censure doivent-elles être examinées ?",
+     "o": [
+      "Le 11 décembre au soir",
+      "Le 17 décembre",
+      "Le 14 décembre",
+      "Le 19 décembre"
+     ],
+     "c": 2,
+     "e": "Quatre motions, dont deux sur la partie recettes du PLF, sont inscrites le lundi 14 décembre."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-amendements-gouv-nl",
+   "date": "2026-12-11",
+   "titre": "Nouvelle lecture : ce que les amendements du Gouvernement changent pour la fiscalité des affaires",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1860",
+   "sourceTitre": "Assemblée nationale — amendements du Gouvernement, nouvelle lecture (texte n° 3609)",
+   "theme": "is",
+   "resume": "<p>Les amendements déposés par le Gouvernement les <b>10 et 11 décembre<\/b> sur le texte de nouvelle lecture (n° 3609) dessinent la copie retenue pour le 49.3. Le plus lourd pour les grands groupes : l'amendement <b>n° 1860<\/b> porte les taux de la contribution exceptionnelle sur les bénéfices (<span class=\"ref\">art. 15<\/span>) de <b>15,7 % à 17,9 %<\/b> et de <b>31,4 % à 35,8 %<\/b>, pour environ <b>0,7 Md€<\/b> supplémentaire en 2027.<\/p><p>L'amendement <b>n° 1845<\/b> réécrit l'article 5 sur l'<b>apport-cession<\/b> (<span class=\"ref\">CGI, art. 150-0 B ter<\/span>) en reprenant des ajustements du rapporteur général Philippe Juvin. Le <b>n° 1703<\/b> supprime l'allongement des délais de dégrèvement d'<b>exit tax<\/b> voté par le Sénat (<span class=\"ref\">CGI, art. 167 bis<\/span>).<\/p><p>À l'article 9, le Gouvernement retire le <b>plafond de 20 M€<\/b> du suramortissement « industrie 4.0 » (n° 1814) et l'extension du <b>C3IV<\/b> au nucléaire (n° 1812). Côté contrôle, l'amende de l'article 30 passe à <b>10 000 €<\/b> (n° 1831) et le nouveau cas de visite domiciliaire (<span class=\"ref\">LPF, art. L. 16 B<\/span>) est supprimé (n° 1808).<\/p>",
+   "refs": [
+    "CGI, art. 150-0 B ter",
+    "CGI, art. 167 bis",
+    "CGI, art. 244 quater I",
+    "LPF, art. L. 16 B"
+   ],
+   "retenir": "La surtaxe d'IS 2027 serait relevée à 17,9 % et 35,8 % : un point à intégrer sans attendre dans les prévisions des groupes concernés, sous réserve du texte définitif.",
+   "amdts": [
+    "AN NL n° 1860",
+    "AN NL n° 1845",
+    "AN NL n° 1703",
+    "AN NL n° 1814"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi ces amendements comptent-ils plus que d'habitude ?",
+     "a": "<p>Avec le 49.3, seuls les amendements proposés ou acceptés par le Gouvernement entrent dans le texte réputé adopté. Les amendements gouvernementaux déposés en nouvelle lecture sont donc le meilleur indicateur de la rédaction finale, même si la base officielle n'en affiche pas encore le sort.<\/p>"
+    },
+    {
+     "q": "Quel impact pour les grands groupes ?",
+     "a": "<p>L'amendement n° 1860 alourdit la contribution exceptionnelle : 17,9 % au lieu de 15,7 % pour le premier taux et 35,8 % au lieu de 31,4 % pour le second. L'exposé chiffre le gain à environ 0,7 Md€ et le justifie par l'objectif de déficit.<\/p>"
+    },
+    {
+     "q": "Et pour les opérations de transmission ?",
+     "a": "<p>L'article 5 sur l'apport-cession est entièrement réécrit (n° 1845) pour tenir compte des préoccupations liées aux transmissions d'entreprises. Le dispositif complet étant tronqué dans la base, il faut lire l'amendement intégral avant tout conseil.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "À quel niveau l'amendement n° 1860 porte-t-il le premier taux de la contribution exceptionnelle ?",
+     "o": [
+      "15,7 %",
+      "20,6 %",
+      "35,8 %",
+      "17,9 %"
+     ],
+     "c": 3,
+     "e": "Le premier taux passe de 15,7 % à 17,9 %, le second de 31,4 % à 35,8 %."
+    },
+    {
+     "q": "Que fait l'amendement n° 1703 ?",
+     "o": [
+      "Il supprime l'article 5 bis du Sénat sur l'exit tax",
+      "Il crée une nouvelle exit tax sur les plus-values latentes des holdings",
+      "Il rétablit la quote-part de frais et charges à 12 %",
+      "Il étend le pacte Dutreil aux holdings animatrices"
+     ],
+     "c": 0,
+     "e": "Le Gouvernement supprime l'article 5 bis, qui doublait les délais de dégrèvement d'exit tax pour les sociétés aidées, et maintient le droit actuel."
+    }
+   ]
+  },
   {
    "id": "2026-12-10-senat-defend-copie",
    "date": "2026-12-10",
