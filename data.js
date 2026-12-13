@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "49.3 engagé le 11 décembre sur la partie recettes du PLF 2027 : motions de censure le 14 décembre",
-  "texte": "En nouvelle lecture, le Gouvernement a engagé sa responsabilité sur la première partie, à partir de la copie du Sénat retouchée par ses propres amendements (surtaxe d'IS relevée, apport-cession réécrit, exit tax et suramortissement revus). Faute de censure le 14 décembre, la partie recettes sera réputée adoptée, avant un 49.3 attendu sur la seconde partie et une lecture définitive visée vers les 18-19 décembre.",
-  "alerte": "Surtaxe d'IS relevée à 17,9 % et 35,8 % par l'amendement du Gouvernement n° 1860 ; texte final suspendu aux motions de censure du 14 décembre puis au Conseil constitutionnel.",
-  "majLe": "2026-12-12T06:45:00Z",
+  "titre": "49.3 sur la partie recettes du PLF 2027 : le RN n'entend pas voter la censure du 14 décembre",
+  "texte": "Le texte soumis au 49.3 reprend la copie du Sénat corrigée par le Gouvernement, qui relève la surtaxe d'IS, réécrit l'apport-cession, rétablit la majoration de l'IFER solaire et écarte les taxes sur les plateformes ajoutées par le Sénat. Le RN ayant annoncé qu'il ne voterait pas les motions du 14 décembre, la partie recettes devrait être réputée adoptée, avant un 49.3 sur la seconde partie et une lecture définitive visée vers les 18-19 décembre.",
+  "alerte": "Surtaxe d'IS relevée à 17,9 % et 35,8 % (n° 1860) et IFER solaire majoré jusqu'en 2029 (n° 1779) ; texte final suspendu au vote des motions du 14 décembre, à la lecture définitive puis au Conseil constitutionnel.",
+  "majLe": "2026-12-13T06:32:58Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -67,7 +67,7 @@ window.VEILLE = {
    },
    {
     "date": "14 déc.",
-    "label": "Examen de quatre motions de censure (dont deux sur la partie recettes du PLF)",
+    "label": "Examen de quatre motions de censure (deux sur la partie recettes du PLF) ; le RN annonce qu'il ne les votera pas",
     "etat": "encours"
    },
    {
@@ -1854,9 +1854,165 @@ window.VEILLE = {
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1808",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
+  },
+  {
+   "id": "nl-1781-taxe-pub-plateformes",
+   "num": "AN NL n° 1781",
+   "titre": "Taxe de 3 % sur la publicité des très grandes plateformes : le Gouvernement supprime l'article 12 ter du Sénat",
+   "objet": "L'article 12 ter, introduit par le Sénat, créait une taxe de 3 % sur les recettes publicitaires des très grandes plateformes et moteurs de recherche donnant accès à des contenus journalistiques. Le Gouvernement le supprime, estimant qu'elle recouperait en partie la taxe sur les services numériques, déjà au taux de 3 %.",
+   "pratique": "Pour les groupes du numérique, le risque d'une seconde taxe sur la publicité en ligne s'éloigne si le texte retenu au 49.3 est définitivement adopté ; la TSN reste le seul prélèvement de ce type.",
+   "statut": "attente",
+   "articlePLF": "art. 12 ter (Sénat)",
+   "cgi": "Taxe sur les services numériques (CGI art. 299 et s.)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "international",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1781",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-13T06:32:58Z"
+  },
+  {
+   "id": "nl-1713-taxe-plateformes-location",
+   "num": "AN NL n° 1713",
+   "titre": "Taxe de 1 % sur les plateformes de location touristique : l'article 7 septies du Sénat supprimé",
+   "objet": "L'article 7 septies, adopté par le Sénat, instituait une taxe de 1 % sur les recettes de mise en relation des grandes plateformes de location touristique de courte durée, pour les logements situés dans les communes littorales. L'amendement du Gouvernement supprime l'article.",
+   "pratique": "Les opérateurs de plateformes n'auraient pas de nouvelle taxe sectorielle à intégrer en 2027 ; à confirmer à la lecture du texte définitif.",
+   "statut": "attente",
+   "articlePLF": "art. 7 septies (Sénat)",
+   "cgi": "—",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1713",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-13T06:32:58Z"
+  },
+  {
+   "id": "nl-1779-ifer-pv",
+   "num": "AN NL n° 1779",
+   "titre": "IFER photovoltaïque : le Gouvernement rétablit la majoration de 2027 à 2029",
+   "objet": "En supprimant l'article 9 bis du Sénat, l'amendement rétablit la majoration temporaire, de 2027 à 2029, du tarif de l'IFER applicable aux centrales photovoltaïques mises en service au plus tard le 1er janvier 2021, porté de 8,62 € à 16,16 € par kW installé. Rendement estimé : 50 M€ par an, soit 150 M€ sur trois ans.",
+   "pratique": "Les exploitants de parcs solaires anciens verraient leur IFER presque doubler pendant trois ans : à anticiper dans les modèles financiers et, le cas échéant, dans les clauses de prix des cessions de projets.",
+   "statut": "attente",
+   "articlePLF": "art. 9 bis (Sénat)",
+   "cgi": "CGI art. 1519 F (IFER)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "is",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1779",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-13T06:32:58Z"
+  },
+  {
+   "id": "nl-1873-tva-television",
+   "num": "AN NL n° 1873",
+   "titre": "TVA : le Gouvernement rétablit la fin du taux de 10 % sur les services de télévision",
+   "objet": "L'amendement rétablit l'article 16 du projet initial, supprimé en cours de navette, qui met fin à l'application du taux intermédiaire de TVA de 10 % aux services de télévision. L'exposé invoque la complexité des offres composites associant télévision et vidéo à la demande, non éligible au taux réduit.",
+   "pratique": "Les distributeurs d'offres groupées devraient basculer les services de télévision au taux normal : revoir la ventilation des prix et la facturation, sous réserve de la date d'entrée en vigueur retenue dans le texte définitif.",
+   "statut": "attente",
+   "articlePLF": "art. 16",
+   "cgi": "CIBS (taux de TVA)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1873",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-13T06:32:58Z"
+  },
+  {
+   "id": "nl-1834-lmnp",
+   "num": "AN NL n° 1834",
+   "titre": "Location meublée non professionnelle : le Gouvernement assouplit la réforme de l'article 7",
+   "objet": "L'article 7 aligne le régime de la location meublée non professionnelle sur le dispositif « Relance logement ». L'amendement relève de près de moitié le plafond de déduction des amortissements, à 10 000 € par an, ce qui exclurait selon l'exposé les biens d'une valeur jusqu'à 500 000 €, et prévoit d'autres aménagements, notamment pour les logements loués aux étudiants.",
+   "pratique": "Pour les clients investis en LMNP, la limitation des amortissements serait moins pénalisante que dans le texte initial ; les simulations de rentabilité et les arbitrages LMNP/LMP sont à refaire sur la base du texte retenu.",
+   "statut": "attente",
+   "articlePLF": "art. 7",
+   "cgi": "CGI art. 39 C et 156 (amortissements LMNP)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "invest",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1834",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-13T06:32:58Z"
+  },
+  {
+   "id": "nl-1786-cijv",
+   "num": "AN NL n° 1786",
+   "titre": "Crédit d'impôt jeu vidéo : pas d'extension aux dépenses de prototypage",
+   "objet": "L'article 12 undecies du Sénat intégrait dans l'assiette du crédit d'impôt jeu vidéo les dépenses de prototypage engagées dans les six mois précédant la demande d'agrément provisoire. Le Gouvernement le supprime, au motif que l'effet incitatif, condition de compatibilité avec le droit de l'Union, serait affaibli.",
+   "pratique": "Les studios ne pourraient toujours pas valoriser les dépenses antérieures à la demande d'agrément : le calendrier du dépôt d'agrément reste un point d'attention dans les montages de financement.",
+   "statut": "attente",
+   "articlePLF": "art. 12 undecies (Sénat)",
+   "cgi": "CGI art. 220 terdecies",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "innovation",
+   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1786",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-13T06:32:58Z"
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-13",
+   "titre": "Censure improbable lundi : la copie fiscale du 49.3 se stabilise",
+   "intro": "Le RN a annoncé qu'il ne voterait pas les motions de censure examinées le 14 décembre contre le 49.3 sur la partie recettes du PLF 2027.",
+   "items": [
+    {
+     "phrase": "Sans les voix du RN, les motions du 14 déc. ne devraient pas atteindre 289 voix : la partie recettes (copie du Sénat retouchée par le Gouvernement) serait alors réputée adoptée.",
+     "num": "",
+     "cle": "49.3"
+    },
+    {
+     "phrase": "IFER solaire : le n° 1779 rétablit la majoration de 8,62 € à 16,16 € par kW pour les centrales photovoltaïques mises en service avant 2021, de 2027 à 2029.",
+     "num": "AN NL n° 1779",
+     "cle": "1779"
+    },
+    {
+     "phrase": "Plateformes : le Gouvernement supprime la taxe de 3 % sur la publicité des très grandes plateformes (n° 1781) et celle de 1 % sur la location touristique de courte durée (n° 1713).",
+     "num": "AN NL n° 1781",
+     "cle": "1781"
+    },
+    {
+     "phrase": "TVA : le n° 1873 rétablit la fin du taux de 10 % pour les services de télévision, à anticiper dans la facturation des offres groupées.",
+     "num": "AN NL n° 1873",
+     "cle": "1873"
+    },
+    {
+     "phrase": "LMNP : le n° 1834 porte le plafond de déduction des amortissements à 10 000 € par an, ce qui allège la réforme de l'article 7.",
+     "num": "AN NL n° 1834",
+     "cle": "1834"
+    },
+    {
+     "phrase": "Crédit d'impôt jeu vidéo : le n° 1786 écarte l'extension du Sénat aux dépenses de prototypage antérieures à l'agrément.",
+     "num": "AN NL n° 1786",
+     "cle": "1786"
+    },
+    {
+     "phrase": "Vérification : bases de 1re et de nouvelle lecture inchangées depuis le 12 déc. (aucun nouveau sort) ; aucune correction de statut dans la sélection.",
+     "num": "",
+     "cle": "nouvelle lecture"
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "titre": "49.3 engagé sur la partie recettes : la copie du Sénat retouchée par le Gouvernement",
@@ -2734,31 +2890,127 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-13",
-   "titre": "Après la commission du Sénat, attente des votes publiés",
-   "intro": "La commission des finances du Sénat a examiné hier la première partie du texte initial ; la séance publique s'ouvre le 20 novembre.",
-   "items": [
-    {
-     "phrase": "Les votes de la commission des finances du Sénat sur la première partie ne sont pas encore vérifiables dans nos sources : la surtaxe d'IS (art. 15 du texte initial) reste le premier point à confirmer avant la séance du 20 novembre.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle : aucun changement de sort ; tous les amendements adoptés à l'Assemblée restent tombés depuis le rejet du 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    },
-    {
-     "phrase": "Tri de la base : 1 095 amendements de seconde partie ont été ajoutés à la base, tous « En traitement » et jamais examinés du fait du rejet du texte ; aucun nouvel amendement adopté à retenir.",
-     "num": "",
-     "cle": "II-"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-12-rn-pas-de-censure",
+   "date": "2026-12-12",
+   "titre": "Budget de l'État : le RN annonce qu'il ne votera pas la censure du 14 décembre",
+   "source": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html",
+   "sourceTitre": "franceinfo — Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+   "theme": "procedure",
+   "resume": "<p>Après le <b>49.3<\/b> engagé le 11 décembre sur la partie recettes du PLF 2027 (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>), la gauche a déposé des motions de censure, examinées le <b>lundi 14 décembre<\/b>. Selon la presse, le <b>Rassemblement national<\/b> a fait savoir qu'il ne les voterait pas et qu'il n'entendait plus censurer le budget de l'État ; des motions visant le PLFSS avaient déjà été rejetées le 11 décembre.<\/p><p>D'après franceinfo, le Premier ministre a obtenu cette abstention en faisant un geste en faveur des <b>retraités<\/b>, sans le présenter comme une concession au RN. Le Gouvernement a d'ailleurs déposé en nouvelle lecture un amendement (n° 1869) qui protège de l'entrée dans l'impôt les retraités non imposables en 2025 après la modification de l'abattement de 10 % sur les pensions.<\/p><p>Sébastien Lecornu a jugé la situation <b>fragile<\/b>. Sans censure lundi, la partie recettes, dans la version du Sénat retouchée par le Gouvernement, serait réputée adoptée.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "CGI art. 158, 5-a"
+   ],
+   "retenir": "Sans les voix du RN, les motions du 14 décembre ne peuvent atteindre 289 voix : la version fiscale retenue au 49.3 devient très probablement celle de la loi, sous réserve du Conseil constitutionnel.",
+   "amdts": [
+    "1869",
+    "1860",
+    "49.3"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi la censure du 14 décembre paraît-elle improbable ?",
+     "a": "<p>Une motion n'est adoptée qu'à la majorité absolue des membres de l'Assemblée, soit 289 voix. Le RN ayant annoncé qu'il ne la voterait pas, la gauche seule ne peut l'atteindre ; la presse évoque un rejet probable des motions visant la partie recettes.<\/p>"
+    },
+    {
+     "q": "Quel lien avec les retraités ?",
+     "a": "<p>Le Sénat avait porté le plafond de l'abattement de 10 % sur les pensions à 1 000 €. L'amendement gouvernemental n° 1869 maintient l'ancien plafond, pour les revenus 2026, aux foyers retraités non imposables en 2025, afin d'éviter leur entrée dans l'impôt.<\/p>"
+    },
+    {
+     "q": "Quelle conséquence pour le conseil aux entreprises ?",
+     "a": "<p>La copie fiscale à analyser se stabilise : surtaxe d'IS relevée (n° 1860), apport-cession réécrit (n° 1845), taxes sectorielles du Sénat supprimées. Il reste à attendre le texte publié, le 49.3 sur la seconde partie, la lecture définitive et la décision du Conseil constitutionnel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel nombre de voix une motion de censure doit-elle réunir à l'Assemblée ?",
+     "o": [
+      "289 voix, majorité absolue des membres",
+      "La majorité des suffrages exprimés",
+      "Les trois cinquièmes des députés présents",
+      "Un quart des membres de l'Assemblée"
+     ],
+     "c": 0,
+     "e": "La motion n'est adoptée qu'à la majorité absolue des membres composant l'Assemblée, soit 289 députés."
+    },
+    {
+     "q": "Selon franceinfo, sur quel sujet le Gouvernement a-t-il fait un geste avant les motions ?",
+     "o": [
+      "La surtaxe d'IS des grandes entreprises",
+      "La fiscalité des retraités",
+      "Le pacte Dutreil",
+      "Le crédit d'impôt recherche"
+     ],
+     "c": 1,
+     "e": "Le geste concerne les retraités, en lien avec l'abattement de 10 % sur les pensions."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-taxes-sectorielles-nl",
+   "date": "2026-12-12",
+   "titre": "Nouvelle lecture : le Gouvernement écarte les taxes sectorielles du Sénat et rétablit la majoration de l'IFER solaire",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1781",
+   "sourceTitre": "Assemblée nationale — amendements du Gouvernement en nouvelle lecture (texte n° 3609)",
+   "theme": "autre",
+   "resume": "<p>Parmi les amendements du Gouvernement intégrés au texte soumis au <b>49.3<\/b>, plusieurs défont des taxes ajoutées par le Sénat. Le n° <b>1781<\/b> supprime la taxe de <b>3 %<\/b> sur les recettes publicitaires des très grandes plateformes donnant accès à des contenus journalistiques, jugée redondante avec la <span class=\"ref\">taxe sur les services numériques<\/span>. Le n° <b>1713<\/b> supprime la taxe de <b>1 %<\/b> sur les plateformes de location touristique de courte durée dans les communes littorales.<\/p><p>À l'inverse, le n° <b>1779<\/b> supprime l'article 9 bis du Sénat pour rétablir la majoration de l'<b>IFER<\/b> des centrales photovoltaïques mises en service au plus tard le 1er janvier 2021 : de 8,62 € à 16,16 € par kW, de 2027 à 2029, pour environ 50 M€ par an.<\/p><p>D'autres amendements touchent les entreprises : rétablissement de la fin du taux de TVA de 10 % sur les services de télévision (n° 1873), assouplissement de la réforme de la location meublée (n° 1834, plafond d'amortissement porté à 10 000 € par an), refus d'étendre le crédit d'impôt jeu vidéo au prototypage (n° 1786).<\/p>",
+   "refs": [
+    "CGI art. 1519 F",
+    "CGI art. 220 terdecies",
+    "CGI art. 299"
+   ],
+   "retenir": "Le texte retenu au 49.3 ne crée pas de nouvelle taxe sur les plateformes mais double presque l'IFER des parcs solaires anciens jusqu'en 2029 : deux points à signaler aux clients concernés.",
+   "amdts": [
+    "1781",
+    "1713",
+    "1779",
+    "1873",
+    "1834",
+    "1786"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi le Gouvernement écarte-t-il la taxe de 3 % sur la publicité en ligne ?",
+     "a": "<p>Selon l'exposé du n° 1781, elle se superposerait en partie à la taxe sur les services numériques, qui frappe déjà à 3 % certaines recettes de publicité ciblée et d'intermédiation, et rendrait la fiscalité du secteur plus complexe.<\/p>"
+    },
+    {
+     "q": "Quels exploitants sont visés par la majoration de l'IFER ?",
+     "a": "<p>Les centrales de production d'électricité photovoltaïque mises en service au plus tard le 1er janvier 2021. Le tarif passerait de 8,62 € à 16,16 € par kilowatt installé pour 2027, 2028 et 2029, avec un rendement estimé à 150 M€ au total, affecté au budget de l'État.<\/p>"
+    },
+    {
+     "q": "Ces amendements sont-ils définitivement acquis ?",
+     "a": "<p>Non. Ils figurent dans le texte sur lequel le Gouvernement a engagé sa responsabilité ; ils ne seront réputés adoptés qu'en l'absence de censure, puis devront franchir la nouvelle lecture au Sénat, la lecture définitive et un éventuel contrôle du Conseil constitutionnel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel tarif d'IFER le Gouvernement rétablit-il pour les centrales solaires concernées ?",
+     "o": [
+      "10,50 € par kW",
+      "16,16 € par kW",
+      "8,62 € par kW",
+      "20,00 € par kW"
+     ],
+     "c": 1,
+     "e": "Le n° 1779 rétablit la majoration de 8,62 € à 16,16 € par kW installé, de 2027 à 2029."
+    },
+    {
+     "q": "Quel sort le Gouvernement réserve-t-il à la taxe de 1 % sur les plateformes de location touristique ?",
+     "o": [
+      "Il en double le taux",
+      "Il l'étend à toutes les communes",
+      "Il la supprime",
+      "Il en reporte l'entrée en vigueur à 2028"
+     ],
+     "c": 2,
+     "e": "L'amendement n° 1713 supprime l'article 7 septies qui instituait cette taxe."
+    }
+   ]
+  },
   {
    "id": "2026-12-11-493-recettes",
    "date": "2026-12-11",
