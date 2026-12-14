@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "49.3 sur la partie recettes du PLF 2027 : le RN n'entend pas voter la censure du 14 décembre",
-  "texte": "Le texte soumis au 49.3 reprend la copie du Sénat corrigée par le Gouvernement, qui relève la surtaxe d'IS, réécrit l'apport-cession, rétablit la majoration de l'IFER solaire et écarte les taxes sur les plateformes ajoutées par le Sénat. Le RN ayant annoncé qu'il ne voterait pas les motions du 14 décembre, la partie recettes devrait être réputée adoptée, avant un 49.3 sur la seconde partie et une lecture définitive visée vers les 18-19 décembre.",
+  "titre": "PLF 2027 : les motions de censure contre le 49.3 sur la partie recettes sont examinées ce lundi 14 décembre à 9 h",
+  "texte": "L'Assemblée se prononce ce matin sur les motions déposées après le 49.3 sur la partie recettes, qui reprend la copie du Sénat retouchée par le Gouvernement (surtaxe d'IS relevée, apport-cession réécrit, IFER solaire majorée). Sans les voix du RN, elles ne devraient pas réunir 289 voix ; suivraient un 49.3 sur la seconde partie, la nouvelle lecture au Sénat et une lecture définitive visée vers les 18-19 décembre.",
   "alerte": "Surtaxe d'IS relevée à 17,9 % et 35,8 % (n° 1860) et IFER solaire majoré jusqu'en 2029 (n° 1779) ; texte final suspendu au vote des motions du 14 décembre, à la lecture définitive puis au Conseil constitutionnel.",
-  "majLe": "2026-12-13T06:32:58Z",
+  "majLe": "2026-12-14T06:32:14Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -67,7 +67,7 @@ window.VEILLE = {
    },
    {
     "date": "14 déc.",
-    "label": "Examen de quatre motions de censure (deux sur la partie recettes du PLF) ; le RN annonce qu'il ne les votera pas",
+    "label": "Examen à 9 h des motions de censure (deux sur la partie recettes du PLF) ; le RN annonce qu'il ne les votera pas",
     "etat": "encours"
    },
    {
@@ -1972,6 +1972,33 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-14",
+   "titre": "Jour des motions : la copie fiscale du 49.3 en attente de confirmation",
+   "intro": "Les motions de censure visant le 49.3 sur la partie recettes du PLF 2027 sont examinées ce lundi à 9 h à l'Assemblée.",
+   "items": [
+    {
+     "phrase": "Si les motions sont rejetées, la partie recettes retenue au 49.3, avec la surtaxe d'IS relevée par le n° 1860, sera réputée adoptée en nouvelle lecture.",
+     "num": "AN NL n° 1860",
+     "cle": "1860"
+    },
+    {
+     "phrase": "Apport-cession : la réécriture du 150-0 B ter par le n° 1845 entrerait alors dans le texte transmis au Sénat. Les opérations de fin d'année sont à sécuriser sur cette base, en attendant la lecture définitive.",
+     "num": "AN NL n° 1845",
+     "cle": "1845"
+    },
+    {
+     "phrase": "Calendrier : un 49.3 est attendu sur la seconde partie, puis viendraient la nouvelle lecture au Sénat et la lecture définitive vers les 18-19 décembre. Le délai de 70 jours expire le 17 décembre.",
+     "num": "",
+     "cle": "49.3"
+    },
+    {
+     "phrase": "Vérification : la base de l'Assemblée ne compte aucun sort nouveau depuis le 4 novembre, et les 1 940 amendements de nouvelle lecture restent sans sort officiel. La sélection est inchangée.",
+     "num": "",
+     "cle": "nouvelle lecture"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "titre": "Censure improbable lundi : la copie fiscale du 49.3 se stabilise",
    "intro": "Le RN a annoncé qu'il ne voterait pas les motions de censure examinées le 14 décembre contre le 49.3 sur la partie recettes du PLF 2027.",
@@ -2864,28 +2891,6 @@ window.VEILLE = {
     },
     {
      "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : base inchangée, aucun nouvel amendement ni changement de sort ; tous les amendements adoptés par les députés restent tombés depuis le rejet du 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-14",
-   "titre": "Sénat : premières pistes de la rapporteure générale, votes encore à confirmer",
-   "intro": "Le texte initial du Gouvernement est entre les mains du Sénat, dont la séance publique s'ouvre le 20 novembre.",
-   "items": [
-    {
-     "phrase": "Selon CB News, la liasse provisoire de la rapporteure générale du Sénat, Christine Lavarde, publiée le 12 novembre, propose de supprimer l'article 16 du texte initial relatif à la TVA des services de télévision : à surveiller pour les opérateurs concernés, le vote en commission restant à confirmer.",
-     "num": "",
-     "cle": "TVA"
-    },
-    {
-     "phrase": "La surtaxe d'IS reconduite par l'article 15 du texte initial reste le premier point à suivre : le sort que lui réserve la commission des finances du Sénat n'est pas encore vérifiable dans nos sources.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : base inchangée depuis hier, aucun nouvel amendement ni changement de sort ; les amendements adoptés par les députés restent tombés depuis le rejet du 4 novembre.",
      "num": "",
      "cle": "tombé"
     }
