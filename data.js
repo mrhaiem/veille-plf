@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "PLF 2027 : les motions de censure contre le 49.3 sur la partie recettes sont examinées ce lundi 14 décembre à 9 h",
-  "texte": "L'Assemblée se prononce ce matin sur les motions déposées après le 49.3 sur la partie recettes, qui reprend la copie du Sénat retouchée par le Gouvernement (surtaxe d'IS relevée, apport-cession réécrit, IFER solaire majorée). Sans les voix du RN, elles ne devraient pas réunir 289 voix ; suivraient un 49.3 sur la seconde partie, la nouvelle lecture au Sénat et une lecture définitive visée vers les 18-19 décembre.",
-  "alerte": "Surtaxe d'IS relevée à 17,9 % et 35,8 % (n° 1860) et IFER solaire majoré jusqu'en 2029 (n° 1779) ; texte final suspendu au vote des motions du 14 décembre, à la lecture définitive puis au Conseil constitutionnel.",
-  "majLe": "2026-12-14T06:32:14Z",
+  "titre": "PLF 2027 : partie recettes réputée adoptée après le rejet des motions du 14 décembre ; nouveau 49.3 sur les dépenses",
+  "texte": "Les quatre motions de censure examinées le 14 décembre ont été rejetées faute des voix du RN : la partie recettes retenue au 49.3 (surtaxe d'IS relevée, apport-cession réécrit, IFER solaire majoré) est réputée adoptée en nouvelle lecture. Le Gouvernement a aussitôt engagé sa responsabilité sur la partie dépenses et l'ensemble, dont la résiliation des contrats solaires S06-S10 (n° 1943), avec des motions annoncées pour le 16 décembre.",
+  "alerte": "Surtaxe d'IS à 17,9 % et 35,8 % (n° 1860) et résiliation des contrats solaires S06-S10 en 2027 (n° 1943) : texte quasi figé, reste la lecture définitive puis le Conseil constitutionnel.",
+  "majLe": "2026-12-15T06:33:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -67,13 +67,13 @@ window.VEILLE = {
    },
    {
     "date": "14 déc.",
-    "label": "Examen à 9 h des motions de censure (deux sur la partie recettes du PLF) ; le RN annonce qu'il ne les votera pas",
-    "etat": "encours"
+    "label": "Quatre motions de censure rejetées : partie recettes réputée adoptée ; 49.3 sur la partie dépenses et l'ensemble",
+    "etat": "fait"
    },
    {
-    "date": "après le 14 déc.",
-    "label": "49.3 attendu sur la 2e partie, puis nouvelle lecture au Sénat",
-    "etat": ""
+    "date": "16 déc.",
+    "label": "Examen annoncé des motions de censure sur la 2e partie ; nouvelle lecture au Sénat prévue sous réserve",
+    "etat": "encours"
    },
    {
     "date": "17 déc.",
@@ -81,8 +81,8 @@ window.VEILLE = {
     "etat": ""
    },
    {
-    "date": "18-19 déc.",
-    "label": "Lecture définitive envisagée, puis Conseil constitutionnel",
+    "date": "vers le 18 déc.",
+    "label": "Lecture définitive à l'Assemblée, puis Conseil constitutionnel",
     "etat": ""
    }
   ]
@@ -1728,15 +1728,15 @@ window.VEILLE = {
    "titre": "Surtaxe d'IS : le Gouvernement relève les taux à 17,9 % et 35,8 % en nouvelle lecture",
    "objet": "À l'article 15, qui reconduit pour un an la contribution exceptionnelle sur les bénéfices des grandes entreprises, l'amendement porte les taux de 15,7 % à 17,9 % et de 31,4 % à 35,8 %. L'exposé invoque les modifications apportées au texte pendant la navette et l'objectif de déficit ; rendement supplémentaire estimé à environ 0,7 Md€ en 2027.",
    "pratique": "Pour les groupes redevables, la charge 2027 serait sensiblement plus lourde que dans la version du Sénat : à intégrer dans les prévisions d'IS et les acomptes, sous réserve de la publication du texte considéré comme adopté et du Conseil constitutionnel.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 15",
    "cgi": "Contribution exceptionnelle sur les bénéfices des grandes entreprises",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "is",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1860",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1747,15 +1747,15 @@ window.VEILLE = {
    "titre": "Apport-cession : le Gouvernement réécrit l'article 5 en nouvelle lecture",
    "objet": "L'amendement propose une nouvelle rédaction de l'article 5 (régime de l'article 150-0 B ter). Selon l'exposé, il reprend des ajustements proposés par le rapporteur général Philippe Juvin, entend préserver le rôle de soutien à l'investissement du régime et répondre aux préoccupations exprimées en matière de transmission d'entreprises.",
    "pratique": "La version sénatoriale de l'article 5 n'est donc pas reprise telle quelle : avant toute donation de titres de holding ou tout réinvestissement, relire le texte intégral de l'amendement (dispositif tronqué dans la base) et la version finalement retenue.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 5",
    "cgi": "CGI, art. 150-0 B ter",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "plusvalues",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1845",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1766,15 +1766,15 @@ window.VEILLE = {
    "titre": "Exit tax : le Gouvernement supprime l'allongement des délais voté par le Sénat",
    "objet": "L'article 5 bis, adopté par le Sénat, doublait les délais de détention ouvrant droit au dégrèvement d'exit tax pour les titres de sociétés contrôlées ayant reçu au moins 100 000 € d'aides publiques depuis leur création. L'amendement supprime l'article et maintient le droit actuel.",
    "pratique": "Pour les fondateurs de sociétés aidées envisageant une expatriation, le délai de dégrèvement resterait celui du droit en vigueur si l'amendement figure dans le texte retenu ; à confirmer avant tout calendrier de départ.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 5 bis",
    "cgi": "CGI, art. 167 bis",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "international",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-10",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1703",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1785,15 +1785,15 @@ window.VEILLE = {
    "titre": "Suramortissement « industrie 4.0 » : le plafond de 20 M€ du Sénat supprimé",
    "objet": "À l'article 9, l'amendement supprime plusieurs paramètres introduits par le Sénat dans le suramortissement « industrie 4.0 », dont le plafonnement des dépenses éligibles à 20 M€ par an, jugé trop restrictif pour les investissements structurants.",
    "pratique": "Les programmes industriels importants ne seraient plus bridés par un plafond annuel ; vérifier dans le texte retenu le sort des autres ajouts du Sénat (biens reconditionnés notamment) avant de chiffrer l'avantage.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 9",
    "cgi": "CGI, art. 39 decies (nouveau dispositif)",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "invest",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1814",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1804,15 +1804,15 @@ window.VEILLE = {
    "titre": "C3IV : l'extension à la filière nucléaire retirée par le Gouvernement",
    "objet": "L'amendement supprime, à l'article 9, l'extension du crédit d'impôt au titre des investissements dans l'industrie verte à la production de technologies nucléaires de fission (équipements, composants, combustibles, systèmes de sécurité, matières premières critiques) introduite au Sénat.",
    "pratique": "Les industriels du nucléaire ne devraient pas compter sur le C3IV pour leurs projets 2027 si l'amendement est retenu ; les autres filières éligibles ne sont pas visées.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 9",
    "cgi": "CGI, art. 244 quater I",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "innovation",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1812",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1823,15 +1823,15 @@ window.VEILLE = {
    "titre": "Contrôle des obligations de diligence : amende pour refus de communication ramenée à 10 000 €",
    "objet": "À l'article 30, l'amende sanctionnant le refus de communiquer documents et renseignements lors du contrôle des obligations de diligence des déclarants hors ACPR et AMF (institutions financières, prestataires sur crypto-actifs, plateformes d'économie collaborative) passerait de 50 000 € à 10 000 €.",
    "pratique": "Moins de risque financier pour les PME et plateformes concernées, mais le contrôle de leurs obligations déclaratives est confirmé : documenter les procédures de diligence reste indispensable.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 30",
    "cgi": "CGI / LPF (obligations de diligence des déclarants)",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "procedure",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1831",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1842,15 +1842,15 @@ window.VEILLE = {
    "titre": "Visites domiciliaires : le Gouvernement supprime le nouveau cas de L. 16 B ajouté par le Sénat",
    "objet": "L'article 30 bis, introduit par le Sénat, créait un cas autonome de visite domiciliaire fiscale fondé sur la fourniture à des tiers de certains moyens, sans manquement fiscal précisément identifié. L'amendement le supprime, au motif que ces procédures doivent rester réservées aux manquements d'une particulière gravité.",
    "pratique": "Si la suppression est retenue, le champ de l'article L. 16 B du LPF resterait inchangé, ce qui limite le risque de perquisition fiscale pour les prestataires de montages ou de services aux contribuables.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 30 bis",
    "cgi": "LPF, art. L. 16 B",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "procedure",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1808",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-12T06:45:00Z"
@@ -1861,15 +1861,15 @@ window.VEILLE = {
    "titre": "Taxe de 3 % sur la publicité des très grandes plateformes : le Gouvernement supprime l'article 12 ter du Sénat",
    "objet": "L'article 12 ter, introduit par le Sénat, créait une taxe de 3 % sur les recettes publicitaires des très grandes plateformes et moteurs de recherche donnant accès à des contenus journalistiques. Le Gouvernement le supprime, estimant qu'elle recouperait en partie la taxe sur les services numériques, déjà au taux de 3 %.",
    "pratique": "Pour les groupes du numérique, le risque d'une seconde taxe sur la publicité en ligne s'éloigne si le texte retenu au 49.3 est définitivement adopté ; la TSN reste le seul prélèvement de ce type.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 12 ter (Sénat)",
    "cgi": "Taxe sur les services numériques (CGI art. 299 et s.)",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "international",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1781",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-13T06:32:58Z"
@@ -1880,15 +1880,15 @@ window.VEILLE = {
    "titre": "Taxe de 1 % sur les plateformes de location touristique : l'article 7 septies du Sénat supprimé",
    "objet": "L'article 7 septies, adopté par le Sénat, instituait une taxe de 1 % sur les recettes de mise en relation des grandes plateformes de location touristique de courte durée, pour les logements situés dans les communes littorales. L'amendement du Gouvernement supprime l'article.",
    "pratique": "Les opérateurs de plateformes n'auraient pas de nouvelle taxe sectorielle à intégrer en 2027 ; à confirmer à la lecture du texte définitif.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 7 septies (Sénat)",
    "cgi": "—",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "autre",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1713",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-13T06:32:58Z"
@@ -1899,15 +1899,15 @@ window.VEILLE = {
    "titre": "IFER photovoltaïque : le Gouvernement rétablit la majoration de 2027 à 2029",
    "objet": "En supprimant l'article 9 bis du Sénat, l'amendement rétablit la majoration temporaire, de 2027 à 2029, du tarif de l'IFER applicable aux centrales photovoltaïques mises en service au plus tard le 1er janvier 2021, porté de 8,62 € à 16,16 € par kW installé. Rendement estimé : 50 M€ par an, soit 150 M€ sur trois ans.",
    "pratique": "Les exploitants de parcs solaires anciens verraient leur IFER presque doubler pendant trois ans : à anticiper dans les modèles financiers et, le cas échéant, dans les clauses de prix des cessions de projets.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 9 bis (Sénat)",
    "cgi": "CGI art. 1519 F (IFER)",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "is",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1779",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-13T06:32:58Z"
@@ -1918,15 +1918,15 @@ window.VEILLE = {
    "titre": "TVA : le Gouvernement rétablit la fin du taux de 10 % sur les services de télévision",
    "objet": "L'amendement rétablit l'article 16 du projet initial, supprimé en cours de navette, qui met fin à l'application du taux intermédiaire de TVA de 10 % aux services de télévision. L'exposé invoque la complexité des offres composites associant télévision et vidéo à la demande, non éligible au taux réduit.",
    "pratique": "Les distributeurs d'offres groupées devraient basculer les services de télévision au taux normal : revoir la ventilation des prix et la facturation, sous réserve de la date d'entrée en vigueur retenue dans le texte définitif.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 16",
    "cgi": "CIBS (taux de TVA)",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "autre",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1873",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-13T06:32:58Z"
@@ -1937,15 +1937,15 @@ window.VEILLE = {
    "titre": "Location meublée non professionnelle : le Gouvernement assouplit la réforme de l'article 7",
    "objet": "L'article 7 aligne le régime de la location meublée non professionnelle sur le dispositif « Relance logement ». L'amendement relève de près de moitié le plafond de déduction des amortissements, à 10 000 € par an, ce qui exclurait selon l'exposé les biens d'une valeur jusqu'à 500 000 €, et prévoit d'autres aménagements, notamment pour les logements loués aux étudiants.",
    "pratique": "Pour les clients investis en LMNP, la limitation des amortissements serait moins pénalisante que dans le texte initial ; les simulations de rentabilité et les arbitrages LMNP/LMP sont à refaire sur la base du texte retenu.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 7",
    "cgi": "CGI art. 39 C et 156 (amortissements LMNP)",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "invest",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1834",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-13T06:32:58Z"
@@ -1956,21 +1956,72 @@ window.VEILLE = {
    "titre": "Crédit d'impôt jeu vidéo : pas d'extension aux dépenses de prototypage",
    "objet": "L'article 12 undecies du Sénat intégrait dans l'assiette du crédit d'impôt jeu vidéo les dépenses de prototypage engagées dans les six mois précédant la demande d'agrément provisoire. Le Gouvernement le supprime, au motif que l'effet incitatif, condition de compatibilité avec le droit de l'Union, serait affaibli.",
    "pratique": "Les studios ne pourraient toujours pas valoriser les dépenses antérieures à la demande d'agrément : le calendrier du dépôt d'agrément reste un point d'attention dans les montages de financement.",
-   "statut": "attente",
+   "statut": "adopte",
    "articlePLF": "art. 12 undecies (Sénat)",
    "cgi": "CGI art. 220 terdecies",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
    "theme": "innovation",
-   "etape": "AN nouvelle lecture — amendement du Gouvernement (49.3 engagé le 11 déc.)",
-   "date": "2026-12-11",
+   "etape": "AN nouvelle lecture — retenu au 49.3 ; partie recettes réputée adoptée le 14 déc. (motions rejetées)",
+   "date": "2026-12-14",
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1786",
    "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
    "ajoute": "2026-12-13T06:32:58Z"
+  },
+  {
+   "id": "nl-1943-s06-s10",
+   "num": "AN NL n° 1943",
+   "titre": "Contrats solaires S06 et S10 : la résiliation de plein droit en 2027 rétablie au 49.3",
+   "objet": "Selon le cabinet Gossement, le texte retenu par le Gouvernement pour le 49.3 sur la seconde partie comprend l'amendement n° 1943, qui rétablit à l'article 82 la résiliation de plein droit, en 2027, des contrats d'achat photovoltaïques dits « S06 » et « S10 ». Il reprend le régime de l'amendement II-1168, tombé au Sénat le 6 décembre.",
+   "pratique": "Les producteurs, fonds et prêteurs exposés aux contrats S06-S10 doivent préparer la sortie du tarif garanti (calendrier échelonné selon la puissance) et examiner, avec prudence, les voies contentieuses, sous réserve des motions de censure, de la lecture définitive et du Conseil constitutionnel.",
+   "statut": "attente",
+   "articlePLF": "art. 82",
+   "cgi": "Code de l'énergie (contrats d'achat)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "AN nouvelle lecture — 49.3 engagé le 14 déc. sur la seconde partie et l'ensemble ; motions attendues le 16 déc.",
+   "date": "2026-12-14",
+   "source": "https://www.gossement-avocats.com/blog/plf-2027-le-gouvernement-retablit-la-mesure-de-resiliation-des-contrats-dachat-photovoltaiques-dits-s06-s10-et-engage-sa-responsabilite-sur-la-seconde-partie-du-projet-de-loi-de-fina/",
+   "sourceTitre": "Cabinet Gossement Avocats — PLF 2027 : le Gouvernement rétablit la résiliation des contrats S06-S10",
+   "ajoute": "2026-12-15T06:33:00Z"
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-15",
+   "titre": "Partie recettes réputée adoptée : la copie fiscale du 49.3 passe l'Assemblée",
+   "intro": "Les quatre motions de censure du 14 décembre ont été rejetées ; un nouveau 49.3 vise la partie dépenses et l'ensemble du PLF, avec des motions annoncées pour le 16 décembre.",
+   "items": [
+    {
+     "phrase": "Surtaxe d'IS : faute de censure, les taux relevés à 17,9 % et 35,8 % par le n° 1860 figurent dans la partie recettes réputée adoptée en nouvelle lecture.",
+     "num": "AN NL n° 1860",
+     "cle": "1860"
+    },
+    {
+     "phrase": "Apport-cession : la réécriture du 150-0 B ter par le n° 1845 est acquise à l'Assemblée ; les apports de fin d'année se structurent désormais sur cette base, sous réserve du Conseil constitutionnel.",
+     "num": "AN NL n° 1845",
+     "cle": "1845"
+    },
+    {
+     "phrase": "Solaire : le 49.3 sur la seconde partie rétablit, par le n° 1943, la résiliation de plein droit en 2027 des contrats S06 et S10 que le Sénat avait supprimée.",
+     "num": "AN NL n° 1943",
+     "cle": "1943"
+    },
+    {
+     "phrase": "Correction de statut : les 13 amendements du Gouvernement de nouvelle lecture suivis ici (IFER solaire, LMNP, exit tax, C3IV, suramortissement…) passent de « en attente » à « adopté », le sort officiel n'étant pas encore publié dans l'open data.",
+     "num": "",
+     "cle": "nouvelle lecture"
+    },
+    {
+     "phrase": "Calendrier : motions sur la partie dépenses le 16 décembre, puis nouvelle lecture au Sénat et lecture définitive, une fin de séquence étant évoquée vers le 18 décembre.",
+     "num": "",
+     "cle": "49.3"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "titre": "Jour des motions : la copie fiscale du 49.3 en attente de confirmation",
@@ -2868,36 +2919,122 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-15",
-   "titre": "Sénat : la rapporteure générale veut recentrer l'apport-cession",
-   "intro": "Le Sénat examine le texte initial du Gouvernement en séance publique à partir du 20 novembre, après le travail de sa commission des finances le 12 novembre.",
-   "items": [
-    {
-     "phrase": "La liasse provisoire de la rapporteure générale du Sénat propose de limiter l'article 5 (fin de la purge de la plus-value en report par donation) aux plus-values économiquement réalisées par cession des titres apportés, avec imputation d'une moins-value d'apport : piste favorable aux familles ayant fait un apport-cession, adoption en commission encore à confirmer.",
-     "num": "",
-     "cle": "apport-cession"
-    },
-    {
-     "phrase": "La surtaxe d'IS reconduite à l'article 15 du texte initial (réduite de 30 % par rapport à 2026 selon la presse) reste à suivre : aucune source ne dit encore si la commission du Sénat l'a modifiée.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "La presse rapporte qu'en commission le Sénat a voté une clause du grand-père pour les LMNP débutées avant le 1er octobre 2026 face au plafonnement des amortissements de l'article 7 : utile pour les clients loueurs en meublé, vote en séance à venir.",
-     "num": "",
-     "cle": "LMNP"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : base inchangée, aucun nouvel amendement ni changement de sort ; tous les amendements adoptés par les députés restent tombés depuis le rejet du 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-14-recettes-adoptees",
+   "date": "2026-12-14",
+   "titre": "Motions rejetées : la partie recettes du PLF 2027 réputée adoptée, nouveau 49.3 sur les dépenses",
+   "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/",
+   "sourceTitre": "Touteleurope.eu — Budget 2027 : Sébastien Lecornu surmonte quatre nouvelles motions de censure et déclenche deux nouveaux 49.3",
+   "theme": "procedure",
+   "resume": "<p>Le <b>lundi 14 décembre<\/b>, l'Assemblée a rejeté les <b>quatre motions de censure<\/b> déposées par la gauche après les 49.3 du 11 décembre : deux visaient la partie recettes du PLFSS, deux celle du PLF 2027 (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>). Selon la presse, le <b>Rassemblement national<\/b> ne les a pas votées et aucune n'a approché la majorité absolue.<\/p><p>Conséquence : la <b>première partie<\/b> du PLF, c'est-à-dire la version du Sénat retouchée par les amendements du Gouvernement (surtaxe d'IS relevée par le n° 1860, apport-cession réécrit par le n° 1845, IFER solaire majoré par le n° 1779, LMNP assoupli par le n° 1834), est <b>réputée adoptée<\/b> en nouvelle lecture.<\/p><p>Dans la foulée, Sébastien Lecornu a engagé la responsabilité du Gouvernement sur la <b>partie dépenses<\/b> et l'ensemble du texte, ainsi que sur le PLFSS. De nouvelles motions ont été déposées ; leur examen est annoncé pour le <b>mercredi 16 décembre<\/b>. Viendraient ensuite la nouvelle lecture au Sénat et la lecture définitive, la séquence pouvant s'achever vers le <b>18 décembre<\/b>, avant le Conseil constitutionnel.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 45, al. 4",
+    "Constitution, art. 47"
+   ],
+   "retenir": "La copie fiscale du 49.3 (surtaxe d'IS, apport-cession, IFER solaire, LMNP) franchit l'étape de l'Assemblée : elle devient la base de travail pour les opérations de début 2027, sous réserve du Conseil constitutionnel.",
+   "amdts": [
+    "1860",
+    "1845",
+    "1779",
+    "1834",
+    "49.3"
+   ],
+   "cards": [
+    {
+     "q": "Que signifie « réputée adoptée » pour la partie recettes ?",
+     "a": "<p>Lorsque le Gouvernement engage sa responsabilité et qu'aucune motion de censure n'obtient la majorité absolue des députés, le texte est considéré comme adopté sans vote. La partie recettes est donc acquise en nouvelle lecture, dans la rédaction choisie par le Gouvernement.<\/p>"
+    },
+    {
+     "q": "Le texte peut-il encore changer ?",
+     "a": "<p>Très peu. Le Sénat se prononce en nouvelle lecture, puis l'Assemblée peut statuer définitivement en reprenant son dernier texte, éventuellement modifié par des amendements adoptés par le Sénat. Le Conseil constitutionnel pourra ensuite censurer des dispositions, notamment les cavaliers.<\/p>"
+    },
+    {
+     "q": "Quelles sont les prochaines échéances ?",
+     "a": "<p>Les motions visant le 49.3 sur la partie dépenses et l'ensemble sont annoncées pour le 16 décembre. Faute de censure, le PLF sera réputé adopté en nouvelle lecture à l'Assemblée, puis transmis au Sénat ; la presse évoque une fin de séquence vers le 18 décembre.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien de motions de censure l'Assemblée a-t-elle rejetées le 14 décembre ?",
+     "o": [
+      "Deux, visant le seul PLF",
+      "Quatre, visant les recettes du PLF et du PLFSS",
+      "Une seule, commune aux deux textes budgétaires et déposée par la gauche",
+      "Six, dont deux sur la partie dépenses"
+     ],
+     "c": 1,
+     "e": "Quatre motions de gauche ont été rejetées : deux sur la partie recettes du PLFSS et deux sur celle du PLF 2027."
+    },
+    {
+     "q": "Sur quoi le Gouvernement a-t-il engagé sa responsabilité après le rejet des motions ?",
+     "o": [
+      "Sur la partie dépenses et l'ensemble du PLF",
+      "Sur la seule partie recettes, une seconde fois",
+      "Sur la lecture définitive au Sénat",
+      "Sur une loi spéciale de reconduction des impôts"
+     ],
+     "c": 0,
+     "e": "Le 14 décembre, Sébastien Lecornu a engagé un nouveau 49.3 sur la partie dépenses et l'ensemble du PLF, ainsi que sur le PLFSS."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-s06-s10-1943",
+   "date": "2026-12-14",
+   "titre": "Solaire : le 49.3 sur la seconde partie rétablit la résiliation des contrats S06 et S10 (n° 1943)",
+   "source": "https://www.gossement-avocats.com/blog/plf-2027-le-gouvernement-retablit-la-mesure-de-resiliation-des-contrats-dachat-photovoltaiques-dits-s06-s10-et-engage-sa-responsabilite-sur-la-seconde-partie-du-projet-de-loi-de-fina/",
+   "sourceTitre": "Cabinet Gossement Avocats — PLF 2027 : le Gouvernement rétablit la résiliation des contrats S06-S10 et engage sa responsabilité sur la seconde partie",
+   "theme": "autre",
+   "resume": "<p>Le Sénat avait supprimé, le <b>6 décembre<\/b>, la résiliation des contrats d'achat photovoltaïques <b>S06<\/b> et <b>S10<\/b> prévue à l'<span class=\"ref\">art. 82<\/span> du PLF 2027, l'amendement gouvernemental II-1168 étant tombé. Le risque d'un retour par le 49.3 était signalé.<\/p><p>Il s'est réalisé. Selon le cabinet Gossement, le texte retenu par le Gouvernement pour le <b>49.3 engagé le 14 décembre<\/b> sur la seconde partie comprend l'amendement <b>n° 1943<\/b>, qui rétablit la <b>résiliation de plein droit en 2027<\/b> de ces contrats, selon un calendrier échelonné, en reprenant le régime de l'amendement II-1168.<\/p><p>Pour ce dernier, des cabinets décrivaient des échéances au plus tard au 1er février 2027 (500 kWc et plus), au 1er juillet (100 à 500 kWc) et au 1er novembre (moins de 100 kWc), avec un contrat de repli plafonné à 100 €/MWh pour les petites installations. Le n° 1943 n'apparaît pas encore dans l'open data de l'Assemblée : son texte exact reste à vérifier. La mesure ne sera acquise qu'après les motions du 16 décembre, la lecture définitive et le Conseil constitutionnel.<\/p>",
+   "refs": [
+    "PLF 2027, art. 82",
+    "Constitution, art. 49, al. 3"
+   ],
+   "retenir": "Pour les clients producteurs, fonds ou prêteurs exposés aux contrats S06-S10, la résiliation en 2027 redevient le scénario central : chiffrer l'impact et préparer les arguments contentieux dès maintenant.",
+   "amdts": [
+    "1943",
+    "II-1168",
+    "S06"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi la suppression votée par le Sénat n'a-t-elle pas suffi ?",
+     "a": "<p>Après l'échec de la CMP, l'Assemblée repart de son propre texte en nouvelle lecture. Avec le 49.3, le Gouvernement choisit les amendements retenus : il a pu réintroduire par le n° 1943 la mesure que le Sénat avait écartée le 6 décembre.<\/p>"
+    },
+    {
+     "q": "Quel calendrier de résiliation retenir ?",
+     "a": "<p>Selon Gossement, la résiliation est échelonnée en 2027. Pour l'amendement II-1168, dont le n° 1943 reprend le régime, les échéances décrites allaient du 1er février au 1er novembre 2027 selon la puissance installée. Le texte définitif devra être relu avant tout chiffrage.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel amendement rétablit la résiliation des contrats S06 et S10 dans le texte du 49.3 ?",
+     "o": [
+      "Le n° 1860 sur la surtaxe d'IS",
+      "Le n° 1779 sur l'IFER solaire",
+      "Le n° 1943 à l'article 82",
+      "Le n° 1845 sur l'apport-cession"
+     ],
+     "c": 2,
+     "e": "Selon le cabinet Gossement, c'est l'amendement n° 1943, retenu dans le 49.3 sur la seconde partie, qui rétablit la mesure."
+    },
+    {
+     "q": "Que s'était-il passé au Sénat le 6 décembre ?",
+     "o": [
+      "La résiliation avait été adoptée conforme",
+      "Le Sénat avait supprimé la résiliation des contrats",
+      "Le Sénat avait reporté la résiliation des contrats à l'année 2029",
+      "L'article 82 avait été déclaré irrecevable"
+     ],
+     "c": 1,
+     "e": "Le Sénat avait supprimé la résiliation des contrats S06 et S10 ; l'amendement gouvernemental II-1168 était tombé."
+    }
+   ]
+  },
   {
    "id": "2026-12-12-rn-pas-de-censure",
    "date": "2026-12-12",
