@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "PLF 2027 : partie recettes réputée adoptée après le rejet des motions du 14 décembre ; nouveau 49.3 sur les dépenses",
-  "texte": "Les quatre motions de censure examinées le 14 décembre ont été rejetées faute des voix du RN : la partie recettes retenue au 49.3 (surtaxe d'IS relevée, apport-cession réécrit, IFER solaire majoré) est réputée adoptée en nouvelle lecture. Le Gouvernement a aussitôt engagé sa responsabilité sur la partie dépenses et l'ensemble, dont la résiliation des contrats solaires S06-S10 (n° 1943), avec des motions annoncées pour le 16 décembre.",
-  "alerte": "Surtaxe d'IS à 17,9 % et 35,8 % (n° 1860) et résiliation des contrats solaires S06-S10 en 2027 (n° 1943) : texte quasi figé, reste la lecture définitive puis le Conseil constitutionnel.",
-  "majLe": "2026-12-15T06:33:00Z",
+  "titre": "PLF 2027 : motions de censure sur la seconde partie ce 16 décembre, lecture définitive attendue le 18",
+  "texte": "L'Assemblée examine ce mercredi à 9 h les deux motions déposées contre le 49.3 sur la seconde partie et l'ensemble du PLF ; faute de censure, le texte sera transmis au Sénat pour une nouvelle lecture. La presse annonce une adoption définitive le vendredi 18 décembre, la surtaxe d'IS portant le taux global à environ 30,30 % et 34,78 % pour les grands groupes.",
+  "alerte": "Surtaxe d'IS à 17,9 % et 35,8 % (n° 1860, taux global ≈ 30,30 % / 34,78 %) et résiliation des contrats solaires S06-S10 (n° 1943) : texte quasi figé, reste la lecture définitive puis le Conseil constitutionnel.",
+  "majLe": "2026-12-16T06:45:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -72,7 +72,7 @@ window.VEILLE = {
    },
    {
     "date": "16 déc.",
-    "label": "Examen annoncé des motions de censure sur la 2e partie ; nouvelle lecture au Sénat prévue sous réserve",
+    "label": "Examen des deux motions de censure sur la 2e partie (9 h) ; Sénat en nouvelle lecture l'après-midi si le texte est transmis",
     "etat": "encours"
    },
    {
@@ -81,8 +81,8 @@ window.VEILLE = {
     "etat": ""
    },
    {
-    "date": "vers le 18 déc.",
-    "label": "Lecture définitive à l'Assemblée, puis Conseil constitutionnel",
+    "date": "18 déc.",
+    "label": "Lecture définitive attendue à l'Assemblée, puis Conseil constitutionnel",
     "etat": ""
    }
   ]
@@ -1727,7 +1727,7 @@ window.VEILLE = {
    "num": "AN NL n° 1860",
    "titre": "Surtaxe d'IS : le Gouvernement relève les taux à 17,9 % et 35,8 % en nouvelle lecture",
    "objet": "À l'article 15, qui reconduit pour un an la contribution exceptionnelle sur les bénéfices des grandes entreprises, l'amendement porte les taux de 15,7 % à 17,9 % et de 31,4 % à 35,8 %. L'exposé invoque les modifications apportées au texte pendant la navette et l'objectif de déficit ; rendement supplémentaire estimé à environ 0,7 Md€ en 2027.",
-   "pratique": "Pour les groupes redevables, la charge 2027 serait sensiblement plus lourde que dans la version du Sénat : à intégrer dans les prévisions d'IS et les acomptes, sous réserve de la publication du texte considéré comme adopté et du Conseil constitutionnel.",
+   "pratique": "Combinés à l'IS de 25 % et à la contribution sociale de 3,3 %, ces taux porteraient le taux global d'imposition des bénéfices à environ 30,30 % (CA de 1,5 à 3 Md€) et 34,78 % (au-delà de 3 Md€) selon la presse spécialisée : à intégrer dans les prévisions d'IS et les acomptes, sous réserve du texte définitif et du Conseil constitutionnel.",
    "statut": "adopte",
    "articlePLF": "art. 15",
    "cgi": "Contribution exceptionnelle sur les bénéfices des grandes entreprises",
@@ -1990,6 +1990,33 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-16",
+   "titre": "Jour des motions sur la seconde partie : dernière marche avant la lecture définitive",
+   "intro": "Deux motions de censure contre le 49.3 sur la seconde partie et l'ensemble du PLF 2027 sont examinées ce 16 décembre à 9 h ; la presse vise une adoption définitive le 18 décembre.",
+   "items": [
+    {
+     "phrase": "Surtaxe d'IS : avec les taux de 17,9 % et 35,8 % du n° 1860, le taux global d'imposition des bénéfices atteindrait environ 30,30 % et 34,78 % pour les groupes au-delà de 1,5 Md€ de CA, pour un rendement porté à 5,7 Md€.",
+     "num": "AN NL n° 1860",
+     "cle": "1860"
+    },
+    {
+     "phrase": "Procédure : deux motions (C. Chatelain, M. Panot, S. Peu et 115 députés ; B. Vallaud et 60 députés) visent le 49.3 sur la seconde partie ; faute de censure, le texte part au Sénat l'après-midi même.",
+     "num": "",
+     "cle": "49.3"
+    },
+    {
+     "phrase": "Solaire : un rejet des motions rendrait acquise à l'Assemblée la résiliation en 2027 des contrats S06-S10 rétablie par le n° 1943.",
+     "num": "AN NL n° 1943",
+     "cle": "1943"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort publié depuis hier dans l'open data ; les statuts de la sélection sont inchangés et restent alignés sur les sorts officiels.",
+     "num": "",
+     "cle": "nouvelle lecture"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "titre": "Partie recettes réputée adoptée : la copie fiscale du 49.3 passe l'Assemblée",
@@ -2892,36 +2919,120 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-16",
-   "titre": "Sénat : la commission des finances a remodelé les recettes, séance le 20 novembre",
-   "intro": "Le Sénat examine le texte initial du Gouvernement ; sa commission des finances a arrêté sa position et la séance publique s'ouvre le 20 novembre.",
-   "items": [
-    {
-     "phrase": "Selon la presse, la commission des finances du Sénat a approuvé une soixantaine d'amendements sur les recettes, dont plusieurs rabotages de niches fiscales jugées inefficaces : le détail des mesures d'entreprise reste à vérifier avant la séance.",
-     "num": "",
-     "cle": "Sénat"
-    },
-    {
-     "phrase": "La commission s'est opposée au doublement de 10 % à 20 % de la TVA sur la télévision payante (art. 16, amendement de suppression FINC.29) : piste favorable aux opérateurs concernés, sous réserve du vote en séance.",
-     "num": "",
-     "cle": "TVA"
-    },
-    {
-     "phrase": "Surtaxe d'IS (art. 15) et apport-cession (art. 5) : aucune source accessible ne précise encore le vote de la commission ; ce sont les deux points à suivre dès l'ouverture de la séance le 20 novembre.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : aucun nouvel amendement, un seul changement de sort (I-1, hors fiscalité des affaires) ; les amendements adoptés par les députés restent tombés depuis le rejet du 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-15-taux-global-ceb",
+   "date": "2026-12-15",
+   "titre": "Surtaxe d'IS du 49.3 : un taux global d'imposition de 30,30 % et 34,78 % pour les grands groupes",
+   "source": "https://www.legifiscal.fr/actualites-fiscales/4785-contribution-exceptionnelle-grandes-entreprises-taux-global-is-3030-3478-2027-texte-493.html",
+   "sourceTitre": "LégiFiscal — Contribution exceptionnelle des grandes entreprises : un taux global d'IS de 30,30 % et 34,78 % en 2027 selon le texte du 49.3",
+   "theme": "is",
+   "resume": "<p>LégiFiscal chiffre l'effet de la <b>contribution exceptionnelle sur les bénéfices des grandes entreprises<\/b> dans la version retenue au 49.3, désormais réputée adoptée en nouvelle lecture. L'amendement du Gouvernement n° 1860 à l'<span class=\"ref\">article 15 du PLF 2027<\/span> relève les taux de 15,7 % à <b>17,9 %<\/b> pour un chiffre d'affaires de 1,5 à 3 Md€, et de 31,4 % à <b>35,8 %<\/b> au-delà de 3 Md€.<\/p><p>La contribution s'applique au montant de l'IS : combinée au taux normal de 25 % et à la <span class=\"ref\">contribution sociale de 3,3 %<\/span>, elle porte le <b>taux global d'imposition des bénéfices<\/b> à environ <b>30,30 %<\/b> et <b>34,78 %<\/b> selon la tranche. Le rendement attendu passerait de 5 à <b>5,7 Md€<\/b>, soit environ 700 M€ de plus que dans le projet initial, le Gouvernement liant ce relèvement à l'objectif de déficit de 5 % du PIB.<\/p><p>LégiFiscal précise que ces chiffres s'appuient sur l'amendement gouvernemental et restent sous réserve du texte officiel ; la lecture définitive et le contrôle du Conseil constitutionnel restent à venir.<\/p>",
+   "refs": [
+    "PLF 2027, art. 15",
+    "LF 2025, art. 48"
+   ],
+   "retenir": "Pour les groupes au-delà de 1,5 Md€ de chiffre d'affaires, retenir un taux effectif d'environ 30,30 % ou 34,78 % sur l'exercice concerné et ajuster acomptes et provisions d'impôt en conséquence.",
+   "amdts": [
+    "1860",
+    "surtaxe",
+    "contribution exceptionnelle"
+   ],
+   "cards": [
+    {
+     "q": "Comment obtient-on le taux global de 30,30 % ?",
+     "a": "<p>La contribution exceptionnelle est assise sur l'IS dû. Avec un IS au taux de 25 %, une contribution sociale de 3,3 % et une contribution exceptionnelle de 17,9 %, la charge totale atteint 25 % × (1 + 3,3 % + 17,9 %), soit environ 30,30 % du bénéfice. Avec un taux de 35,8 %, le même calcul donne environ 34,78 %.<\/p>"
+    },
+    {
+     "q": "Qui est concerné ?",
+     "a": "<p>Les redevables de l'IS dont le chiffre d'affaires atteint au moins 1,5 Md€, le taux de 35,8 % visant la tranche supérieure à 3 Md€. Les modalités d'appréciation du seuil, notamment en cas d'intégration fiscale, sont à vérifier dans le texte définitif de l'article 15.<\/p>"
+    },
+    {
+     "q": "Ces taux sont-ils définitifs ?",
+     "a": "<p>Pas encore. La partie recettes est réputée adoptée en nouvelle lecture à l'Assemblée, mais il reste la nouvelle lecture au Sénat, la lecture définitive et un éventuel contrôle du Conseil constitutionnel. LégiFiscal présente d'ailleurs ses chiffres sous réserve du texte officiel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel taux de contribution exceptionnelle le texte du 49.3 retient-il pour un chiffre d'affaires de 1,5 à 3 Md€ ?",
+     "o": [
+      "15,7 %, comme dans le projet initial",
+      "17,9 %",
+      "31,4 %, taux prévu initialement pour la tranche haute",
+      "35,8 %, applicable dès le premier euro de chiffre d'affaires"
+     ],
+     "c": 1,
+     "e": "L'amendement n° 1860 relève le taux de la première tranche de 15,7 % à 17,9 % ; 35,8 % vise la tranche au-delà de 3 Md€."
+    },
+    {
+     "q": "Quel rendement le Gouvernement attend-il désormais de la contribution ?",
+     "o": [
+      "Environ 3,5 Md€",
+      "Environ 5 Md€, comme dans le projet initial",
+      "Environ 7,4 Md€",
+      "Environ 5,7 Md€"
+     ],
+     "c": 3,
+     "e": "Le rendement passerait de 5 à 5,7 Md€, soit environ 700 M€ de plus que dans le projet initial."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-motions-depenses",
+   "date": "2026-12-16",
+   "titre": "Deux motions de censure contre le 49.3 sur la seconde partie, examinées le 16 décembre",
+   "source": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi",
+   "sourceTitre": "Assemblée nationale — Dépôt de 2 motions de censure après engagement de la responsabilité du Gouvernement (49 al. 3) sur la seconde partie et l'ensemble du PLF 2027 (nouvelle lecture)",
+   "theme": "procedure",
+   "resume": "<p>Après l'engagement de la responsabilité du Gouvernement sur la <b>seconde partie et l'ensemble<\/b> du PLF 2027 en nouvelle lecture (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>), deux motions de censure ont été déposées le <b>14 décembre<\/b> : l'une par Cyrielle Chatelain, Mathilde Panot, Stéphane Peu et 115 députés, l'autre par Boris Vallaud et 60 députés.<\/p><p>L'Assemblée les examine le <b>mercredi 16 décembre à partir de 9 h<\/b>. Lors du précédent scrutin du 14 décembre, les motions sur la partie recettes du PLF avaient réuni 125 puis 166 voix, loin des <b>288<\/b> requises, le RN ne s'y associant pas.<\/p><p>Faute de censure, le PLF serait considéré comme adopté en nouvelle lecture et transmis au Sénat, qui pourrait l'examiner l'après-midi même. La presse annonce une <b>adoption définitive vendredi 18 décembre<\/b>, avant la saisine probable du <span class=\"ref\">Conseil constitutionnel<\/span> et une promulgation visée avant le 31 décembre.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 45, al. 4",
+    "Constitution, art. 47"
+   ],
+   "retenir": "Sauf censure surprise le 16 décembre, le texte fiscal est figé à la virgule près : les opérations de fin d'année peuvent s'appuyer sur la version du 49.3, sous réserve du Conseil constitutionnel.",
+   "amdts": [
+    "49.3",
+    "1943",
+    "1860"
+   ],
+   "cards": [
+    {
+     "q": "Que se passe-t-il si les motions sont rejetées ?",
+     "a": "<p>Le PLF 2027 est considéré comme adopté en nouvelle lecture par l'Assemblée, dans la rédaction retenue par le Gouvernement. Il est alors transmis au Sénat pour sa nouvelle lecture, puis l'Assemblée statue en lecture définitive, la presse évoquant le vendredi 18 décembre.<\/p>"
+    },
+    {
+     "q": "Le Sénat peut-il encore modifier le texte ?",
+     "a": "<p>En pratique, très peu. En lecture définitive, l'Assemblée ne peut reprendre que son dernier texte, éventuellement modifié par des amendements adoptés par le Sénat. Lors du PLF 2026, le Sénat avait rejeté le texte en nouvelle lecture par une question préalable.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quand l'Assemblée examine-t-elle les motions visant le 49.3 sur la seconde partie ?",
+     "o": [
+      "Le lundi 14 décembre au soir",
+      "Le mercredi 16 décembre à partir de 9 h",
+      "Le vendredi 18 décembre, en lecture définitive",
+      "Le jeudi 17 décembre, à l'expiration du délai de 70 jours"
+     ],
+     "c": 1,
+     "e": "Les deux motions déposées le 14 décembre sont examinées en séance le mercredi 16 décembre à partir de 9 h."
+    },
+    {
+     "q": "Combien de voix faut-il pour adopter une motion de censure ?",
+     "o": [
+      "La majorité des suffrages exprimés",
+      "289 voix, majorité des sièges plus un",
+      "288 voix, majorité absolue des membres",
+      "Les trois cinquièmes des membres de l'Assemblée"
+     ],
+     "c": 2,
+     "e": "La motion doit recueillir la majorité absolue des membres de l'Assemblée, soit 288 voix."
+    }
+   ]
+  },
   {
    "id": "2026-12-14-recettes-adoptees",
    "date": "2026-12-14",
