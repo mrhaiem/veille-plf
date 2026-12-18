@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "PLF 2027 : censures rejetées et question préalable au Sénat, lecture définitive attendue le 18 décembre",
-  "texte": "Les deux motions de censure contre le 49.3 sur la seconde partie ont été rejetées le 16 décembre : le PLF 2027 est réputé adopté en nouvelle lecture. Le Sénat l'a rejeté le jour même par une question préalable, et l'Assemblée doit statuer en lecture définitive le vendredi 18 décembre, avant la saisine attendue du Conseil constitutionnel.",
-  "alerte": "Texte fiscal figé (surtaxe d'IS n° 1860, contrats solaires S06-S10 n° 1943) : prudence pour les opérations de fin d'année tant que le Conseil constitutionnel ne s'est pas prononcé et que la loi n'est pas publiée au JO.",
-  "majLe": "2026-12-17T06:55:00Z",
+  "titre": "PLF 2027 : dernier 49.3 engagé en lecture définitive, motions de censure votées ce vendredi 18 décembre",
+  "texte": "Le Premier ministre a engagé le 16 décembre la responsabilité du Gouvernement sur le PLF 2027 en lecture définitive, et deux motions de censure ont été déposées. Leur rejet, attendu ce vendredi 18 décembre, vaudra adoption définitive du budget avant la saisine du Conseil constitutionnel.",
+  "alerte": "Texte fiscal figé (surtaxe d'IS n° 1860, contrats solaires S06-S10 n° 1943) : attendre la décision du Conseil constitutionnel et la publication au JO avant d'appliquer les mesures nouvelles aux opérations de fin d'année.",
+  "majLe": "2026-12-18T06:50:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -72,17 +72,22 @@ window.VEILLE = {
    },
    {
     "date": "16 déc.",
-    "label": "Motions sur la 2e partie rejetées (134 et 167 voix) : PLF réputé adopté en nouvelle lecture ; Sénat : rejet par question préalable",
+    "label": "Motions sur la 2e partie rejetées (134 et 167 voix) : PLF réputé adopté en nouvelle lecture ; Sénat : question préalable ; le soir, 49.3 en lecture définitive (deux motions déposées)",
     "etat": "fait"
    },
    {
     "date": "17 déc.",
     "label": "Fin du délai de 70 jours (art. 47 C) : ordonnances possibles au-delà",
-    "etat": "encours"
+    "etat": "fait"
    },
    {
     "date": "18 déc.",
-    "label": "Lecture définitive à l'Assemblée (49.3 et motions de censure attendus), puis Conseil constitutionnel",
+    "label": "Lecture définitive : vote sur les deux motions de censure ; rejet = adoption définitive",
+    "etat": "encours"
+   },
+   {
+    "date": "Fin déc.",
+    "label": "Conseil constitutionnel, promulgation et publication au JO",
     "etat": ""
    }
   ]
@@ -1991,6 +1996,33 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-18",
+   "titre": "Dernier 49.3 : le PLF 2027 suspendu au vote des motions de ce vendredi",
+   "intro": "Engagé le 16 décembre au soir en lecture définitive, le dernier 49.3 fait l'objet de deux motions de censure examinées ce vendredi 18 décembre ; leur rejet vaudra adoption définitive du budget.",
+   "items": [
+    {
+     "phrase": "Procédure : le Gouvernement a engagé sa responsabilité sur le PLF 2027 en lecture définitive dès le 16 décembre, et non le 18 comme indiqué hier ; seul le vote des deux motions de censure a lieu ce vendredi.",
+     "num": "",
+     "cle": "49.3"
+    },
+    {
+     "phrase": "Lecture définitive : le Sénat n'ayant pas examiné les articles, l'Assemblée reprend sans changement le texte du 49.3 de nouvelle lecture, de sorte que la surtaxe d'IS et les autres mesures fiscales sont désormais figées.",
+     "num": "AN NL n° 1860",
+     "cle": "1860"
+    },
+    {
+     "phrase": "Conseil : la décision du Conseil constitutionnel, attendue avant la promulgation de fin d'année, reste le dernier aléa pour les opérations de clôture 2026 fondées sur des mesures nouvelles.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort publié dans l'open data depuis hier ; les statuts de la sélection restent alignés sur les sorts officiels, aucun nouvel amendement adopté n'étant à ajouter.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "titre": "Censures rejetées, Sénat hors jeu : le PLF 2027 entre en lecture définitive",
    "intro": "Le 16 décembre, l'Assemblée a rejeté les motions visant le 49.3 sur la seconde partie et le Sénat a opposé la question préalable en nouvelle lecture ; la lecture définitive est attendue vendredi 18 décembre.",
@@ -2902,31 +2934,67 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "Sénat : le rapport général chiffre un recul de l'IS en 2027",
-   "intro": "Le Sénat examine le texte initial du Gouvernement ; la séance publique sur la 1re partie s'ouvre le 20 novembre.",
-   "items": [
-    {
-     "phrase": "Selon le rapport provisoire de la rapporteure générale du Sénat, le produit net de l'IS atteindrait 58,5 Md€ en 2027, en baisse de 1,8 Md€. C'est le seul grand impôt en recul, ce qui expose la surtaxe de l'art. 15 à des amendements de durcissement en séance.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Surtaxe d'IS (art. 15) : le texte initial, dont le Sénat est saisi, la reconduit pour un an en l'allégeant de 30 % ; les provisions d'IS 2027 des grands groupes restent à sécuriser jusqu'au vote du 9 décembre.",
-     "num": "",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : aucun nouvel amendement ni changement de sort depuis la veille, et aucune correction nécessaire. Les amendements adoptés par les députés restent tombés depuis le rejet du 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-18-493-lecture-definitive",
+   "date": "2026-12-16",
+   "titre": "Lecture définitive : un ultime 49.3 sur le PLF 2027, deux motions de censure au vote le 18 décembre",
+   "source": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-finances-pour-2027-en-lecture-definitive",
+   "sourceTitre": "Assemblée nationale — Dépôt de deux motions de censure après l'engagement de la responsabilité du Gouvernement (49.3) sur le PLF 2027 en lecture définitive",
+   "theme": "procedure",
+   "resume": "<p>Le <b>mercredi 16 décembre<\/b>, après le rejet du texte par le Sénat via une question préalable, le Premier ministre Sébastien Lecornu a engagé la responsabilité du Gouvernement sur le <b>PLF 2027 en lecture définitive<\/b> (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>), ainsi que sur le PLFSS. L'Assemblée nationale indique que <b>deux motions de censure<\/b> ont été déposées contre ce dernier 49.3.<\/p><p>Selon la presse, leur examen est prévu le <b>vendredi 18 décembre<\/b>. La gauche, à l'origine des motions précédentes, n'a jusqu'ici jamais obtenu le soutien du Rassemblement national, et aucune motion n'a approché les <b>288<\/b> voix nécessaires. Faute de censure, le texte sera <b>définitivement adopté<\/b> dans la rédaction issue de la nouvelle lecture, avec les amendements retenus par le Gouvernement.<\/p><p>En lecture définitive, l'Assemblée ne peut reprendre que le dernier texte qu'elle a voté, éventuellement modifié par des amendements adoptés par le Sénat (<span class=\"ref\">Constitution, art. 45, al. 4<\/span>) ; le Sénat n'ayant pas examiné les articles, le contenu fiscal est figé. Reste le contrôle du <span class=\"ref\">Conseil constitutionnel<\/span>, puis la promulgation.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 45, al. 4",
+    "Constitution, art. 61"
+   ],
+   "retenir": "Le rejet attendu des motions du 18 décembre rendra le PLF 2027 définitif ; seul le Conseil constitutionnel peut encore écarter des dispositions, notamment les cavaliers budgétaires.",
+   "amdts": [
+    "49.3",
+    "1860",
+    "1943"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi le contenu fiscal ne peut-il plus évoluer ?",
+     "a": "<p>En lecture définitive, l'Assemblée statue sur le dernier texte qu'elle a adopté, enrichi le cas échéant d'amendements votés par le Sénat. Le Sénat ayant opposé la question préalable, aucun amendement sénatorial n'existe : le texte du 49.3 de nouvelle lecture est donc repris tel quel.<\/p>"
+    },
+    {
+     "q": "Que se passe-t-il si les deux motions sont rejetées ?",
+     "a": "<p>Le texte est considéré comme définitivement adopté par le Parlement sans vote sur les articles. Il peut alors être déféré au Conseil constitutionnel, qui contrôle la procédure et le fond, avant promulgation par le Président de la République et publication au Journal officiel.<\/p>"
+    },
+    {
+     "q": "Quel réflexe pour les opérations de clôture 2026 ?",
+     "a": "<p>Les mesures nouvelles, comme la surtaxe d'IS retenue au 49.3, ne doivent être intégrées qu'avec prudence tant que la décision du Conseil constitutionnel n'est pas rendue. Une censure partielle reste possible, notamment pour des dispositions étrangères au domaine des lois de finances.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien de motions de censure ont été déposées contre le 49.3 en lecture définitive du PLF 2027 ?",
+     "o": [
+      "Quatre",
+      "Deux",
+      "Une seule",
+      "Aucune"
+     ],
+     "c": 1,
+     "e": "L'Assemblée nationale fait état du dépôt de deux motions de censure après l'engagement de responsabilité du 16 décembre."
+    },
+    {
+     "q": "Sur quel texte l'Assemblée statue-t-elle en lecture définitive ?",
+     "o": [
+      "Le texte de première lecture du Sénat, sans aucune modification possible",
+      "Le projet initial du Gouvernement",
+      "Son dernier texte voté, éventuellement amendé par le Sénat",
+      "Un texte élaboré par une commission mixte paritaire"
+     ],
+     "c": 2,
+     "e": "L'article 45, alinéa 4, de la Constitution limite la lecture définitive au dernier texte voté par l'Assemblée, modifié le cas échéant par des amendements adoptés par le Sénat."
+    }
+   ]
+  },
   {
    "id": "2026-12-17-censures-rejetees-nl",
    "date": "2026-12-16",
