@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "PLF 2027 : dernier 49.3 engagé en lecture définitive, motions de censure votées ce vendredi 18 décembre",
-  "texte": "Le Premier ministre a engagé le 16 décembre la responsabilité du Gouvernement sur le PLF 2027 en lecture définitive, et deux motions de censure ont été déposées. Leur rejet, attendu ce vendredi 18 décembre, vaudra adoption définitive du budget avant la saisine du Conseil constitutionnel.",
-  "alerte": "Texte fiscal figé (surtaxe d'IS n° 1860, contrats solaires S06-S10 n° 1943) : attendre la décision du Conseil constitutionnel et la publication au JO avant d'appliquer les mesures nouvelles aux opérations de fin d'année.",
-  "majLe": "2026-12-18T06:50:00Z",
+  "titre": "PLF 2027 définitivement adopté le 18 décembre : place au Conseil constitutionnel",
+  "texte": "Les deux motions de censure contre le dernier 49.3 ont été rejetées le vendredi 18 décembre (120 et 142 voix, pour 288 requises) : le PLF 2027 est définitivement adopté. Le Premier ministre, des députés et la majorité sénatoriale annoncent des saisines du Conseil constitutionnel, qui visent notamment la rétroactivité du régime des indemnités de rupture.",
+  "alerte": "Texte définitif mais non promulgué : surtaxe d'IS, indemnités de rupture et autres mesures nouvelles restent suspendues à la décision du Conseil constitutionnel ; vérifier la version publiée au JO avant toute opération de clôture.",
+  "majLe": "2026-12-19T06:55:00Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -82,13 +82,13 @@ window.VEILLE = {
    },
    {
     "date": "18 déc.",
-    "label": "Lecture définitive : vote sur les deux motions de censure ; rejet = adoption définitive",
-    "etat": "encours"
+    "label": "Lecture définitive : les deux motions de censure rejetées (120 et 142 voix) ; PLF 2027 définitivement adopté",
+    "etat": "fait"
    },
    {
     "date": "Fin déc.",
-    "label": "Conseil constitutionnel, promulgation et publication au JO",
-    "etat": ""
+    "label": "Saisines du Conseil constitutionnel (Premier ministre, députés, sénateurs LR-UC) ; décision, promulgation et JO",
+    "etat": "encours"
    }
   ]
  },
@@ -1992,9 +1992,55 @@ window.VEILLE = {
    "source": "https://www.gossement-avocats.com/blog/plf-2027-le-gouvernement-retablit-la-mesure-de-resiliation-des-contrats-dachat-photovoltaiques-dits-s06-s10-et-engage-sa-responsabilite-sur-la-seconde-partie-du-projet-de-loi-de-fina/",
    "sourceTitre": "Cabinet Gossement Avocats — PLF 2027 : le Gouvernement rétablit la résiliation des contrats S06-S10",
    "ajoute": "2026-12-15T06:33:00Z"
+  },
+  {
+   "id": "I-988",
+   "num": "I-988",
+   "titre": "Indemnités de rupture : la réforme réservée aux revenus perçus à compter de 2027 (1re lecture AN)",
+   "objet": "Adopté en séance le 15 octobre (48 voix contre 15), l'amendement de M. Tryzna (DR) réservait le nouveau régime fiscal des indemnités de rupture prévu à l'article 2 aux revenus perçus à compter du 1er janvier 2027. Sans date d'effet, l'article s'appliquerait dès l'imposition des revenus de 2026. Le texte de l'Assemblée a ensuite été rejeté le 4 novembre.",
+   "pratique": "La question de la rétroactivité revient devant le Conseil constitutionnel, saisi notamment sur ce point : pour les ruptures de 2026, attendre la décision avant de chiffrer le net fiscal ou de finaliser les protocoles transactionnels.",
+   "statut": "adopte",
+   "articlePLF": "art. 2",
+   "cgi": "CGI, art. 80 duodecies",
+   "auteurs": "Tryzna",
+   "groupe": "DR",
+   "gouv": "",
+   "theme": "salaries",
+   "etape": "Adopté en séance (1re lecture AN), texte rejeté le 4 nov.",
+   "date": "2026-10-15",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/988",
+   "sourceTitre": "Assemblée nationale — amendement n° I-988",
+   "ajoute": "2026-12-19T06:55:00Z"
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-19",
+   "titre": "Le PLF 2027 définitivement adopté, direction le Conseil constitutionnel",
+   "intro": "Les deux dernières motions de censure ayant été rejetées le 18 décembre, le PLF 2027 est définitivement adopté et doit désormais passer le contrôle du Conseil constitutionnel avant promulgation.",
+   "items": [
+    {
+     "phrase": "Adoption définitive : les motions contre le dernier 49.3 n'ont recueilli que 120 et 142 voix sur 288 requises, si bien que le PLF 2027, dont la surtaxe d'IS reconduite, est adopté sans vote sur les articles.",
+     "num": "",
+     "cle": "lecture définitive"
+    },
+    {
+     "phrase": "Conseil constitutionnel : le Premier ministre, des députés (EPR, PS, LFI) et les sénateurs LR-UC annoncent des saisines ; aucune mesure nouvelle n'est applicable avant la décision et la publication au JO.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Indemnités de rupture : la rétroactivité du nouveau régime (art. 2) est au cœur des recours, alors que l'amendement I-988, ajouté ce jour à la sélection, réservait la réforme aux revenus perçus dès 2027.",
+     "num": "I-988",
+     "cle": "I-988"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort publié depuis hier ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "49.3"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "titre": "Dernier 49.3 : le PLF 2027 suspendu au vote des motions de ce vendredi",
@@ -2907,36 +2953,124 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-19",
-   "titre": "Sénat : ouverture de la séance publique, délai de 70 jours au 17 décembre",
-   "intro": "Le Sénat examine en séance, à partir du 20 novembre, le texte initial du Gouvernement ; vote solennel le 9 décembre.",
-   "items": [
-    {
-     "phrase": "Le délai constitutionnel de 70 jours expire le 17 décembre à minuit : à défaut de vote, des ordonnances reprendraient a priori le texte initial, surtaxe d'IS de l'art. 15 comprise, ce qui invite à ne pas anticiper sa disparition dans les provisions 2027.",
-     "num": "",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Les amendements de séance du Sénat sur la 1re partie étaient à déposer avant le 19 novembre à 11 heures ; ceux de la rapporteure générale reprennent la liasse adoptée en commission le 12 novembre, dont la réécriture de l'apport-cession (art. 5).",
-     "num": "",
-     "cle": "art. 5"
-    },
-    {
-     "phrase": "La commission des finances du Sénat s'est prononcée le 18 novembre sur les articles 3 et 49, réservés, et sur sa position d'ensemble sur la 1re partie ; l'issue précise n'est pas encore documentée dans nos sources.",
-     "num": "",
-     "cle": "Sénat"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : aucun nouvel amendement ni changement de sort depuis la veille, aucune correction nécessaire ; les amendements adoptés par les députés restent tombés.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-19-saisines-cc",
+   "date": "2026-12-19",
+   "titre": "Conseil constitutionnel : les saisines annoncées visent la rétroactivité des indemnités de rupture",
+   "source": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites",
+   "sourceTitre": "NosParlementaires — Budget 2027 au Conseil constitutionnel : l'impôt rétroactif visé",
+   "theme": "salaries",
+   "resume": "<p>Après l'adoption définitive du PLF 2027, plusieurs <b>saisines du Conseil constitutionnel<\/b> sont annoncées. Le Premier ministre <b>Sébastien Lecornu<\/b> entend saisir lui-même le Conseil, notamment sur la fiscalité des <b>indemnités de rupture<\/b> du contrat de travail (<span class=\"ref\">CGI, art. 80 duodecies<\/span>). Le groupe <b>EPR<\/b>, qui avait annoncé sa saisine dès le 15 décembre, conteste la <b>rétroactivité<\/b> de l'imposition des indemnités de licenciement.<\/p><p>En première lecture, l'amendement <b>n° I-988<\/b> de M. Tryzna, adopté le 15 octobre par 48 voix contre 15, réservait la réforme aux revenus perçus à compter du <b>1er janvier 2027<\/b> ; le texte de l'Assemblée avait ensuite été rejeté. Les députés socialistes et insoumis visent d'autres mesures (délai de carence pour certains étrangers, gel des APL et de la prime d'activité). Les groupes <b>LR et Union centriste<\/b> du Sénat préparent aussi un recours contre les mesures rétroactives.<\/p><p>Le Conseil dispose d'<b>un mois<\/b> pour statuer, ramené à <b>huit jours<\/b> en cas d'urgence, et peut censurer un article sans annuler la loi (<span class=\"ref\">Constitution, art. 61<\/span>).<\/p>",
+   "refs": [
+    "CGI, art. 80 duodecies",
+    "Constitution, art. 61"
+   ],
+   "retenir": "Pour les indemnités de rupture versées en 2026, le traitement fiscal final dépend de la décision du Conseil sur la rétroactivité : différer les chiffrages nets et prévoir des clauses d'ajustement.",
+   "amdts": [
+    "I-988",
+    "indemnités de rupture",
+    "80 duodecies"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi la rétroactivité est-elle au cœur des saisines ?",
+     "a": "<p>Faute de date d'effet propre, la réforme de l'article 2 s'appliquerait dès l'imposition des revenus de 2026, donc à des indemnités déjà versées à des salariés dont le contrat a pris fin. Les requérants y voient une atteinte aux situations légalement acquises, que le Conseil apprécie au regard de la garantie des droits.<\/p>"
+    },
+    {
+     "q": "Quel impact pour les entreprises qui négocient des départs ?",
+     "a": "<p>Le montant net perçu par le salarié dépend du plafond d'exonération applicable. Tant que la décision n'est pas rendue, il est prudent de raisonner en brut, d'éviter de garantir un net fiscal et de prévoir dans les protocoles une clause tenant compte d'une évolution législative.<\/p>"
+    },
+    {
+     "q": "Quels délais pour la décision ?",
+     "a": "<p>Le Conseil constitutionnel statue en principe dans le délai d'un mois suivant sa saisine, réduit à huit jours si le Gouvernement déclare l'urgence. Il peut ne censurer que certaines dispositions, le reste de la loi étant alors promulgué.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Que prévoyait l'amendement n° I-988 adopté en première lecture à l'Assemblée ?",
+     "o": [
+      "La suppression totale de l'exonération des indemnités de rupture",
+      "L'application de la réforme aux seuls revenus perçus à compter du 1er janvier 2027",
+      "Une exonération intégrale pour toutes les indemnités versées dans le cadre d'un PSE",
+      "Le doublement du plafond d'exonération"
+     ],
+     "c": 1,
+     "e": "L'amendement de M. Tryzna réservait le nouveau régime aux revenus perçus à compter du 1er janvier 2027, afin d'épargner les indemnités versées en 2026."
+    },
+    {
+     "q": "De quel délai de principe dispose le Conseil constitutionnel pour statuer ?",
+     "o": [
+      "Huit jours",
+      "Quinze jours",
+      "Trois mois",
+      "Un mois"
+     ],
+     "c": 3,
+     "e": "Le délai de principe est d'un mois ; il est réduit à huit jours en cas d'urgence déclarée par le Gouvernement."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-adoption-definitive",
+   "date": "2026-12-18",
+   "titre": "PLF 2027 définitivement adopté : les deux dernières motions de censure rejetées",
+   "source": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+   "sourceTitre": "Legifiscal — Budget 2027 définitivement adopté : les dernières motions rejetées, le calendrier complet du PLF",
+   "theme": "procedure",
+   "resume": "<p>Le <b>vendredi 18 décembre<\/b>, l'Assemblée nationale a rejeté les <b>deux motions de censure<\/b> déposées contre l'engagement de responsabilité du Gouvernement sur le PLF 2027 en lecture définitive (<span class=\"ref\">Constitution, art. 49, al. 3<\/span>). Elles ont recueilli <b>120<\/b> et <b>142<\/b> voix, loin des <b>288<\/b> requises. Le Rassemblement national et la Droite républicaine ne les ont pas votées. Le même jour, les deux motions visant le PLFSS ont également échoué (119 et 149 voix).<\/p><p>Le projet de loi de finances pour 2027 est donc <b>définitivement adopté<\/b>, sans vote d'approbation sur les articles, dans la rédaction retenue par le Gouvernement en nouvelle lecture. L'adoption ne vaut pas entrée en vigueur : le texte doit encore passer le contrôle du <span class=\"ref\">Conseil constitutionnel<\/span>, que le Premier ministre a annoncé saisir lui-même, avant promulgation et publication au Journal officiel.<\/p><p>Pour les entreprises, les mesures nouvelles, dont la reconduction de la <b>surtaxe d'IS<\/b> pour un troisième exercice, sont désormais figées dans le texte, sous réserve d'éventuelles censures.<\/p>",
+   "refs": [
+    "Constitution, art. 49, al. 3",
+    "Constitution, art. 61",
+    "LOLF, art. 34"
+   ],
+   "retenir": "Le PLF 2027 est adopté mais non promulgué : seules les dispositions validées par le Conseil constitutionnel et publiées au JO pourront fonder les choix de clôture et de structuration.",
+   "amdts": [
+    "49.3",
+    "1860",
+    "lecture définitive"
+   ],
+   "cards": [
+    {
+     "q": "Que signifie l'adoption « définitive » du PLF 2027 ?",
+     "a": "<p>Le rejet des motions de censure vaut adoption du texte sur lequel le Gouvernement a engagé sa responsabilité. Le Parlement n'a plus de prise sur son contenu. Restent le contrôle de constitutionnalité, puis la promulgation par le Président de la République et la publication au Journal officiel.<\/p>"
+    },
+    {
+     "q": "Pourquoi ne pas appliquer dès maintenant les mesures nouvelles ?",
+     "a": "<p>Le Conseil constitutionnel peut censurer des dispositions, notamment des cavaliers budgétaires ou des mesures rétroactives contestées. Tant que la décision et la publication n'ont pas eu lieu, il est prudent de documenter des scénarios alternatifs pour les opérations de fin d'exercice qui dépendent d'une mesure nouvelle.<\/p>"
+    },
+    {
+     "q": "Quel a été le rôle du RN dans l'issue du vote ?",
+     "a": "<p>Selon la presse, le Rassemblement national, comme la Droite républicaine, n'a voté aucune des motions de censure de la gauche, ce qui explique qu'aucune n'ait approché la majorité absolue de 288 voix requise pour renverser le Gouvernement.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien de voix a obtenu la motion de censure la plus soutenue contre le PLF 2027 le 18 décembre ?",
+     "o": [
+      "120 voix",
+      "142 voix",
+      "167 voix, soit le record de toute la séquence budgétaire",
+      "288 voix"
+     ],
+     "c": 1,
+     "e": "Les deux motions visant le PLF ont recueilli 120 et 142 voix ; 167 voix correspondaient à une motion du 16 décembre, et 288 est le seuil requis."
+    },
+    {
+     "q": "Quelle étape reste à franchir avant l'application de la loi de finances pour 2027 ?",
+     "o": [
+      "Un nouveau vote du Sénat sur l'ensemble du texte, puis une seconde délibération à l'Assemblée",
+      "Une commission mixte paritaire de conciliation",
+      "Le contrôle du Conseil constitutionnel, puis promulgation et publication",
+      "Aucune, le texte est applicable dès le vote"
+     ],
+     "c": 2,
+     "e": "Le texte est définitivement adopté par le Parlement ; il doit encore être examiné par le Conseil constitutionnel avant promulgation et publication au JO."
+    }
+   ]
+  },
   {
    "id": "2026-12-18-493-lecture-definitive",
    "date": "2026-12-16",
