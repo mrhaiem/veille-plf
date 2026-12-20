@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "PLF 2027 définitivement adopté le 18 décembre : place au Conseil constitutionnel",
-  "texte": "Les deux motions de censure contre le dernier 49.3 ont été rejetées le vendredi 18 décembre (120 et 142 voix, pour 288 requises) : le PLF 2027 est définitivement adopté. Le Premier ministre, des députés et la majorité sénatoriale annoncent des saisines du Conseil constitutionnel, qui visent notamment la rétroactivité du régime des indemnités de rupture.",
-  "alerte": "Texte définitif mais non promulgué : surtaxe d'IS, indemnités de rupture et autres mesures nouvelles restent suspendues à la décision du Conseil constitutionnel ; vérifier la version publiée au JO avant toute opération de clôture.",
-  "majLe": "2026-12-19T06:55:00Z",
+  "titre": "PLF 2027 adopté : les saisines du Conseil constitutionnel se précisent avant l'échéance de lundi",
+  "texte": "Définitivement adopté le 18 décembre, le PLF 2027 attend le contrôle du Conseil constitutionnel : le groupe EPR a confirmé le 19 décembre sa saisine, visant aussi la résiliation des contrats photovoltaïques S06-S10, à côté de celle du Premier ministre sur les indemnités de rupture. Le délai de saisine expirerait lundi 21 décembre et aucune saisine n'apparaissait encore au rôle du Conseil le 19 au matin.",
+  "alerte": "Texte non promulgué : surtaxe d'IS, indemnités de rupture, contrats S06-S10 et autres mesures nouvelles restent suspendus à la décision du Conseil constitutionnel ; vérifier la version publiée au JO avant toute opération de clôture.",
+  "majLe": "2026-12-20T06:32:10Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -86,8 +86,8 @@ window.VEILLE = {
     "etat": "fait"
    },
    {
-    "date": "Fin déc.",
-    "label": "Saisines du Conseil constitutionnel (Premier ministre, députés, sénateurs LR-UC) ; décision, promulgation et JO",
+    "date": "21 déc. – fin déc.",
+    "label": "Saisines du Conseil constitutionnel (Premier ministre, députés EPR, sénateurs LR-UC ; délai annoncé jusqu'au lundi 21 déc.) ; décision, promulgation et JO",
     "etat": "encours"
    }
   ]
@@ -1987,7 +1987,7 @@ window.VEILLE = {
    "groupe": "",
    "gouv": "auteur",
    "theme": "autre",
-   "etape": "AN nouvelle lecture — 49.3 engagé le 14 déc. sur la seconde partie et l'ensemble ; motions attendues le 16 déc.",
+   "etape": "Texte définitivement adopté le 18 déc. (49.3, lecture définitive) ; saisine du Conseil constitutionnel annoncée par le groupe EPR le 19 déc.",
    "date": "2026-12-14",
    "source": "https://www.gossement-avocats.com/blog/plf-2027-le-gouvernement-retablit-la-mesure-de-resiliation-des-contrats-dachat-photovoltaiques-dits-s06-s10-et-engage-sa-responsabilite-sur-la-seconde-partie-du-projet-de-loi-de-fina/",
    "sourceTitre": "Cabinet Gossement Avocats — PLF 2027 : le Gouvernement rétablit la résiliation des contrats S06-S10",
@@ -2014,6 +2014,33 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-20",
+   "titre": "Saisines du Conseil constitutionnel : EPR confirme, échéance lundi",
+   "intro": "Le PLF 2027, définitivement adopté le 18 décembre, entre dans la phase des saisines du Conseil constitutionnel, dont le délai expirerait lundi 21 décembre.",
+   "items": [
+    {
+     "phrase": "Le groupe EPR a confirmé le 19 décembre sa saisine du Conseil constitutionnel, en visant notamment la résiliation rétroactive des contrats solaires S06-S10 rétablie par l'amendement n° 1943 : pour les cessions de parcs concernés, prévoir des clauses liées à la décision.",
+     "num": "AN NL n° 1943",
+     "cle": "S06"
+    },
+    {
+     "phrase": "Indemnités de rupture : la saisine du Premier ministre sur la rétroactivité du nouveau régime reste annoncée ; attendre la décision avant de chiffrer le net fiscal des départs de 2026.",
+     "num": "I-988",
+     "cle": "I-988"
+    },
+    {
+     "phrase": "Calendrier : saisines attendues au plus tard lundi 21 décembre, décision en principe dans le mois, promulgation espérée d'ici au 31 décembre ; aucune mesure nouvelle, dont la surtaxe d'IS, n'est encore applicable.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort publié depuis la dernière mise à jour ; les statuts de la sélection restent conformes aux sorts officiels, sans nouvel amendement à ajouter.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "titre": "Le PLF 2027 définitivement adopté, direction le Conseil constitutionnel",
@@ -2926,36 +2953,67 @@ window.VEILLE = {
      "cle": "ordonnances"
     }
    ]
-  },
-  {
-   "date": "2026-11-20",
-   "titre": "Sénat : ouverture de la séance publique, taxe d'aménagement retouchée en commission",
-   "intro": "Le Sénat entame ce 20 novembre l'examen en séance du texte initial du Gouvernement, vote solennel prévu le 9 décembre.",
-   "items": [
-    {
-     "phrase": "La commission des finances du Sénat propose d'allonger d'un an le délai de reprise de la taxe d'aménagement pour les opérations prescrites au 31 décembre 2026 : à surveiller pour les clients promoteurs et foncières qui comptaient sur cette prescription.",
-     "num": "",
-     "cle": "taxe d'aménagement"
-    },
-    {
-     "phrase": "Le même amendement aligne la surface taxable de la taxe d'aménagement sur celle de la taxe foncière et relève de 1 500 € à 2 000 € le seuil de paiement en une fois, sous réserve du vote en séance.",
-     "num": "",
-     "cle": "taxe d'aménagement"
-    },
-    {
-     "phrase": "La séance publique s'ouvre sur le texte initial, surtaxe d'IS de l'art. 15 comprise : les amendements de la commission (dont la réécriture de l'apport-cession, art. 5) ne seront acquis qu'après vote et CMP, avant l'échéance du 17 décembre.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée : aucun nouvel amendement ni changement de sort depuis la veille, aucune correction nécessaire ; les amendements adoptés par les députés restent tombés.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-20-saisine-epr-s06-s10",
+   "date": "2026-12-19",
+   "titre": "Saisine du Conseil constitutionnel : le groupe EPR vise aussi la fin des contrats solaires S06-S10",
+   "source": "https://tecsol-quotidien.fr/contrats-pv-historiques-agnes-pannier-runacher-annonce-la-saisine-du-conseil-constitutionnel/",
+   "sourceTitre": "Tecsol Quotidien — Contrats PV historiques : Agnès Pannier-Runacher annonce la saisine du Conseil constitutionnel",
+   "theme": "autre",
+   "resume": "<p>Le <b>19 décembre<\/b>, sur Franceinfo, <b>Agnès Pannier-Runacher<\/b> a confirmé que le groupe <b>Ensemble pour la République<\/b> saisira le Conseil constitutionnel de la loi de finances pour 2027. Elle conteste notamment le caractère <b>rétroactif<\/b> de la résiliation anticipée des contrats d'achat photovoltaïques historiques dits <b>S06 et S10<\/b>, conclus entre 2006 et 2010, qu'elle présente comme une atteinte à la parole de l'État touchant plus de <b>220 000 personnes<\/b>.<\/p><p>Cette mesure, rétablie au 49.3 par l'amendement gouvernemental <b>n° 1943<\/b> à l'article 82, s'ajoute aux griefs déjà annoncés : le Premier ministre <b>Sébastien Lecornu<\/b> saisit le Conseil sur la rétroactivité de la fiscalité de certaines <b>indemnités de rupture<\/b>, et la majorité sénatoriale de droite et du centre entend contester la remise en cause de la parole de l'État. Selon la presse, la <b>Coordination rurale<\/b> envisage de son côté une <b>QPC<\/b>.<\/p><p>Le délai de saisine expirerait le <b>lundi 21 décembre<\/b> ; le 19 au matin, aucune saisine n'apparaissait encore au rôle du Conseil, qui statue en principe en <b>un mois<\/b> (<span class=\"ref\">Constitution, art. 61<\/span>).<\/p>",
+   "refs": [
+    "Constitution, art. 61",
+    "PLF 2027, art. 82"
+   ],
+   "retenir": "Pour les producteurs et investisseurs exposés aux contrats S06-S10, la résiliation de 2027 reste suspendue à la décision du Conseil : différer les arbitrages et documenter le préjudice éventuel.",
+   "amdts": [
+    "AN NL n° 1943",
+    "S06",
+    "photovoltaïque",
+    "Conseil constitutionnel"
+   ],
+   "cards": [
+    {
+     "q": "Quelles mesures du PLF 2027 seront contestées devant le Conseil ?",
+     "a": "<p>Selon les annonces, le Premier ministre vise la rétroactivité du régime des indemnités de rupture ; le groupe EPR conteste la modification rétroactive de règles fiscales et la résiliation anticipée des contrats S06-S10 ; les sénateurs LR et centristes ciblent les mesures qui remettent en cause la parole de l'État. Le contenu exact des saisines n'est pas encore publié.<\/p>"
+    },
+    {
+     "q": "Quel calendrier retenir d'ici à la promulgation ?",
+     "a": "<p>Le délai de saisine expirerait lundi 21 décembre. La saisine suspend le délai de promulgation ; le Conseil statue en principe dans le mois, huit jours si le Gouvernement déclare l'urgence. Une promulgation est attendue d'ici au 31 décembre, sous réserve de la date de la décision.<\/p>"
+    },
+    {
+     "q": "Quelle conduite tenir pour les cessions de projets solaires anciens ?",
+     "a": "<p>Tant que la décision n'est pas rendue, la valorisation des parcs bénéficiant de contrats S06 ou S10 reste incertaine. Il est prudent de prévoir des clauses d'ajustement de prix ou des conditions suspensives liées à la décision du Conseil et à la publication de la loi au Journal officiel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle mesure Agnès Pannier-Runacher a-t-elle mise en avant pour justifier la saisine du groupe EPR ?",
+     "o": [
+      "La reconduction de la surtaxe d'IS des très grandes entreprises pour l'exercice 2027",
+      "La résiliation anticipée des contrats photovoltaïques S06 et S10",
+      "La suppression de la CVAE",
+      "Le relèvement du taux de TVA"
+     ],
+     "c": 1,
+     "e": "Elle conteste le caractère rétroactif de la résiliation des contrats d'achat photovoltaïques historiques S06 et S10, conclus entre 2006 et 2010."
+    },
+    {
+     "q": "Jusqu'à quand le délai de saisine du Conseil constitutionnel courrait-il selon la presse ?",
+     "o": [
+      "Le vendredi 18 décembre",
+      "Le 31 décembre",
+      "Le lundi 21 décembre",
+      "Le 15 janvier 2027"
+     ],
+     "c": 2,
+     "e": "La presse indique que le délai de saisine expirerait le lundi 21 décembre, la promulgation étant attendue d'ici à la fin de l'année."
+    }
+   ]
+  },
   {
    "id": "2026-12-19-saisines-cc",
    "date": "2026-12-19",
