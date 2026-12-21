@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "PLF 2027 adopté : les saisines du Conseil constitutionnel se précisent avant l'échéance de lundi",
-  "texte": "Définitivement adopté le 18 décembre, le PLF 2027 attend le contrôle du Conseil constitutionnel : le groupe EPR a confirmé le 19 décembre sa saisine, visant aussi la résiliation des contrats photovoltaïques S06-S10, à côté de celle du Premier ministre sur les indemnités de rupture. Le délai de saisine expirerait lundi 21 décembre et aucune saisine n'apparaissait encore au rôle du Conseil le 19 au matin.",
+  "titre": "PLF 2027 adopté : dernier jour pour saisir le Conseil constitutionnel",
+  "texte": "Définitivement adopté le 18 décembre, le PLF 2027 attend les saisines annoncées du Premier ministre, des députés EPR et des sénateurs LR et centristes, dont le délai expirerait ce lundi 21 décembre. Le Conseil statue en principe dans le mois ; la promulgation suivra sa décision.",
   "alerte": "Texte non promulgué : surtaxe d'IS, indemnités de rupture, contrats S06-S10 et autres mesures nouvelles restent suspendus à la décision du Conseil constitutionnel ; vérifier la version publiée au JO avant toute opération de clôture.",
-  "majLe": "2026-12-20T06:32:10Z",
+  "majLe": "2026-12-21T06:32:54Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -87,7 +87,7 @@ window.VEILLE = {
    },
    {
     "date": "21 déc. – fin déc.",
-    "label": "Saisines du Conseil constitutionnel (Premier ministre, députés EPR, sénateurs LR-UC ; délai annoncé jusqu'au lundi 21 déc.) ; décision, promulgation et JO",
+    "label": "Saisines du Conseil constitutionnel annoncées (Premier ministre, députés EPR, sénateurs LR-UC ; délai jusqu'au lundi 21 déc.) ; décision, promulgation et JO",
     "etat": "encours"
    }
   ]
@@ -117,7 +117,7 @@ window.VEILLE = {
    "num": "Sénat n° 41, 3123 rect. ter (sous-amdt), 3168 (sous-amdt)",
    "titre": "Contribution pour l'aide juridique étendue aux recours devant le juge administratif",
    "objet": "À l'article 27, le Sénat a adopté le 28 novembre l'amendement de la commission des finances qui applique aux instances introduites devant les juridictions administratives la contribution pour l'aide juridique (CGI, art. 1635 bis Q) rétablie par la loi de finances pour 2026, qui les avait exclues. Le sous-amendement n° 3123 rect. ter module le montant selon la juridiction saisie (selon son exposé, 50 € devant les tribunaux et cours administratives d'appel, 100 € devant le Conseil d'État).",
-   "pratique": "Les recours contentieux d'assiette ou de recouvrement portés devant le tribunal administratif pourraient donner lieu au paiement de cette contribution : à anticiper dans les budgets de contentieux, sous réserve de la CMP et des exonérations prévues par le texte définitif.",
+   "pratique": "Les recours d'assiette ou de recouvrement portés devant le juge administratif donneraient lieu à cette contribution, à une date fixée par décret (au plus tard le 1er novembre 2027 devant le Conseil d'État et le 1er novembre 2028 devant les TA et CAA, selon la doctrine) : à intégrer dans les budgets de contentieux, sous réserve de la décision du Conseil constitutionnel.",
    "statut": "adopte",
    "articlePLF": "art. 27",
    "cgi": "CGI, art. 1635 bis Q",
@@ -125,10 +125,10 @@ window.VEILLE = {
    "groupe": "",
    "gouv": "",
    "theme": "procedure",
-   "etape": "Sénat, séance publique 1re lecture",
+   "etape": "Texte définitif (lecture définitive, 18 déc.)",
    "date": "2026-11-28",
-   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-41.html",
-   "sourceTitre": "Sénat — amendement n° I-41",
+   "source": "https://blog.landot-avocats.net/2026/12/20/droit-de-timbre-devant-le-juge-administratif-le-retour-du-mort-vivant/",
+   "sourceTitre": "Landot & associés — Droit de timbre devant le juge administratif : le retour du mort-vivant",
    "ajoute": "2026-11-30T06:34:23Z"
   },
   {
@@ -2015,6 +2015,38 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-21",
+   "titre": "Échéance des saisines du Conseil constitutionnel ; timbre devant le juge administratif",
+   "intro": "Lundi 21 décembre marque, selon la presse, la fin du délai pour saisir le Conseil constitutionnel du PLF 2027, définitivement adopté le 18 décembre.",
+   "items": [
+    {
+     "phrase": "Saisines : le Premier ministre, les députés EPR et les sénateurs LR et centristes ont annoncé saisir le Conseil, mais aucune source consultée ne confirmait encore un enregistrement au 20 décembre ; aucune mesure nouvelle, dont la surtaxe d'IS, n'est applicable avant promulgation.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Contentieux fiscal : l'article 27 étend la contribution pour l'aide juridique aux recours devant le juge administratif (50 € devant TA et CAA, 100 € devant le Conseil d'État), à une date fixée par décret, au plus tard en 2027 ou 2028.",
+     "num": "Sénat n° 41",
+     "cle": "aide juridique"
+    },
+    {
+     "phrase": "Indemnités de rupture : l'imposition de la fraction au-delà de 48 060 € dès les indemnités de 2026 reste la mesure la plus exposée à la censure ; attendre la décision avant de chiffrer les départs négociés.",
+     "num": "I-988",
+     "cle": "I-988"
+    },
+    {
+     "phrase": "Cartographie Deloitte du 14 décembre : utile pour situer management packages (art. 5 ter), pacte Papin (art. 10) et Pilier 2 (art. 15 quater), sous réserve de la renumérotation à la promulgation.",
+     "num": "",
+     "cle": "Papin"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort sur les amendements de fiscalité des affaires ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "titre": "Saisines du Conseil constitutionnel : EPR confirme, échéance lundi",
    "intro": "Le PLF 2027, définitivement adopté le 18 décembre, entre dans la phase des saisines du Conseil constitutionnel, dont le délai expirerait lundi 21 décembre.",
@@ -2926,36 +2958,121 @@ window.VEILLE = {
      "cle": "ordonnances"
     }
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "titre": "Sénat : la séance publique se poursuit, aucun changement côté Assemblée",
-   "intro": "Le Sénat poursuit l'examen en séance du texte initial du Gouvernement (séances du 23 au 28 novembre, puis si nécessaire jusqu'au 9 décembre, date du vote solennel).",
-   "items": [
-    {
-     "phrase": "Aucun résultat de vote du Sénat en séance n'était encore publié ce matin : la surtaxe d'IS (art. 15), la réécriture de l'apport-cession (art. 5) et les retouches de la taxe d'aménagement restent à ce stade des propositions, à ne pas intégrer dans les simulations clients.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "L'amendement FINC.29 de la rapporteure générale, qui supprime le passage de 10 % à 20 % de la TVA sur certains services de télévision (art. 16), doit lui aussi encore être voté en séance.",
-     "num": "Sénat FINC.29",
-     "cle": "FINC.29"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée (collecte du 21 novembre) : aucun nouvel amendement ni changement de sort, aucune correction ; les amendements adoptés par les députés restent tombés avec le rejet de la 1re partie le 4 novembre.",
-     "num": "",
-     "cle": "tombé"
-    },
-    {
-     "phrase": "Échéance à garder en tête : si le Parlement ne s'est pas prononcé le 17 décembre, le Gouvernement pourrait recourir aux ordonnances (art. 47 C), a priori sur la base de son texte initial.",
-     "num": "",
-     "cle": "ordonnances"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-20-timbre-juge-administratif",
+   "date": "2026-12-20",
+   "titre": "Contribution pour l'aide juridique : le droit de timbre revient devant le juge administratif",
+   "source": "https://blog.landot-avocats.net/2026/12/20/droit-de-timbre-devant-le-juge-administratif-le-retour-du-mort-vivant/",
+   "sourceTitre": "Landot & associés — Droit de timbre devant le juge administratif : le retour du mort-vivant",
+   "theme": "procedure",
+   "resume": "<p>Le cabinet <b>Landot<\/b> revient le <b>20 décembre<\/b> sur l'extension, par l'<b>article 27<\/b> du PLF 2027, de la <b>contribution pour l'aide juridique<\/b> aux instances introduites devant les juridictions administratives (<span class=\"ref\">CGI, art. 1635 bis Q<\/span>). Cette extension résulte d'un amendement adopté par le <b>Sénat le 28 novembre 2026<\/b>, la loi de finances pour 2026 ayant réservé la contribution rétablie aux matières civile et prud'homale.<\/p><p>Les montants rapportés sont de <b>50 €<\/b> devant les tribunaux administratifs et les cours administratives d'appel et de <b>100 €<\/b> devant le <b>Conseil d'État<\/b>. Restent notamment exonérés les bénéficiaires de l'aide juridictionnelle, les référés-liberté et certains contentieux des étrangers et de l'asile.<\/p><p>L'entrée en vigueur est renvoyée à un <b>décret<\/b>, avec des dates butoirs du <b>1er novembre 2027<\/b> pour le Conseil d'État et du <b>1er novembre 2028<\/b> pour les TA et CAA. Le texte, définitivement adopté le <b>18 décembre<\/b>, n'est pas encore promulgué et reste soumis au contrôle du <b>Conseil constitutionnel<\/b>.<\/p>",
+   "refs": [
+    "CGI, art. 1635 bis Q",
+    "PLF 2027, art. 27"
+   ],
+   "retenir": "Pour le contentieux fiscal, un recours devant le TA, la CAA ou le Conseil d'État pourra coûter 50 à 100 € de contribution, à une date fixée par décret : surveiller ce décret.",
+   "amdts": [
+    "Sénat n° 41",
+    "aide juridique",
+    "1635 bis Q"
+   ],
+   "cards": [
+    {
+     "q": "Quels montants pour les recours devant le juge administratif ?",
+     "a": "<p>Selon l'analyse du cabinet Landot, la contribution serait de 50 € devant les tribunaux administratifs et les cours administratives d'appel, et de 100 € devant le Conseil d'État. Elle reprend le mécanisme de l'article 1635 bis Q du CGI, rétabli par la loi de finances pour 2026 pour les juridictions judiciaires.<\/p>"
+    },
+    {
+     "q": "Qui en est dispensé ?",
+     "a": "<p>Les bénéficiaires de l'aide juridictionnelle en sont notamment exonérés, de même que les référés-liberté et certains contentieux relatifs aux étrangers et à l'asile. Il faudra vérifier dans le texte promulgué et le décret si d'autres procédures, comme les réclamations préalables, sont concernées.<\/p>"
+    },
+    {
+     "q": "À partir de quand s'appliquera-t-elle ?",
+     "a": "<p>La date est renvoyée à un décret, au plus tard le 1er novembre 2027 pour le Conseil d'État et le 1er novembre 2028 pour les TA et CAA. Un recours déposé en 2027 devant un tribunal administratif n'y serait donc soumis que si le décret retient une date antérieure.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel montant la contribution atteindrait-elle devant le Conseil d'État ?",
+     "o": [
+      "50 €",
+      "100 €",
+      "225 €",
+      "35 €"
+     ],
+     "c": 1,
+     "e": "Les sources rapportent 50 € devant les TA et CAA et 100 € devant le Conseil d'État ; les 225 € concernent la contribution en appel judiciaire."
+    },
+    {
+     "q": "Qui a introduit l'extension aux juridictions administratives dans l'article 27 ?",
+     "o": [
+      "Le Gouvernement, par un amendement déposé dans son texte initial",
+      "La commission des finances de l'Assemblée",
+      "Le Sénat, par un amendement du 28 novembre 2026",
+      "Le Conseil d'État dans son avis"
+     ],
+     "c": 2,
+     "e": "L'extension résulte d'un amendement adopté par le Sénat le 28 novembre 2026, conservé dans le texte définitif."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-cartographie-deloitte",
+   "date": "2026-12-14",
+   "titre": "LF 2027 : la cartographie des mesures fiscales dressée par Deloitte Société d'Avocats",
+   "source": "https://blog.avocats.deloitte.fr/lf-2027-cartographie-des-principales-mesures-fiscales/",
+   "sourceTitre": "Deloitte Société d'Avocats — LF 2027 : cartographie des principales mesures fiscales",
+   "theme": "autre",
+   "resume": "<p>Publiée le <b>14 décembre 2026<\/b> par une équipe de <b>Deloitte Société d'Avocats<\/b>, cette cartographie classe article par article les principales mesures fiscales du PLF 2027, dans sa version issue du recours à l'<b>article 49, alinéa 3<\/b>, après le rejet des motions de censure.<\/p><p>Pour la fiscalité des affaires, le tableau recense notamment : l'aménagement du régime des <b>management packages<\/b> (<span class=\"ref\">art. 5 ter<\/span>), la restructuration des <b>entreprises individuelles<\/b> (<span class=\"ref\">art. 5 septies<\/span>), le <b>pacte Papin<\/b> en faveur de la reprise d'entreprises (<span class=\"ref\">art. 10<\/span>), les ajustements du <b>Pilier 2<\/b> d'imposition minimale mondiale (<span class=\"ref\">art. 15 quater<\/span>), le régime des <b>provisions des assureurs<\/b> (<span class=\"ref\">art. 18<\/span>) et la <b>modernisation des procédures fiscales<\/b> (<span class=\"ref\">art. 31<\/span>).<\/p><p>Y figurent aussi un allègement temporaire des <b>droits de donation<\/b> pour favoriser les transmissions entre générations (<span class=\"ref\">art. 4<\/span>), la réforme des <b>plus-values immobilières<\/b> (<span class=\"ref\">art. 8 bis<\/span>) et la fiscalité des <b>véhicules<\/b> (<span class=\"ref\">art. 24 et 25<\/span>). La numérotation est celle du projet ; elle changera dans la loi promulguée.<\/p>",
+   "refs": [
+    "PLF 2027, art. 5 ter",
+    "PLF 2027, art. 10",
+    "PLF 2027, art. 15 quater",
+    "PLF 2027, art. 31"
+   ],
+   "retenir": "Outil utile pour repérer les articles du texte définitif, mais la numérotation du projet changera à la promulgation : citer la loi publiée au JO après la décision du Conseil.",
+   "amdts": [
+    "management package",
+    "Papin",
+    "Pilier 2"
+   ],
+   "cards": [
+    {
+     "q": "Quelles mesures intéressent directement les opérations de haut de bilan ?",
+     "a": "<p>La cartographie isole le régime des management packages (art. 5 ter), le pacte Papin pour la reprise d'entreprises (art. 10), la restructuration des entreprises individuelles (art. 5 septies) et l'allègement temporaire des droits de donation (art. 4), à articuler avec les schémas de transmission et de LBO en cours.<\/p>"
+    },
+    {
+     "q": "Quel point pour les groupes internationaux ?",
+     "a": "<p>L'article 15 quater ajuste les règles du Pilier 2 d'imposition minimale mondiale. Les groupes concernés devront relire leurs calculs d'impôt complémentaire et leurs déclarations une fois le texte promulgué, sous réserve de la décision du Conseil constitutionnel.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel article du PLF 2027 porte le pacte Papin selon la cartographie ?",
+     "o": [
+      "Article 4",
+      "Article 18",
+      "Article 31",
+      "Article 10"
+     ],
+     "c": 3,
+     "e": "Le pacte Papin en faveur de la reprise d'entreprises figure à l'article 10 du projet."
+    },
+    {
+     "q": "Quel article ajuste les règles du Pilier 2 ?",
+     "o": [
+      "Article 15 quater",
+      "Article 8 bis",
+      "Article 24",
+      "Article 5 septies"
+     ],
+     "c": 0,
+     "e": "Les ajustements de l'imposition minimale mondiale (Pilier 2) figurent à l'article 15 quater."
+    }
+   ]
+  },
   {
    "id": "2026-12-20-saisine-epr-s06-s10",
    "date": "2026-12-19",
