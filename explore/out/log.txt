@@ -1,0 +1,15 @@
+ta413.html	69245	https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance
+ta413prov.html	3569374	https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf
+ta410.html	69189	https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-seance
+ta410prov.html	2955355	https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf
+b3663n0.html	73483	https://www.assemblee-nationale.fr/dyn/17/textes/l17b3663-n0_rapport-fond
+b3663.html	69180	https://www.assemblee-nationale.fr/dyn/17/textes/l17b3663_projet-loi
+b3609n0.html	73456	https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n0_rapport-fond
+b3609n1.html	73452	https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n1_rapport-fond
+b3609.html	78537	https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609_projet-loi
+retenus_p1.pdf	180286	https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1141598/file/PLF%202027%20P1%20nvelle%20lect%20liste%20des%20amendements%20retenus.pdf
+retenus_p2.pdf	1761756	https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1141853/file/202612%20-%20PLF2027%20P2%20-nouvelle%20lecture%2049-3.pdf
+dossier.html	439283	https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027
+DL zip 11745749 https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip
+names 11574 ['json/dossierParlementaire/DLR5L17N52422.json', 'json/dossierParlementaire/DLR5L17N52956.json', 'json/dossierParlementaire/DLR5L17N50426.json', 'json/dossierParlementaire/DLR5L17N53259.json', 'json/dossierParlementaire/DLR5L17N55003.json']
+od hits ['json/dossierParlementaire/DLR5L17N54629.json', 'json/document/AVISANR5L17B3394.json', 'json/document/AVISANR5L17B3337.json', 'json/document/PRJLSNR5S499B0155.json', 'json/document/PRJLSNR5S499BTC0263.json', 'json/document/AVISANR5L17B3340.json', 'json/document/RAPPSNR5S499B0156.json', 'json/document/AVISANR5L17B3279.json', 'json/document/RAPPSNR5S499B0262.json', 'json/document/RAPPANR5L17B3610.json', 'json/document/AVISANR5L17B3422.json', 'json/document/RAPPANR5L17B3615.json', 'json/document/RAPPANR5L17B3291.json', 'json/document/AVISANR5L17B3392.json', 'json/document/PRJLANR5L17B3609.json', 'json/document/PRJLSNR5S499BTA0040.json', 'json/document/PRJLANR5L17BTA0362.json', 'json/document/AVISANR5L17B3344.json', 'json/document/PRJLANR5L17B3210.json']
