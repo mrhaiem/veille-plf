@@ -1,34 +1,14 @@
-import sys, os, io, zipfile, json, re, csv
-sys.path.insert(0, "scripts")
-from build_amendements import fetch, AMDT_URLS, first, text, S, get, find_key
-os.makedirs("explore/out", exist_ok=True)
-# AN : tous les amendements sur le texte 3609 (nouvelle lecture), texte complet
-data = first(*AMDT_URLS)
+import urllib.request, json, os, time
+UA = {"User-Agent": "Mozilla/5.0 (veille-plf-2027)"}
+miss = "1901 1902 1903 1904 1905 1906 1907 1908 1909 1910 1911 1912 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930 1931 1932 1933 1934 1935 1936 1938 1939 1940 1941 1942 1943 1944 1945 1946 1948 1949 1950 1951 1896 1897 1898 1899 1900 1913 1937 1947".split()
 out = {}
-with zipfile.ZipFile(io.BytesIO(data)) as z:
-    for n in z.namelist():
-        if "B3609" not in n or not n.endswith(".json"): continue
-        a = json.loads(z.read(n)).get("amendement", {})
-        ident = a.get("identification") or {}
-        num = S(ident.get("numeroLong"))
-        corps = get(a, "corps", "contenuAuteur") or {}
-        div = get(a, "pointeurFragmentTexte", "division") or {}
-        cv = a.get("cycleDeVie") or {}
-        sig = a.get("signataires") or {}
-        out[num] = {"uid": S(a.get("uid")), "pref": S(ident.get("prefixeOrganeExamen")),
-            "art": S(div.get("articleDesignationCourte")) or S(div.get("titre")), "pos": S(div.get("avant_A_Apres")),
-            "alinea": get(a, "pointeurFragmentTexte", "alinea"),
-            "s": S(cv.get("sort")) or S(get(cv, "etatDesTraitements", "sousEtat", "libelle")) or S(get(cv, "etatDesTraitements", "etat", "libelle")),
-            "aut": S(sig.get("libelle")), "e": corps.get("exposeSommaire") or "", "p": corps.get("dispositif") or ""}
-json.dump(out, open("explore/out/an3609_full.json", "w"), ensure_ascii=False)
-# Sénat : jeu complet, amendements adoptés, texte complet (HTML conservé)
-raw = fetch("https://www.senat.fr/amendements/2026-2027/155/jeu_complet_2026-2027_155.csv")
-t = raw.decode("cp1252", "replace")
-if t.startswith("sep="): t = t.split("\n", 1)[1]
-rows = []
-for x in csv.DictReader(io.StringIO(t), delimiter="\t"):
-    x = {(k or "").strip(): (v or "") for k, v in x.items()}
-    if x.get("Sort", "").strip().lower().startswith("adopt"):
-        rows.append(x)
-json.dump(rows, open("explore/out/senat_adoptes_full.json", "w"), ensure_ascii=False)
-print(len(out), len(rows))
+for n in miss:
+    for url in (f"https://www.assemblee-nationale.fr/dyn/opendata/AMANR5L17PO838901B3609P0D1N00{n}.xml",
+                f"https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/{n}"):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                out.setdefault(n, {})[url.rsplit("/", 1)[-1][:12]] = r.read().decode("utf-8", "replace")
+        except Exception as e:
+            out.setdefault(n, {})["err_" + url[-30:]] = str(e)
+        time.sleep(0.3)
+json.dump(out, open("explore/out/an_missing.json", "w"), ensure_ascii=False)
