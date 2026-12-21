@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille PLF 2027 — Fiscalité des affaires</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{ color-scheme:light;
+  --bg:#ffffff; --paper:#ffffff; --ink:#111111; --muted:#6b6b6b; --line:#e6e6e6; --soft:#f6f6f6;
+  --accent:#c60076; --accent-soft:#fbeaf3;
+  --ok:#111111; --ko:#8a8a8a; --info:#6b6b6b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 72px}
+header{border-top:4px solid var(--accent);padding-top:22px}
+header h1{font-weight:300;font-size:32px;line-height:1.15;margin:8px 0 10px;letter-spacing:-.02em}
+.kicker{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.sub{color:var(--muted);margin:0 0 18px;max-width:640px}
+.status{background:var(--soft);padding:18px 20px;margin:18px 0 10px}
+.status h2{font-size:16px;font-weight:600;margin:0 0 6px}
+.status p{margin:4px 0}
+.status .upd{font-size:12px;color:var(--muted);margin-top:10px}
+.alert{border-left:3px solid var(--accent);padding:4px 0 4px 12px;margin-top:12px;font-size:14px}
+.timeline{display:flex;overflow-x:auto;margin:14px 0 6px;scrollbar-width:thin;border-top:1px solid var(--line)}
+.step{flex:0 0 auto;min-width:128px;padding:10px 14px 10px 0;font-size:12.5px;color:var(--muted);position:relative}
+.step:before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--line)}
+.step b{display:block;font-size:11.5px;font-weight:600;letter-spacing:.02em}
+.step.done{color:var(--ink)} .step.done:before{background:var(--ink)}
+.step.now{color:var(--accent)} .step.now:before{background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.tabs{display:flex;gap:18px;overflow-x:auto;border-bottom:1px solid var(--line);margin:26px 0 16px}
+.tab{white-space:nowrap;background:none;border:0;padding:10px 0;font:inherit;font-weight:500;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.tab .n{font-size:11px;color:var(--accent);margin-left:4px;font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.filters input,.filters select{font:inherit;font-size:14px;padding:9px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;color:var(--ink);outline:none}
+.filters input:focus,.filters select:focus{border-color:var(--accent)}
+.filters input{flex:1 1 240px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}
+.chip{flex:0 0 auto;font:inherit;font-size:12.5px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:0;padding:5px 12px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.count{font-size:12px;color:var(--muted);margin:6px 0 4px;text-transform:uppercase;letter-spacing:.1em}
+.card{padding:20px 0;border-bottom:1px solid var(--line)}
+.card .top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:6px;font-size:12.5px}
+.num{font-weight:600;font-variant-numeric:tabular-nums}
+.badge{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}
+.b-adopte{color:var(--ink)} .b-adopte:before{content:"● ";color:var(--accent)}
+.b-rejete,.b-supprime{color:var(--ko)} .b-rejete:before,.b-supprime:before{content:"○ "}
+.b-attente{color:var(--info)} .b-attente:before{content:"◐ "}
+.b-gouv{color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0}
+.b-new{background:var(--accent);color:#fff;padding:1px 6px}
+.theme{font-size:12px;color:var(--muted)}
+.card h3{font-size:18px;font-weight:500;margin:2px 0 6px;line-height:1.35;letter-spacing:-.01em}
+.meta{font-size:12.5px;color:var(--muted)}
+.card p{margin:8px 0 0}
+.pratique{margin-top:12px;padding:2px 0 2px 14px;border-left:2px solid var(--accent);font-size:14px}
+.pratique strong{color:var(--accent);font-weight:600}
+.src{font-size:12.5px;margin-top:10px}
+.src a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
+.actu{border-left:1px solid var(--line);padding:0 0 20px 18px;margin-left:3px;position:relative}
+.actu:before{content:"";position:absolute;left:-4px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.actu .d{font-size:11.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.actu h4{margin:2px 0 4px;font-size:16px;font-weight:500}
+.actu p{margin:0;font-size:14px;color:var(--ink)}
+.empty{padding:32px 0;color:var(--muted)}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.brief-date{font-size:11.5px;color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.12em}
+.brief h2{font-weight:300;font-size:24px;letter-spacing:-.01em;margin:4px 0 8px}
+.brief .intro{color:var(--muted);margin:0 0 14px}
+.brief ol{list-style:none;padding:0;margin:0;counter-reset:b}
+.brief li{counter-increment:b;padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
+.brief li:before{content:counter(b,decimal-leading-zero);position:absolute;left:0;top:13px;font-size:12px;font-weight:600;color:var(--accent)}
+.brief li .ref{font-size:12px;color:var(--muted);display:block;margin-top:2px}
+.brief li a{color:inherit;text-decoration:none;border-bottom:1px solid var(--accent);cursor:pointer}
+.past{margin-top:28px}
+.past summary{cursor:pointer;font-size:13px;color:var(--muted);padding:8px 0}
+.past .brief{padding-top:14px;margin-top:6px;border-top:1px solid var(--line)}
+.past .brief h2{font-size:18px}
+.search-box{position:relative;margin:4px 0 10px}
+.search-box input{width:100%;font:inherit;font-size:20px;font-weight:300;padding:14px 40px 14px 0;border:0;border-bottom:2px solid var(--ink);background:transparent;color:var(--ink);outline:none;border-radius:0}
+.search-box input:focus{border-color:var(--accent)}
+.search-box button{position:absolute;right:0;top:12px;border:0;background:none;font-size:22px;color:var(--muted);cursor:pointer;padding:4px 6px}
+.hint{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+.search-box.top{margin:6px 0 18px;padding-left:30px}
+.search-box.top .lens{position:absolute;left:0;top:10px;font-size:24px;color:var(--accent)}
+.search-box.top input{font-size:18px;padding:12px 40px 12px 0;border-bottom:2px solid var(--accent)}
+.search-box.top button{top:9px}
+.an-box{background:var(--soft);padding:14px 16px;margin:16px 0 4px}
+.an-box h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:600}
+.an-box a{display:block;padding:7px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);font-size:14px}
+.an-box a:last-child{border-bottom:0}
+.an-box a:after{content:"  ↗";color:var(--accent)}
+.an-links{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;margin-top:10px}
+.an-links a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
+.an-links a:after{content:" ↗";color:var(--accent);font-size:11px}
+.dbt{font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:1px 9px;white-space:nowrap}
+.dbt:after{content:" ↗";font-size:10.5px}
+.dbt:hover{background:var(--accent);color:#fff}
+.special{border-left:3px solid var(--accent);padding:6px 0 6px 12px;margin:0 0 16px}
+.special .sp-k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.special h2{margin:2px 0 4px;font-size:15px;line-height:1.35;font-weight:600}
+.special .chapo{margin:0 0 8px;font-size:14px}
+.special details{border-top:1px solid #f1c6dc;padding:8px 0}
+.special summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.special summary::marker{color:var(--accent)}
+.special ul{margin:8px 0 2px 0;padding-left:18px}.special li{margin:5px 0;font-size:14.5px;line-height:1.5}
+.special .sp-src{font-size:12px;margin-top:8px;color:#555}.special .sp-src a{color:var(--ink);border-bottom:1px solid var(--accent);text-decoration:none;margin-right:12px}
+.special .sp-toggle{margin-top:2px;font-size:12.5px;background:none;border:0;color:var(--accent);padding:0;cursor:pointer;text-decoration:underline}
+.special.min details,.special.min .sp-src,.special.min .chapo{display:none}
+body.searching .special{display:none}
+.special .sp-a{color:var(--accent);cursor:pointer;border-bottom:1px solid var(--accent);font-weight:600}
+.caduc{font-size:11px;color:#8a0050;border:1px dashed #c60076;border-radius:999px;padding:0 7px}
+
+.rap{font-size:12px;color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--accent);white-space:nowrap}
+.rap:after{content:" ↗";color:var(--accent);font-size:10.5px}
+mark{background:var(--accent-soft);color:inherit;padding:0 1px}
+@media (min-width:1024px){
+  .wrap{max-width:1280px;padding:40px 48px 80px}
+  header h1{font-size:44px;max-width:900px}
+  .sub{font-size:16px}
+  .layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:start}
+  .side{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto}
+  .status{margin-top:0}
+  .timeline{flex-direction:column;overflow:visible;border-top:0;border-left:1px solid var(--line);margin:22px 0 0 4px}
+  .step{min-width:0;padding:0 0 18px 20px}
+  .step:before{top:5px;left:-4px}
+  .tabs{margin-top:0}
+  .tab{font-size:15.5px}
+  .search-box.top input{font-size:22px}
+  .search-box.top{max-width:900px}
+  #s-results,#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+  .card h3{font-size:19px}
+  .brief h2{font-size:30px}
+  .brief ol{columns:2;column-gap:48px}
+  .brief li{break-inside:avoid}
+  .an-box{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+  .an-box h4{grid-column:1/-1}
+  .an-box a:last-child{border-bottom:1px solid var(--line)}
+  #actus{columns:2;column-gap:48px}
+  .actu{break-inside:avoid}
+  .filters{flex-wrap:nowrap}
+  .chips{flex-wrap:wrap;overflow:visible}
+}
+@media (min-width:1500px){
+  .wrap{max-width:1440px}
+  #s-results,#list{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.fd-it{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0 16px 14px;font:inherit;color:var(--ink);cursor:pointer;position:relative}
+.fd-it:before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:2px;background:var(--accent)}
+.fd-it .d{font-size:11.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.fd-it b{display:block;font-size:17px;font-weight:500;line-height:1.35;margin:3px 0 4px}
+.fd-it small{display:block;color:var(--muted);font-size:13.5px}
+.fd-it:hover b{color:var(--accent)}
+.back{background:none;border:0;font:inherit;color:var(--accent);font-weight:600;cursor:pointer;padding:6px 0;margin-bottom:8px}
+.fd-detail h2{font-weight:300;font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:6px 0 8px}
+.fd-detail .resume p{margin:0 0 10px}
+.fd-detail .ref{font-weight:600;white-space:nowrap}
+.sect{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:22px 0 8px}
+.refs{margin:0;padding-left:18px;font-size:14px}.refs li{margin:2px 0}
+.retenir{background:var(--accent-soft);padding:14px 16px;margin:18px 0}
+.retenir .bt{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.fcard{border:1px solid var(--line);margin-bottom:8px}
+.fcard summary{cursor:pointer;padding:12px 14px;font-weight:500;list-style:none}
+.fcard summary::-webkit-details-marker{display:none}
+.fcard summary:after{content:"+";float:right;color:var(--accent);font-weight:600}
+.fcard[open] summary:after{content:"–"}
+.fcard div{padding:0 14px 12px;color:var(--ink)}.fcard div p{margin:0}
+.quiz{border:1px solid var(--line);padding:14px;margin-bottom:10px}
+.quiz .q{font-weight:500;margin-bottom:10px}
+.quiz button{display:block;width:100%;text-align:left;font:inherit;font-size:14.5px;background:var(--soft);border:1px solid transparent;color:var(--ink);padding:10px 12px;margin-bottom:6px;cursor:pointer}
+.quiz button.ok{border-color:var(--ink);background:#fff;font-weight:600}
+.quiz button.ok:before{content:"✓  ";color:var(--accent)}
+.quiz button.ko{color:var(--ko);text-decoration:line-through}
+.quiz .e{font-size:13.5px;color:var(--muted);margin-top:6px}
+.empty-s{background:var(--soft);padding:16px;margin:6px 0 10px;font-size:14.5px}
+.empty-s b{display:block;margin-bottom:4px;font-size:15.5px}
+.empty-s .btn{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;text-decoration:none;padding:10px 14px;font-weight:600}
+body.searching .side{display:none}
+@media (min-width:1024px){ body.searching .layout{grid-template-columns:minmax(0,1fr)} }
+.arow{padding:14px 0;border-bottom:1px solid var(--line)}
+.arow .top{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12.5px;margin-bottom:3px}
+.arow .num{font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
+.arow .num:after{content:" ↗";color:var(--accent);font-size:11px}
+.arow p{margin:4px 0 0;font-size:14px}
+.b-autre{color:var(--muted)}.b-autre:before{content:"– "}
+.b-senat{color:var(--ink);border:1px solid var(--line);padding:0 6px;font-weight:600;letter-spacing:.02em}
+.arow .res{margin:6px 0 0}
+.arow .res b{color:var(--accent);font-weight:600}
+.arow .psg{font-size:13px;color:var(--muted);margin:6px 0 0;padding-left:10px;border-left:2px solid var(--line)}
+.arow .psg span{font-weight:600}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Veille législative · fiscalité des affaires · <a href="./" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">← texte définitif et amendements</a></div>
+    <h1>PLF 2027 — les amendements qui comptent pour la pratique</h1>
+    <p class="sub">IS, groupes, transmission, apport-cession, reprise, management package, procédures. Mise à jour automatique chaque matin.</p>
+  </header>
+  <div class="search-box top" role="search">
+    <span class="lens" aria-hidden="true">⌕</span>
+    <input id="sq" type="text" placeholder="Dutreil, 150-0 B ter, I-3089…" autocomplete="off" enterkeyhint="search" aria-label="Rechercher dans la veille">
+    <button id="sq-clear" aria-label="Effacer" class="hidden">×</button>
+  </div>
+
+  <div class="layout">
+  <aside class="side">
+  <section class="status" id="status">
+    <h2 id="st-title">Chargement de l'état du texte…</h2>
+    <p id="st-text"></p>
+    <div id="st-alert" class="alert hidden"></div>
+    <p class="upd" id="st-upd"></p>
+  </section>
+
+  <div class="timeline" id="timeline"></div>
+  </aside>
+  <main class="main">
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-tab="brief">Le point du matin</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="search">Recherche</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="amdt">Amendements <span class="n" id="n-amdt">0</span></button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="actu">Fil d'actu <span class="n" id="n-actu">0</span></button>
+  </nav>
+
+  <section id="pane-brief"><div id="brief-now"></div><details class="past hidden" id="past"><summary>Points précédents</summary><div id="brief-past"></div></details></section>
+
+  <section id="pane-search" class="hidden">
+    <p class="hint">Tape dans la barre en haut : mot-clé, article du CGI (219, 150-0 B ter, 787 B, 39 decies H…), numéro d'amendement (I-3089), député ou groupe. La recherche porte sur les amendements déposés à l'Assemblée (1re lecture et nouvelle lecture en cours) et au Sénat, classés par pertinence. Ou touche une suggestion :</p>
+    <div class="chips" id="sugg"></div>
+    <div id="sel-sec" class="hidden"><div id="s-count"></div><div id="s-results"></div></div>
+    <div id="all-sec" class="hidden">
+      <div class="sect">Amendements déposés sur le PLF 2027</div>
+      <div class="chips" id="all-f" style="flex-wrap:wrap"></div>
+      <div class="chips" id="all-l" style="flex-wrap:wrap"></div>
+      <div class="count" id="all-count"></div>
+      <div id="all-res"></div>
+      <button id="all-more" class="chip hidden" style="margin-top:10px">Afficher 30 de plus</button>
+      <p class="hint" id="all-src" style="margin-top:12px"></p>
+    </div>
+    <div class="an-box" id="an-box"></div>
+  </section>
+
+  <section id="pane-amdt" class="hidden">
+    <div class="chips" id="themes"></div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Rechercher : n°, article CGI, auteur, mot-clé…">
+      <select id="f-statut">
+        <option value="">Tous statuts</option>
+        <option value="adopte">Adoptés</option>
+        <option value="supprime">Articles supprimés</option>
+        <option value="rejete">Rejetés</option>
+        <option value="attente">En discussion</option>
+      </select>
+      <select id="f-tri">
+        <option value="date">Plus récents</option>
+        <option value="article">Par article du PLF</option>
+      </select>
+    </div>
+    <div class="count" id="count"></div>
+    <div id="list"></div>
+  </section>
+
+  <section id="pane-actu" class="hidden">
+    <div id="fd-list">
+      <p class="hint">Les actualités du PLF 2027 commentées pour la pratique, de la plus récente à la plus ancienne.</p>
+      <div class="filters"><input id="fq" type="text" placeholder="Rechercher dans les actualités…" autocomplete="off"></div>
+      <div class="chips" id="fd-th"></div>
+      <div id="actus"></div>
+    </div>
+    <div id="fd-detail" class="hidden"></div>
+  </section>
+
+  </main>
+  </div>
+
+  <footer>
+    Synthèse établie à partir du dossier législatif de l'Assemblée nationale et de la presse fiscale spécialisée.
+    Les votes de première lecture sont provisoires tant que la loi n'est pas promulguée : vérifier le texte de l'amendement avant tout conseil.
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+const THEMES = {
+  is:"IS & groupes", invest:"Investissement & amortissements", transmission:"Transmission & Dutreil",
+  plusvalues:"Plus-values & apport-cession", reprise:"Reprise d'entreprise", distrib:"Dividendes & rachats",
+  salaries:"Actionnariat salarié & BSPCE", innovation:"Innovation (JEI, CIR, C3IV)", procedure:"Procédures & contrôle",
+  enreg:"Enregistrement & droits", international:"International", autre:"Autres"
+};
+const STATUTS = { adopte:["Adopté","b-adopte"], rejete:["Rejeté","b-rejete"], supprime:["Article supprimé","b-supprime"], attente:["En discussion","b-attente"], inconnu:["Sort non confirmé","b-attente"] };
+let AMDT = [], ACTUS = [], META = null, theme = "", lastSeen = null;
+
+try { lastSeen = localStorage.getItem("plf27-lastseen"); } catch(e) {}
+function markSeen(){ try { localStorage.setItem("plf27-lastseen", new Date().toISOString()); } catch(e) {} }
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fdate = d => { if(!d) return ""; const x = new Date(d); return isNaN(x) ? esc(d) : x.toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"}); };
+const artNum = a => { const m = String(a.articlePLF||"").match(/(\d+)/); return m ? +m[1] : 999; };
+const safeUrl = u => /^https:\/\//.test(u||"") ? u : null;
+
+const AN_DOSSIER = "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027";
+const AN_LISTE = "https://www.assemblee-nationale.fr/dyn/17/amendements?dossier_legislatif=DLR5L17N54629&examen=EXANR5L17PO838901B3210P1D1";
+const anUrl = (cf, n) => `https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/${cf?"CION_FIN/CF":"AN/"}${n}`;
+function anRefs(num){ const out=[]; const re=/\bI-(CF)?(\d{1,5})\b/g; let m; while((m=re.exec(String(num||"")))) out.push({label:"I-"+(m[1]||"")+m[2], url:anUrl(!!m[1], m[2])}); return out; }
+const fold = t => String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[\u2010-\u2015\u2212]/g,"-").replace(/[\u00a0\u202f]/g," ");
+const compact = t => fold(t).replace(/\b(articles?|art|cgi|lpf|n°|no)\b\.?/g,"").replace(/[^a-z0-9]/g,"");
+const SYN = {"quote-part":"quote-part","quote part":"quote-part","qpfc":"quote-part","niche cope":"quote-part","titres de participation":"219","mere-fille":"mère-fille","mere fille":"mère-fille","regime mere":"mère-fille","holding animatrice":"787 b","tresorerie":"235 ter c","holdings patrimoniales":"235 ter c","apport cession":"150-0 b ter","dutreil":"787 b","exit tax":"167 bis","jei":"44 sexies","cir":"244 quater b","c3iv":"244 quater i","bspce":"163 bis g","aga":"80 quaterdecies","actions gratuites":"80 quaterdecies","rescrit":"l. 80 a","surtaxe":"art. 15","rachat":"rachat"};
+function haystack(a){ return [a.num,a.titre,a.objet,a.auteurs,a.groupe,a.articlePLF,a.cgi,a.pratique,THEMES[a.theme],a.etape].join(" | "); }
+function matches(a, q){
+  if(!q) return true;
+  return matchText(fold(haystack(a)), compact(haystack(a)), q);
+}
+function matchText(h, hc, q){
+  return fold(q).split(/\s+(?:et|\+)\s+|,/).every(part => {
+    part = part.trim(); if(!part) return true;
+    const syn = SYN[fold(part)];
+    if(syn && (h.includes(fold(syn)) || hc.includes(compact(syn)))) return true;
+    if(h.includes(part)) return true;
+    const c = compact(part); if(c.length>=2 && hc.includes(c)) return true;
+    return part.split(/\s+/).every(w => w.length<2 || h.includes(w));
+  });
+}
+function hl(text, q){
+  const t = esc(text); if(!q) return t;
+  const fq = fold(q).trim(), ft = fold(t);
+  const words = (fq.length>2 && ft.includes(fq) ? [fq] : fq.split(/[\s,]+/).filter(w => w.length>3)).map(w => w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+  if(!words.length) return t;
+  const src = fold(t), re = new RegExp(words.join("|"),"g"); let out="", last=0, m;
+  while((m = re.exec(src))){ out += t.slice(last,m.index) + "<mark>" + t.slice(m.index, m.index+m[0].length) + "</mark>"; last = m.index+m[0].length; if(!m[0].length) re.lastIndex++; }
+  return out + t.slice(last);
+}
+
+function renderSpecial(){
+  const S = (window.VEILLE||{}).special, el = $("#special");
+  if(!S){ el.classList.add("hidden"); return; }
+  const link = t => t.replace(/\b(I-\d{2,5})\b/g, '<a data-goto="$1" class="sp-a">$1</a>');
+  el.innerHTML = `<div class="sp-k">Rappel</div><h2 id="sp-title">${esc(S.titre)}</h2><p class="chapo">${esc(S.chapo)}</p>
+    ${S.sections.map((x,i)=>`<details ${i<2?"open":""}><summary>${esc(x.t)}</summary><ul>${x.p.map(p=>`<li>${link(p)}</li>`).join("")}</ul></details>`).join("")}
+    <div class="sp-src">Sources : ${S.sources.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>
+    <button class="sp-toggle" type="button">Réduire</button>`;
+  el.classList.remove("hidden");
+  const tg = el.querySelector(".sp-toggle");
+  const set = m => { el.classList.toggle("min", m); tg.textContent = m ? "Lire le détail" : "Réduire"; try{ localStorage.setItem("sp-open-"+S.id, m?"":"1"); }catch(e){} };
+  let m = true; try{ m = localStorage.getItem("sp-open-"+S.id)!=="1"; }catch(e){}
+  set(m); tg.onclick = () => set(!el.classList.contains("min"));
+}
+function rapLinks(r){
+  if(!/^I-/.test(r.n) || !ALL || !ALL.meta || !ALL.meta.rap) return "";
+  const k = String(r.art||"").toUpperCase().replace(/\bPREMIER\b/,"1ER").replace(/\s+/g," ").trim();
+  const e = ALL.meta.rap[k]; if(!e) return "";
+  const avt = /^(APRÈS|AVANT)/.test(k);
+  return [e.c && !avt ? `<a class="rap" href="${esc(e.c)}" target="_blank" rel="noopener" title="Commentaire de l'article dans le rapport général de la commission des finances (n° 3291, tome II)">Rapport</a>` : "",
+          e.e ? `<a class="rap" href="${esc(e.e)}" target="_blank" rel="noopener" title="Examen ${avt?"des articles additionnels":"de l'article"} en commission (rapport n° 3291, tome II)">Examen en commission</a>` : ""].join("");
+}
+function dlLink(n){
+  const r = IDX && IDX[n];
+  if(r && r.dl) return `<a class="dbt-l" href="${esc(r.dl)}" target="_blank" rel="noopener">Débats sur ${esc(n)}</a>`;
+  return IDX ? "" : `<span class="dl-slot" data-n="${esc(n)}"></span>`;
+}
+function fillDl(){ document.querySelectorAll(".dl-slot").forEach(el => { el.outerHTML = dlLink(el.dataset.n); }); }
+function cardHtml(a, q){
+  const s = STATUTS[a.statut] || [esc(a.statut),"b-attente"];
+  const isNew = lastSeen && a.ajoute && a.ajoute > lastSeen;
+  const url = safeUrl(a.source), refs = anRefs(a.num);
+  return `<article class="card">
+      <div class="top">
+        <span class="num">${hl(a.num,q)}</span>
+        <span class="badge ${s[1]}">${s[0]}</span>
+        ${a.gouv ? `<span class="badge b-gouv">Avis gouv. : ${esc(a.gouv)}</span>`:""}
+        ${isNew ? `<span class="badge b-new">Nouveau</span>`:""}
+        <span class="theme">· ${esc(THEMES[a.theme]||a.theme)}</span>
+      </div>
+      <h3>${hl(a.titre,q)}</h3>
+      <div class="meta">${[a.articlePLF && "PLF "+hl(a.articlePLF,q), a.cgi && hl(a.cgi,q), a.auteurs && esc(a.auteurs) + (a.groupe? " ("+esc(a.groupe)+")":""), a.etape && esc(a.etape), a.date && fdate(a.date)].filter(Boolean).join(" · ")}</div>
+      <p>${hl(a.objet,q)}</p>
+      ${a.pratique ? `<div class="pratique"><strong>Pour la pratique — </strong>${hl(a.pratique,q)}</div>`:""}
+      <div class="an-links">${refs.length ? refs.map(r=>`<a href="${r.url}" target="_blank" rel="noopener">${r.label} sur assemblee-nationale.fr</a>${dlLink(r.label)}`).join("") : `<a href="${AN_DOSSIER}" target="_blank" rel="noopener">Dossier PLF 2027 sur assemblee-nationale.fr</a>`}
+      ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(a.sourceTitre||"Source")}</a>`:""}</div>
+    </article>`;
+}
+const SUGG = ["Dutreil","150-0 B ter","Suramortissement","Holding","Rachat d'actions","Exit tax","BSPCE","Pacte Papin","JEI","Crédit-vendeur","Rescrit","787 B"];
+let sTimer = null;
+let ALL = null, ALLp = null, allF = "", allL = "", allLim = 30;
+const grpS = s => /^adopt/i.test(s) ? "adopte" : /^rejet/i.test(s) ? "rejete" : "autre";
+function loadAll(){
+  if(ALLp) return ALLp;
+  $("#all-count").textContent = "Chargement des amendements…";
+  const sen = fetch("senat.json").then(r => r.ok ? r.json() : null).catch(() => null);
+  const nl = fetch("an_nouvelle_lecture.json").then(r => r.ok ? r.json() : null).catch(() => null);
+  ALLp = fetch("amendements.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => Promise.all([sen, nl]).then(([s, n]) => {
+    IDX = Object.fromEntries(j.amendements.map(r => [r.n, r]));
+    if(n && Array.isArray(n.amendements)){ n.amendements.forEach(r => r.ch = "N"); j.amendements = n.amendements.concat(j.amendements); j.metaN = n.meta; }
+    if(s && Array.isArray(s.amendements)){ s.amendements.forEach(r => r.ch = "S"); j.amendements = j.amendements.concat(s.amendements); j.metaS = s.meta; }
+    j.amendements.forEach(r => { const t = [r.n, r.art, r.aut, r.g, r.r, r.x, r.p, (r.k||[]).map(k => "article " + k + " du cgi").join(" ; ")].join(" | "); r._h = fold(t); r._c = compact(t); r._rs = fold(r.r || ""); r._hn = normT(t); r._g = grpS(r.s); });
+    ALL = j; renderAll(); fillDl();
+  })).catch(() => { ALL = {err:1}; renderAll(); });
+  return ALLp;
+}
+const STOP = new Set(["de","des","du","la","le","les","l","d","et","a","au","aux","en","pour","sur","par","un","une","dans","ou","sa","son","ses","leur","leurs","que","qui","ce","cet","cette","art","article","cgi"]);
+function qterms(q){ return [...new Set(fold(q).split(/[^a-z0-9]+/).filter(w => w.length > 1 && !STOP.has(w)))]; }
+function toks(t){ return t.split(/[^a-z0-9]+/).filter(Boolean); }
+function bestWindow(text, terms){
+  // plus petite fenêtre de mots contenant tous les mots-clés (préfixe : entreprise ~ entreprises) ; extra = mots intercalés
+  const tk = toks(text), ev = [];
+  tk.forEach((w, i) => terms.forEach((t, j) => { if(w.startsWith(t)) ev.push([i, j]); }));
+  if(!ev.length) return null;
+  const need = terms.length, cnt = new Array(need).fill(0); let have = 0, lo = 0, best = Infinity;
+  for(let hi = 0; hi < ev.length; hi++){
+    if(cnt[ev[hi][1]]++ === 0) have++;
+    while(have === need){ best = Math.min(best, ev[hi][0] - ev[lo][0] + 1); if(--cnt[ev[lo][1]] === 0) have--; lo++; }
+  }
+  return best === Infinity ? null : best - need;
+}
+function sameSentence(text, terms){
+  return text.split(/[.;!?]\s/).some(x => { const tk = toks(x); return terms.every(t => tk.some(w => w.startsWith(t))); });
+}
+function relevance(prim, all, q, terms){
+  // prim = résumé / titre, all = tout le texte ; renvoie {score, cov}
+  if(!terms.length) return { score: 0, cov: 1 };
+  const tkA = toks(all);
+  const hit = terms.filter(t => tkA.some(w => w.startsWith(t))).length, cov = hit / terms.length;
+  let sc = cov * 60;
+  if(terms.length === 1){
+    const tkP = toks(prim), nP = tkP.filter(w => w.startsWith(terms[0])).length, nA = tkA.filter(w => w.startsWith(terms[0])).length;
+    return { score: sc + (nP ? 40 : 0) + Math.min(nA, 5) * 4, cov };
+  }
+  if(hit === terms.length){
+    const wP = bestWindow(prim, terms), wA = bestWindow(all, terms);
+    if(wP !== null && wP <= 6) sc += 400 - wP * 12;          // mots-clés groupés dans le résumé
+    else if(wA !== null && wA <= 6) sc += 300 - wA * 12;     // groupés ailleurs dans le texte
+    else if(sameSentence(all, terms)) sc += 150;             // dans la même phrase mais éloignés
+    else sc += 60;                                           // dispersés dans le texte
+  }
+  return { score: sc, cov };
+}
+// Correspondance articles du CGI / LPF <-> noms usuels des régimes (recherche dans les deux sens)
+const THES = {
+  "150-0 b ter": ["apport-cession", "apport cession", "report d'imposition de la plus-value d'apport"],
+  "150-0 d ter": ["abattement fixe de 500 000", "dirigeant partant a la retraite", "depart a la retraite du dirigeant"],
+  "151 octies": ["apport d'une entreprise individuelle", "apport d'entreprise individuelle"],
+  "151 septies": ["plus-values professionnelles des petites entreprises"],
+  "238 quindecies": ["transmission d'une entreprise individuelle", "transmission d'une branche complete d'activite"],
+  "787 b": ["pacte dutreil", "dutreil"],
+  "787 c": ["dutreil entreprise individuelle"],
+  "145": ["regime mere-fille", "regime des societes meres", "societes meres et filiales"],
+  "216": ["regime mere-fille", "regime des societes meres", "societes meres et filiales"],
+  "219": ["taux reduit d'impot sur les societes", "taux reduit de 15 %", "quote-part de frais et charges", "niche cope", "plus-values a long terme sur titres de participation"],
+  "223 a": ["integration fiscale", "groupe fiscal"],
+  "223 b": ["integration fiscale", "groupe fiscal"],
+  "209 b": ["societes etrangeres controlees", "cfc"],
+  "210 a": ["regime de faveur des fusions", "regime special des fusions"],
+  "210-0 a": ["regime de faveur des fusions", "regime special des fusions"],
+  "212 bis": ["rabot des charges financieres", "limitation des charges financieres"],
+  "57": ["prix de transfert"],
+  "119 bis": ["retenue a la source sur les dividendes"],
+  "119 bis a": ["cumcum", "arbitrage de dividendes", "arbitrages de dividendes"],
+  "167 bis": ["exit tax"],
+  "235 ter c": ["holdings patrimoniales", "taxe sur les holdings"],
+  "235 ter zd": ["taxe sur les transactions financieres", "ttf"],
+  "244 quater b": ["credit d'impot recherche", "cir", "jeunes docteurs"],
+  "244 quater i": ["c3iv", "credit d'impot au titre des investissements dans l'industrie verte", "industrie verte"],
+  "44 sexies-0 a": ["jeune entreprise innovante", "jeunes entreprises innovantes", "jei"],
+  "39 decies h": ["suramortissement industrie 4.0", "industrie 4.0"],
+  "39 decies j": ["pacte papin"],
+  "163 bis g": ["bspce", "bons de souscription de parts de createur d'entreprise"],
+  "80 quaterdecies": ["actions gratuites", "aga"],
+  "990 d": ["taxe de 3 %", "taxe annuelle de 3 %"],
+  "1740 a bis": ["amende des conseils", "prestation permettant la commission de manquements"],
+  "l. 80 a": ["rescrit"],
+  "l. 80 b": ["rescrit"],
+  "l. 247": ["transaction fiscale", "remise gracieuse", "reglement d'ensemble", "reglements d'ensemble"],
+  "l. 64": ["abus de droit"],
+  "l. 47 a": ["controle des comptabilites informatisees", "fec"]
+};
+const normT = t => fold(t).replace(/[-\u2010-\u2015'\u2018\u2019\u02bc`]/g, " ").replace(/\s+/g, " ").trim();
+const THES_N = Object.fromEntries(Object.entries(THES).map(([k, v]) => [k, v.map(normT)]));
+const THES_RE = Object.fromEntries(Object.entries(THES_N).map(([k, v]) => [k, v.map(a => new RegExp("(^|[^a-z0-9])" + a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![a-z0-9])"))]));
+// formulations descriptives d'un régime (texte normalisé : sans accents, tirets et apostrophes remplacés par des espaces)
+const THES_X = {
+  "150-0 b ter": [/report d imposition[^.;]{0,80}\bapports?\b/, /\bapports?\b[^.;]{0,80}report d imposition/, /plus values? d apport/]
+};
+let ART_RE = null;
+function artRe(k){
+  if(!ART_RE) ART_RE = {};
+  if(!(k in ART_RE)){ const a = artQuery(k); ART_RE[k] = a ? new RegExp(a.re.source) : null; }
+  return ART_RE[k];
+}
+// Articles du PLF 2027 consacrés entièrement à un régime : tout amendement qui les vise en relève
+const PLF_ART = { "150-0 b ter": ["5"], "39 decies j": ["10"], "l. 80 a": ["29"] };
+let IDX = null;
+function conceptHit(r, arts, depth){
+  // 2 = article cité (relevé ou dans le texte) ou article du PLF dédié, 1 = nom du régime présent, 0 = rien
+  if(Array.isArray(r.k) && r.k.some(k => arts.includes(k))) return 2;
+  if(/^I-/.test(r.n)){ const m = fold(r.art || "").match(/^art\.? ?(\d+)$/); if(m && arts.some(k => (PLF_ART[k] || []).includes(m[1]))) return 2; }
+  if(!depth && r.par && IDX && IDX[r.par]){ const h = conceptHit(IDX[r.par], arts, 1); if(h) return h; }
+  if(arts.some(k => { const re = artRe(k); return re && re.test(r._h); })) return 2;
+  if(arts.some(k => (THES_X[k] || []).some(re => re.test(r._hn)))) return 1;
+  return arts.some(k => (THES_RE[k] || []).some(re => re.test(r._hn))) ? 1 : 0;
+}
+function aliasesOf(core){ return THES_N[core.replace(/\s*-\s*/g, "-").replace(/\s+/g, " ").trim()] || []; }
+function articlesOf(q){ const nq = normT(q); return nq.length < 3 ? [] : Object.keys(THES_N).filter(k => THES_N[k].some(a => a === nq || (nq.length > 5 && a.startsWith(nq + " ")) || (a.length > 4 && (" " + nq + " ").includes(" " + a + " ")))); }
+const SUFX = "bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|vicies";
+function artQuery(q){
+  // « 219 », « art. 219 », « 150-0 B ter », « 787 B », « 39 decies H », « 219 du CGI », « L. 80 A »
+  const f = fold(q).replace(/\s+/g," ").trim().replace(/\b(du |de l.|code general des impots|cgi|lpf)\b/g,"").trim();
+  const m = f.match(new RegExp("^(?:articles? |art\\.? ?)?(l\\.? ?)?(\\d{1,4}(?: ?- ?\\d{1,2})?(?: ?[a-z](?![a-z]))?(?: (?:" + SUFX + "))?(?: ?[a-z]{1,2}(?![a-z]))?(?: (?:" + SUFX + "))?)$"));
+  if(!m) return null;
+  const core = m[2].trim(), hasArt = /^art/.test(f), lpf = !!m[1];
+  const parts = core.split(/\s*-\s*|\s+|(?<=\d)(?=[a-z])/).filter(Boolean);
+  const pat = parts.map(x => x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("[\\s.-]*");
+  const hasSuf = new RegExp("\\b(" + SUFX + ")\\b").test(core) || /[a-z]$/.test(core);
+  const tail = hasSuf ? "(?![0-9a-z])" : "(?![0-9])(?!\\s*(?:" + SUFX + ")\\b)(?![\\s.,]*\\d)";
+  return { re: new RegExp("(^|[^0-9a-z,])" + (lpf ? "l[\\s.]*" : "") + pat + tail, "g"), num: parts[0], core, hasArt, lpf };
+}
+function artScore(r, aq){
+  const txt = r._h; let sc = 0, m; aq.re.lastIndex = 0;
+  // références CGI / LPF relevées dans le texte intégral de l'amendement (champ k)
+  if(Array.isArray(r.k) && r.k.length){
+    const nq = (aq.lpf ? "l. " : "") + aq.core.replace(/\s*-\s*/g,"-").replace(/\s+/g," ").trim();
+    if(r.k.includes(nq)) sc += 300;
+    else if(!/^l\. /.test(nq) && !/^\d+$/.test(nq) && r.k.some(x => x.startsWith(nq + " "))) sc += 200;
+  }
+  const pureNum = /^\d+$/.test(aq.core);
+  while((m = aq.re.exec(txt))){
+    const i = m.index, before = txt.slice(Math.max(0, i - 30), i + 1), after = txt.slice(i + m[0].length, i + m[0].length + 60);
+    if(/\d\s*[-\/]\s*$/.test(before) || /\bn[o°]\s*\d*[-\s]*$/.test(before) || /(loi|decret|ordonnance)[^.]{0,25}$/.test(before)) continue;   // « loi n° 2021-219 », etc.
+    const ctx = /\bart(icle)?s?\b\.?|\bart\./.test(before) || /^[\s,]*(du |de l.)?(code general des impots|cgi|lpf|livre des procedures)/.test(after);
+    if(ctx) sc += 120; else if(!pureNum && !aq.hasArt) sc += 15;
+    if(sc > 600) break;
+  }
+  if(sc && r._rs && (aq.re.lastIndex = 0, aq.re.test(r._rs))) sc += 60;   // cité dans le résumé
+  // nom usuel du régime (« apport-cession » pour 150-0 B ter…)
+  const key = ((aq.lpf ? "l. " : "") + aq.core).replace(/\s*-\s*/g, "-").replace(/\s+/g, " ").trim();
+  if(THES_RE[key]){ const h = conceptHit(r, [key]); if(h) sc += (h === 2 ? 300 : 0) + (THES_RE[key].some(re => re.test(normT(r.r || ""))) ? 120 : 0) + (sc ? 0 : 160); }
+  // article du PLF visé (« ART. 15 », « APRÈS ART. 15 »)
+  const a = fold(r.art || "");
+  if(!aq.lpf && new RegExp("art\\.? ?" + aq.num + "(?![0-9a-z])").test(a)) sc += aq.hasArt ? 200 : 40;
+  // numéro d'amendement identique (I-219, II-219, I-CF219)
+  if(/^\d+$/.test(aq.core) && String(r.n).replace(/\s*\(.*$/,"").replace(/^I+-(CF)?/,"") === aq.core) sc += 30;
+  return sc;
+}
+function snip(t, q){
+  t = String(t||""); if(t.length <= 300) return t;
+  const f = fold(t), w = fold(q).split(/[\s,]+/).filter(x => x.length>2);
+  let i = -1; for(const x of w){ const j = f.indexOf(x); if(j>=0 && (i<0 || j<i)) i = j; }
+  const st = i > 140 ? i - 100 : 0;
+  return (st ? "…" : "") + t.slice(st, st + 300).trim() + (st + 300 < t.length ? "…" : "");
+}
+function passage(r, q){
+  // phrase entière contenant le mot-clé, si celui-ci n'apparaît pas déjà dans le résumé
+  const terms = fold(q).split(/[\s,]+/).filter(x => x.length > 2);
+  if(!terms.length || !r.r) return "";
+  const inRes = fold(r.r); if(terms.every(t => inRes.includes(t))) return "";
+  const txt = [r.x, r.p].filter(Boolean).join(" ");
+  const sents = txt.split(/(?<=[.!?…])\s+(?=[«"(A-ZÀ-ÖØ-Ý])/);
+  const hit = sents.find(x => terms.some(t => fold(x).includes(t)));
+  if(!hit) return "";
+  return hit.length <= 420 ? hit : hit.slice(0, 420).replace(/\s+\S*$/, "") + "…";
+}
+function renderAll(){
+  const q = $("#sq").value.trim();
+  $("#all-sec").classList.toggle("hidden", !q);
+  if(!q) return;
+  if(!ALL){ loadAll(); return; }
+  if(ALL.err){ $("#all-count").textContent = "La base complète n'est pas disponible ici (elle se charge sur le site en ligne)."; $("#all-res").innerHTML=""; $("#all-f").innerHTML=""; $("#all-l").innerHTML=""; $("#all-more").classList.add("hidden"); return; }
+  const nq = q.replace(/\s/g,"").toUpperCase(), isNum = /^(I{1,2}-)?(CF)?\d{1,5}$/.test(nq);
+  const clean = n => String(n).replace(/\s*\(.*\)\s*$/,"").replace(/\s+rect\b.*$/i,"").toUpperCase(), strip = n => clean(n).replace(/^I+-/,"");
+  const terms = qterms(q), need = terms.length >= 3 ? Math.ceil(terms.length * 0.6) / terms.length : 1;
+  const base = [];
+  const aq = artQuery(q);
+  if(aq){
+    for(const r of ALL.amendements){
+      const sc = artScore(r, aq);
+      if(sc > 0){ r._sc = sc; base.push(r); }
+    }
+  }
+  const qArts = aq ? [] : articlesOf(q), normQ = normT(q);
+  for(const r of (aq ? [] : ALL.amendements)){
+    if(isNum){ if(/^I+-/.test(nq) ? clean(r.n)===nq : strip(r.n)===nq){ r._sc = 1000; base.push(r); } continue; }
+    if(qArts.length){
+      // nom de régime reconnu : même ensemble que la recherche par article (article cité OU nom du régime présent)
+      const h = conceptHit(r, qArts);
+      if(h){ r._sc = (h === 2 ? 300 : 200) + (qArts.some(k => THES_RE[k].some(re => re.test(normT(r.r || "")))) ? 120 : 0) + relevance(r._rs, r._h, q, terms).score * 0.2; base.push(r); }
+      continue;
+    }
+    const strict = matchText(r._h, r._c, q) || (normQ.length > 3 && r._hn.includes(normQ));
+    const rel = relevance(r._rs, r._h, q, terms);
+    if(strict || rel.cov >= need){ r._sc = rel.score + (strict ? 15 : 0); base.push(r); }
+  }
+  const cnt = k => base.filter(r => r._g===k).length;
+  const lieu = r => !allL || (allL==="S" || allL==="N" ? r.ch===allL : (!r.ch && r.c===allL));
+  $("#all-f").innerHTML = [["","Tous",base.length],["adopte","Adoptés",cnt("adopte")],["rejete","Rejetés",cnt("rejete")],["autre","Non soutenus, tombés, retirés…",cnt("autre")]]
+    .map(([k,l,n]) => `<button class="chip" data-af="${k}" aria-pressed="${allF===k}">${l} (${n})</button>`).join("");
+  $("#all-l").innerHTML = [["","Toutes les lectures"],["N","Assemblée – nouvelle lecture (en cours)"],["séance","Assemblée 1re lecture – séance"],["commission","Assemblée 1re lecture – commission"],["S","Sénat"]]
+    .map(([k,l]) => `<button class="chip" data-al="${k}" aria-pressed="${allL===k}">${l}${k==="S"||k==="N"?" ("+base.filter(r=>r.ch===k).length+")":""}</button>`).join("");
+  const rows = base.filter(r => (!allF || r._g===allF) && lieu(r))
+    .sort((x,y) => (y._sc - x._sc) || (x._g==="adopte"?0:1)-(y._g==="adopte"?0:1) || (x.c==="séance"?0:1)-(y.c==="séance"?0:1) || String(y.ds||y.d).localeCompare(String(x.ds||x.d)));
+  $("#all-count").textContent = rows.length ? `${rows.length} amendement${rows.length>1?"s":""}` : "Aucun amendement ne correspond.";
+  const cls = {adopte:"b-adopte", rejete:"b-rejete", autre:"b-autre"};
+  $("#all-res").innerHTML = rows.slice(0, allLim).map(r => `<article class="arow">
+    <div class="top">${r.u?`<a class="num" href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:`<span class="num">${esc(r.n)}</span>`}${r.dl?`<a class="dbt" href="${esc(r.dl)}" target="_blank" rel="noopener" title="Compte rendu des débats sur cet amendement">Débats</a>`:""}
+      ${r.ch==="S"?`<span class="badge b-senat">Sénat</span>`:r.ch==="N"?`<span class="badge b-senat">AN nouvelle lecture</span>`:""}<span class="badge ${cls[r._g]}">${esc(r.s||"—")}</span>${r._g==="adopte"&&!r.ch?`<span class="caduc" title="Le projet a été rejeté en 1re lecture le 4 novembre 2026 : les amendements adoptés à l'Assemblée sont tombés">caduc depuis le rejet du 4/11</span>`:""}<span class="theme">${esc(r.art)}${r.ch==="S"?"":" · "+esc(r.c)}</span>${r.ch?"":rapLinks(r)}</div>
+    <div class="meta">${esc(r.aut)}${r.g?" ("+esc(r.g)+")":""}${(r.ds||r.d)?" · "+fdate(r.ds||r.d):""}</div>
+    ${r.r ? `<p class="res"><b>En bref :</b> ${hl(r.r, q)}</p>` : ""}
+    ${(() => { const ps = passage(r, q); return ps ? `<p class="psg"><span>Passage contenant « ${esc(q)} » :</span> ${hl(ps, q)}</p>` : ""; })()}
+    ${!r.r ? `<p>${hl(snip(r.x || r.p, q), q)}</p>` : ""}</article>`).join("");
+  $("#all-more").classList.toggle("hidden", rows.length <= allLim);
+  const fd = m => new Date(m.maj).toLocaleString("fr-FR",{dateStyle:"long",timeStyle:"short"});
+  $("#all-src").textContent = ALL.meta ? `Sources : ${ALL.meta.source}, ${ALL.meta.total} amendements, mise à jour du ${fd(ALL.meta)}` + (ALL.metaN ? ` ; ${ALL.metaN.source}, ${ALL.metaN.total} amendements, mise à jour du ${fd(ALL.metaN)}` : "") + (ALL.metaS ? ` ; ${ALL.metaS.source}, ${ALL.metaS.total} amendements, mise à jour du ${fd(ALL.metaS)}.` : ".") : "";
+}
+function renderSearch(){
+  const q = $("#sq").value.trim();
+  $("#sq-clear").classList.toggle("hidden", !q);
+  document.body.classList.toggle("searching", !!q);
+  $("#sugg").innerHTML = SUGG.map(w => `<button class="chip" data-s="${esc(w)}" aria-pressed="${fold(q)===fold(w)}">${esc(w)}</button>`).join("");
+  const cterms = qterms(q);
+  const csc = a => relevance(fold([a.titre, a.cgi, a.num].join(" ")), fold(haystack(a)), q, cterms).score;
+  const rows = q ? AMDT.filter(a => matches(a,q)).map(a => (a._sc = csc(a), a)).sort((x,y)=> (y._sc - x._sc) || (x.statut==="adopte"?0:1)-(y.statut==="adopte"?0:1) || String(y.date||"").localeCompare(String(x.date||""))) : [];
+  $("#sel-sec").classList.add("hidden");
+  $("#s-count").textContent = ""; $("#s-results").innerHTML = "";
+  allLim = 30; renderAll();
+  const nm = q.match(/^(?:i-?)?(cf)?\s*-?\s*(\d{1,5})$/i);
+  const links = [];
+  if(nm) links.push([anUrl(!!nm[1], nm[2]), `Ouvrir l'amendement I-${nm[1]?"CF":""}${nm[2]} sur le site de l'Assemblée`]);
+  if(q && !nm) links.push([`https://www.google.com/search?q=${encodeURIComponent('site:assemblee-nationale.fr/dyn/17/amendements/3210A "'+q+'"')}`, `Tous les amendements du PLF 2027 mentionnant « ${q} »`]);
+  links.push([AN_LISTE, "Liste complète des amendements de la 1re partie (séance)"]);
+  links.push([AN_LISTE + "&sort=Adopt%C3%A9", "Amendements adoptés en premier"]);
+  links.push([AN_DOSSIER, "Dossier législatif du PLF 2027"]);
+  $("#an-box").innerHTML = `<h4>Sur le site de l'Assemblée nationale</h4>` + links.map(([u,t]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("");
+}
+function renderThemes(){
+  const counts = {}; AMDT.forEach(a => counts[a.theme] = (counts[a.theme]||0)+1);
+  const keys = Object.keys(THEMES).filter(k => counts[k]);
+  $("#themes").innerHTML = `<button class="chip" aria-pressed="${!theme}" data-t="">Tous (${AMDT.length})</button>` +
+    keys.map(k => `<button class="chip" aria-pressed="${theme===k}" data-t="${k}">${THEMES[k]} (${counts[k]})</button>`).join("");
+}
+function renderList(){
+  const q = $("#q").value.trim().toLowerCase(), st = $("#f-statut").value, tri = $("#f-tri").value;
+  let rows = AMDT.filter(a => (!theme || a.theme===theme) && (!st || a.statut===st) &&
+    matches(a,q));
+  rows.sort(tri==="article" ? (x,y)=>artNum(x)-artNum(y) || String(x.num).localeCompare(y.num) : (x,y)=>String(y.date||"").localeCompare(String(x.date||"")));
+  $("#count").textContent = rows.length + (rows.length>1?" amendements":" amendement");
+  if(!rows.length){ $("#list").innerHTML = `<div class="empty">${AMDT.length ? "Aucun amendement ne correspond à ces filtres." : "Aucun amendement enregistré pour l'instant."}</div>`; return; }
+  $("#list").innerHTML = rows.map(a => cardHtml(a,"")).join("");
+}
+let fdTheme="";
+function renderActus(){
+  const q = fold($("#fq").value.trim());
+  const rows = [...ACTUS].sort((x,y)=>String(y.date).localeCompare(String(x.date)));
+  $("#n-actu").textContent = rows.length;
+  const counts={}; rows.forEach(a=>counts[a.theme]=(counts[a.theme]||0)+1);
+  $("#fd-th").innerHTML = `<button class="chip" data-fth="" aria-pressed="${!fdTheme}">Toutes (${rows.length})</button>` + Object.keys(THEMES).filter(k=>counts[k]).map(k=>`<button class="chip" data-fth="${k}" aria-pressed="${fdTheme===k}">${THEMES[k]} (${counts[k]})</button>`).join("");
+  const strip = h => String(h||"").replace(/<[^>]+>/g," ");
+  const vis = rows.filter(a => (!fdTheme || a.theme===fdTheme) && (!q || fold([a.titre,strip(a.resume||a.texte),a.retenir,(a.refs||[]).join(" "),a.sourceTitre].join(" ")).includes(q)));
+  $("#actus").innerHTML = vis.length ? vis.map(a => `<button class="fd-it" data-fd="${esc(a.id)}">
+      <span class="d">${fdate(a.date)} · ${esc(THEMES[a.theme]||"Actualité")}</span>
+      <b>${esc(a.titre)}</b><small>${esc(a.retenir || a.texte || "")}</small></button>`).join("")
+    : `<div class="empty">${rows.length ? "Aucune actualité ne correspond." : "Pas encore d'actualité."}</div>`;
+}
+function openActu(id){
+  const a = ACTUS.find(x=>x.id===id); if(!a) return;
+  const url = safeUrl(a.source);
+  const resume = a.resume ? String(a.resume).replace(/<(?!\/?(p|b|i|ul|li|span)( class="ref")?>)[^>]*>/g,"") : `<p>${esc(a.texte||"")}</p>`;
+  $("#fd-detail").innerHTML = `<div class="fd-detail">
+    <button class="back" data-fdback>← Toutes les actualités</button>
+    <div class="brief-date">${fdate(a.date)} · ${esc(THEMES[a.theme]||"Actualité")}</div>
+    <h2>${esc(a.titre)}</h2>
+    <div class="meta">${esc(a.sourceTitre||"")}</div>
+    <div class="sect">Fiche</div><div class="resume">${resume}</div>
+    ${a.retenir?`<div class="retenir"><div class="bt">À retenir pour le conseil</div>${esc(a.retenir)}</div>`:""}
+    ${(a.refs||[]).length?`<div class="sect">Références</div><ul class="refs">${a.refs.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>`:""}
+    ${(a.amdts||[]).length?`<div class="sect">Amendements liés</div><div class="chips" style="flex-wrap:wrap">${a.amdts.map(k=>`<button class="chip" data-goto="${esc(k)}">${esc(k)} →</button>`).join("")}</div>`:""}
+    ${(a.cards||[]).length?`<div class="sect">Cartes</div>${a.cards.map(c=>`<details class="fcard"><summary>${esc(c.q)}</summary><div>${String(c.a||"").replace(/<(?!\/?(p|b|i|ul|li)>)[^>]*>/g,"")}</div></details>`).join("")}`:""}
+    ${(a.qcm||[]).length?`<div class="sect">Quiz</div>${a.qcm.map((q,i)=>`<div class="quiz" data-qz="${i}"><div class="q">${esc(q.q)}</div>${q.o.map((o,j)=>`<button data-qo="${j}">${esc(o)}</button>`).join("")}<div class="e hidden">${esc(q.e||"")}</div></div>`).join("")}`:""}
+    ${url?`<div class="an-links" style="margin-top:18px"><a href="${esc(url)}" target="_blank" rel="noopener">Lire l'article original — ${esc(a.sourceTitre||"source")}</a></div>`:""}
+  </div>`;
+  $("#fd-detail").dataset.id = id;
+  $("#fd-list").classList.add("hidden"); $("#fd-detail").classList.remove("hidden");
+  showPane("actu"); window.scrollTo({top:$(".tabs").offsetTop-10});
+}
+function closeActu(){ $("#fd-detail").classList.add("hidden"); $("#fd-list").classList.remove("hidden"); }
+function renderMeta(){
+  if(!META){ return; }
+  $("#st-title").textContent = META.titre || "État du texte";
+  $("#st-text").textContent = META.texte || "";
+  const al = $("#st-alert"); if(META.alerte){ al.textContent = META.alerte; al.classList.remove("hidden"); } else al.classList.add("hidden");
+  $("#st-upd").textContent = META.majLe ? "Dernière mise à jour : " + new Date(META.majLe).toLocaleString("fr-FR",{dateStyle:"long",timeStyle:"short"}) : "";
+  const steps = Array.isArray(META.etapes) ? META.etapes : [];
+  $("#timeline").innerHTML = steps.map(s => `<div class="step ${s.etat==="fait"?"done":s.etat==="encours"?"now":""}"><b>${esc(s.date)}</b>${esc(s.label)}</div>`).join("");
+}
+function showPane(name){
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.tab===name));
+  if(name==="search" && !$("#sq").value.trim()) setTimeout(()=>{ window.scrollTo({top:$("#sq").getBoundingClientRect().top+window.scrollY-20,behavior:"smooth"}); $("#sq").focus(); },50);
+  ["brief","search","amdt","actu"].forEach(p => $("#pane-"+p).classList.toggle("hidden", p!==name));
+}
+function gotoAmdt(q){ $("#sq").value=q; renderSearch(); showPane("search"); window.scrollTo({top:$(".tabs").offsetTop-10,behavior:"smooth"}); }
+let BRIEFS = [];
+function briefHtml(b){
+  const items = Array.isArray(b.items)?b.items:[];
+  return `<div class="brief"><div class="brief-date">${b.date?new Date(b.date+"T08:00:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}):""}</div>
+    <h2>${esc(b.titre||"Le point du matin")}</h2>${b.intro?`<p class="intro">${esc(b.intro)}</p>`:""}
+    <ol>${items.map(i=>`<li>${esc(i.phrase)}${i.num?`<span class="ref"><a data-goto="${esc(i.cle||i.num)}">${esc(i.num)}</a></span>`:""}</li>`).join("")}</ol></div>`;
+}
+function renderBriefs(){
+  const rows=[...BRIEFS].sort((x,y)=>String(y.date).localeCompare(String(x.date)));
+  $("#brief-now").innerHTML = rows.length ? briefHtml(rows[0]) : `<div class="empty">Le premier point du matin arrive demain.</div>`;
+  $("#past").classList.toggle("hidden", rows.length<2);
+  $("#brief-past").innerHTML = rows.slice(1,15).map(briefHtml).join("");
+}
+function render(){ $("#n-amdt").textContent = AMDT.length; renderThemes(); renderList(); renderSearch(); }
+
+document.addEventListener("click", e => {
+  const r = e.target.closest("[data-goto]"); if(r){ e.preventDefault(); gotoAmdt(r.dataset.goto); return; }
+  const fd = e.target.closest("[data-fd]"); if(fd){ openActu(fd.dataset.fd); return; }
+  if(e.target.closest("[data-fdback]")){ closeActu(); return; }
+  const fth = e.target.closest("[data-fth]"); if(fth){ fdTheme = fth.dataset.fth; renderActus(); return; }
+  const qo = e.target.closest("[data-qo]"); if(qo){ const box = qo.closest(".quiz"); if(box.dataset.done) return; box.dataset.done="1";
+    const a = ACTUS.find(x=>x.id===$("#fd-detail").dataset.id); const q = a.qcm[+box.dataset.qz];
+    box.querySelectorAll("[data-qo]").forEach(b=>{ const j=+b.dataset.qo; if(j===q.c) b.classList.add("ok"); else if(b===qo) b.classList.add("ko"); });
+    box.querySelector(".e").classList.remove("hidden"); return; }
+  const af = e.target.closest("[data-af]"); if(af){ allF = af.dataset.af; allLim = 30; renderAll(); return; }
+  const al = e.target.closest("[data-al]"); if(al){ allL = al.dataset.al; allLim = 30; renderAll(); return; }
+  if(e.target.closest("#all-more")){ allLim += 30; renderAll(); return; }
+  const sg = e.target.closest("[data-s]"); if(sg){ $("#sq").value = sg.dataset.s; renderSearch(); return; }
+  if(e.target.closest("#sq-clear")){ $("#sq").value=""; renderSearch(); $("#sq").focus(); return; }
+  const c = e.target.closest(".chip"); if(c){ theme = c.dataset.t; render(); return; }
+  const t = e.target.closest(".tab"); if(t){
+    document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b===t));
+    if(t.dataset.tab==="actu") closeActu();
+    showPane(t.dataset.tab);
+  }
+});
+["#q","#f-statut","#f-tri"].forEach(s => $(s).addEventListener("input", renderList));
+$("#fq").addEventListener("input", renderActus);
+$("#sq").addEventListener("input", () => { clearTimeout(sTimer); sTimer = setTimeout(renderSearch, 80); if($("#pane-search").classList.contains("hidden")) showPane("search"); });
+$("#sq").addEventListener("focus", () => { if($("#sq").value.trim()) showPane("search"); });
+$("#sq").addEventListener("keydown", e => { if(e.key==="Enter"){ e.preventDefault(); renderSearch(); showPane("search"); $("#sq").blur(); window.scrollTo({top:$(".tabs").offsetTop-10,behavior:"smooth"}); } });
+
+(function init(){
+  const V = window.VEILLE || {};
+  META = V.meta || null; AMDT = Array.isArray(V.amendements) ? V.amendements : [];
+  BRIEFS = Array.isArray(V.briefs) ? V.briefs : []; ACTUS = Array.isArray(V.actus) ? V.actus : [];
+  if(!META){ $("#st-title").textContent = "Données indisponibles"; $("#st-text").textContent = "Le fichier de la veille (data.js) n'a pas pu être chargé."; }
+  renderMeta(); render(); renderActus(); renderBriefs();
+  setTimeout(() => { if(!ALLp) loadAll(); }, 1200);
+  const h = location.hash.slice(1); if(["brief","search","amdt","actu"].includes(h)) showPane(h);
+  window.addEventListener("pagehide", markSeen);
+  document.addEventListener("visibilitychange", () => { if(document.visibilityState==="hidden") markSeen(); });
+})();
+</script>
+</body>
+</html>

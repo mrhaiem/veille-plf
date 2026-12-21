@@ -1,0 +1,371 @@
+#!/usr/bin/env python3
+"""Construit texte_adopte.json : texte définitif du PLF 2027 (T.A. n° 413, lecture définitive à l'AN,
+18 décembre 2026) découpé en blocs, et tous les amendements adoptés qui l'ont construit, rattachés
+chacun à l'endroit du texte qu'ils ont modifié.
+
+Amendements retenus :
+- Sénat, 1re lecture (texte n° 155) : tous les amendements et sous-amendements au sort « Adopté » ;
+- Assemblée, nouvelle lecture (texte n° 3609) : les amendements retenus par le Gouvernement dans les
+  deux engagements de responsabilité (art. 49, al. 3) des 11 et 14 décembre (listes publiées par l'AN).
+Le texte de 1re lecture de l'AN ayant été rejeté (1re partie rejetée le 4 novembre), aucun amendement
+de cette lecture ne subsiste dans le texte.
+
+Rattachement :
+1. article : numéro de navette (« ART. 2 TER », « Article 13 ») ; pour un article additionnel
+   (« après l'article 13 »), l'article de la navette qu'il a créé est retrouvé par la similitude de
+   son dispositif avec le texte des articles « 13 bis », « 13 ter »… ; à défaut (article supprimé
+   depuis), par l'ordre d'adoption ;
+2. alinéa : les mots du dispositif (fenêtres de 6 mots) retrouvés dans le texte de l'article ;
+   à défaut, pour l'AN, le numéro d'alinéa cité (les numéros d'alinéas du texte définitif sont ceux
+   du texte n° 3609) ; à défaut, l'intitulé de l'article.
+
+Usage : python scripts/build_texte_adopte.py --sources [sortie.json]   (tout refaire depuis sources/)
+        python scripts/build_texte_adopte.py blocs.json senat_adoptes.json an3609.json [complements.json …] sortie.json
+"""
+import html, json, re, sys
+from collections import defaultdict
+
+# Listes des amendements retenus par le Gouvernement en nouvelle lecture (49.3)
+# 1re partie : lettre du 11 décembre 2026 ; 2de partie et ensemble : lettre du 14 décembre 2026.
+RETENUS_P1 = """1876 1837 438 1871 1847 1872 1256 1261 1638 1639 1688 1829 1869 1870 1692 1853 1695 1845 1868 1703
+1824 1854 1710 1834 1713 1822 1721 1772 1776 1777 1778 1814 1812 1779 1832 1835 1833 1855 1780 1781 1782 1783 1816
+1785 1817 1786 1818 1819 1820 1856 1857 1858 1859 1821 1788 1789 1790 1346 1860 1791 1873 1842 1810 1823 1792 1793
+1794 1795 1840 1796 1797 1798 1861 1851 1862 1843 1826 1825 1852 1846 1863 1811 1864 1799 1800 1865 1802 1803 1849
+1804 1838 1844 1828 1827 1830 1805 1806 1831 1841 1839 1808 1809 819 1836 1490 1607 1815 139 1489 1784 1491 119 1813
+1807 1848 1866 133 1364 153 1371 1875 1850""".split()
+RETENUS_P2 = """1938 1951 1939 1910 1920 1940 1909 1921 1902 1941 1929 1911 1942 1933 1904 1917 1901 1903 1912 1930 1914 1915
+1916 1906 1936 1945 1919 1923 1492 1922 1925 1926 1905 1924 1927 1928 1944 1918 1883 1948 1949 1884 1895 1879 1880
+1898 1885 1943 1931 1932 1893 1894 1882 1881 1877 1887 1878 1896 1950 1934 1891 1892 1907 1946 1908 1899 1888 1900
+1935 1889 1890 1886 1897""".split()
+
+# Retenus dans les listes mais déclarés irrecevables après publication (art. 45 de la Constitution,
+# « entonnoir ») : ils ne figurent pas dans le texte.
+EXCLUS = {"1607", "1841", "1843"}
+
+ORD = ["", "bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "nonies", "decies", "undecies",
+       "duodecies", "terdecies", "quaterdecies", "quindecies", "sexdecies", "septdecies", "octodecies", "novodecies",
+       "vicies", "unvicies", "duovicies", "tervicies", "quatervicies", "quinvicies", "sexvicies", "septvicies"]
+ETATS = {"57": "état a", "58": "état b", "59": "état c", "60": "état d", "62": "état e", "61": "état g"}
+
+
+def clean(h):
+    """HTML -> texte, paragraphes séparés par \n."""
+    h = h or ""
+    h = re.sub(r"(?i)<\s*(br|/p|/div|/li|/tr|/h\d)\s*/?>", "\n", h)
+    h = re.sub(r"(?i)</t[dh]>", " ", h)
+    t = html.unescape(re.sub(r"<[^>]+>", "", h)).replace("\xa0", " ").replace("\u202f", " ")
+    t = "\n".join(re.sub(r"[ \t]+", " ", x).strip() for x in t.split("\n"))
+    return re.sub(r"\n{2,}", "\n", t).strip()
+
+
+def norm(t):
+    t = html.unescape(t).lower().replace("\xa0", " ").replace("\u202f", " ")
+    t = t.replace("’", "'").replace("‘", "'").replace("‑", "-").replace("–", "-").replace("œ", "oe")
+    return re.findall(r"[0-9a-zà-ÿ]+", t)
+
+
+def block_text(b):
+    t = re.sub(r"<[^>]+>", " ", b.get("h", ""))
+    for r in b.get("rows") or []:
+        t += " " + " ".join(re.sub(r"<[^>]+>", " ", c["h"]) for c in r)
+    return t
+
+
+def nav_key(s):
+    """« ART. 2 TER » / « Article 13 » / « Article 82 octies A » -> « 2 ter » ; « liminaire »."""
+    s = re.sub(r"\s+", " ", s or "").strip()
+    m = re.search(r"(liminaire|premier|1er|\d+)((?:\s+(?:%s))?)((?:\s+[A-Z]\b)?)" % "|".join(o for o in ORD if o), s, re.I)
+    if not m:
+        return ""
+    n = m.group(1).lower()
+    n = "1" if n in ("premier", "1er") else n
+    return " ".join(x for x in (n, m.group(2).strip().lower(), m.group(3).strip().upper()) if x)
+
+
+def windows(words, k=6):
+    return {" ".join(words[i:i + k]) for i in range(0, max(0, len(words) - k + 1))}
+
+
+def main(blocks_path, senat_path, an_path, *rest):
+    out_path = rest[-1]
+    blocks = json.load(open(blocks_path, encoding="utf-8"))
+    senat = json.load(open(senat_path, encoding="utf-8"))
+    an = json.load(open(an_path, encoding="utf-8"))
+    for cp in rest[:-1]:
+        an.update(json.load(open(cp, encoding="utf-8")))
+
+    # grands tableaux (états A à G) : un bloc par mission / rubrique, pour placer les amendements de crédits
+    split = []
+    for b in blocks:
+        rows = b.get("rows") or []
+        if b["t"] == "al" and len(rows) > 30:
+            groups, cur = [], []
+            for r in rows:
+                first = r[0]["h"] if r else ""
+                bold = first.startswith("<b>") and len(r) >= 2 and re.search(r"\d", " ".join(c["h"] for c in r[1:]))
+                if bold and cur and any(len(x) >= 2 for x in cur):
+                    groups.append(cur); cur = []
+                cur.append(r)
+            if cur:
+                groups.append(cur)
+            for k, g in enumerate(groups):
+                nb = {"t": "al", "n": b.get("n") if k == 0 else None, "h": b["h"] if k == 0 else "", "rows": g}
+                if b.get("tag") and k == 0:
+                    nb["tag"] = b["tag"]
+                if k:
+                    nb["cont"] = 1
+                split.append(nb)
+        else:
+            split.append(b)
+    blocks = split
+
+    # articles de la navette -> indice du bloc d'intitulé et blocs de l'article
+    art_of_nav, art_blocks, order = {}, defaultdict(list), []
+    cur = None
+    for i, b in enumerate(blocks):
+        if b["t"] == "art":
+            cur = i
+            order.append(i)
+            for nv in b.get("nav") or []:
+                art_of_nav.setdefault(nv, i)
+        elif cur is not None and b["t"] == "al":
+            art_blocks[cur].append(i)
+    words = {i: norm(block_text(blocks[i])) for i in range(len(blocks))}
+    wins = {i: windows(w) for i, w in words.items()}
+    art_words = {a: set(w for j in art_blocks[a] for w in words[j]) for a in order}
+
+    def base_of(nv):
+        return nv.split()[0] if nv else ""
+
+    def additional_candidates(after):
+        """Articles de la navette placés après l'article « after » et portant le même numéro de base
+        (« 13 bis », « 13 ter »…, « 82 nonies A »…)."""
+        base = after.split()[0] if after else ""
+        start = art_of_nav.get(after)
+        res = []
+        if start is None:
+            return res
+        k = order.index(start) + 1
+        while k < len(order):
+            i = order[k]
+            nav = blocks[i].get("nav") or []
+            if not nav or nav[0].split()[0] != base:
+                break
+            res.append((nav[0], i))
+            k += 1
+        return res
+
+    _aw = {}
+
+    def art_wins(a):
+        if a not in _aw:
+            _aw[a] = set().union(*[wins[j] for j in art_blocks[a]]) if art_blocks[a] else set()
+        return _aw[a]
+
+    def similarity(disp_words, a):
+        s = set(w for w in disp_words if len(w) > 3)
+        if not s or not art_words.get(a):
+            return 0.0
+        return len(s & art_words[a]) / len(s)
+
+    def locate(a, disp, ch):
+        """Bloc précis dans l'article a (indice de bloc) et précision."""
+        if a is None:
+            return None, ""
+        # le gage (« La perte de recettes… est compensée… ») est commun à des centaines d'amendements
+        dn = "\n".join(x for x in disp.split("\n") if not re.search(r"perte de recettes|due concurrence|taxe additionnelle|Pour compenser", x, re.I))
+        w = norm(dn)
+        dw = windows(w)
+        best, score = None, 0
+        for j in art_blocks[a]:
+            hits = len(dw & wins[j])
+            if hits > score:
+                best, score = j, hits
+        if best is not None and score >= 2:
+            return best, "texte"
+        if ch == "AN":
+            m = re.search(r"alin[ée]as?\s+(\d+)", dn)
+            if m:
+                n = int(m.group(1))
+                cand = [j for j in art_blocks[a] if blocks[j].get("n") and blocks[j]["n"] <= n]
+                if cand:
+                    j = max(cand, key=lambda j: blocks[j]["n"])
+                    return j, "alinea" if blocks[j]["n"] == n else "alinea~"
+        return a, "article"
+
+    amdts = []
+
+    # ---------------------------------------------------------------- Sénat
+    pending_add = defaultdict(list)
+    for x in senat:
+        sub = x.get("Subdivision", "")
+        disp = clean(x.get("Dispositif", ""))
+        num = x.get("Numéro", "").strip()
+        rec = {"ch": "S", "num": num, "sa": x.get("Nature", "").strip().startswith("S/"),
+               "aut": re.sub(r"\s+", " ", x.get("Auteur", "")).strip(), "nom": x.get("Au nom de", "").strip(),
+               "d": x.get("Date de saisie du sort", "")[:16], "u": ("https:" + x["Url amendement"]) if x.get("Url amendement", "").startswith("//") else x.get("Url amendement", ""),
+               "x": clean(x.get("Objet", "")), "p": disp, "sub": sub}
+        m_etat = re.search(r"\(État ([A-G])", sub)
+        m_add = re.search(r"(?:art\. add\.|Article additionnel)\s+(après|avant)\s+(?:l['’])?article\s+(.+)$", sub, re.I)
+        if m_etat:
+            a = art_of_nav.get("état " + m_etat.group(1).lower())
+        elif m_add:
+            pending_add[(m_add.group(1).lower(), nav_key(m_add.group(2)))].append(rec)
+            continue
+        else:
+            a = art_of_nav.get(nav_key(sub))
+        rec["a"] = a
+        amdts.append(rec)
+
+    # ---------------------------------------------------------------- AN nouvelle lecture
+    pending_an_add = defaultdict(list)
+    retenus = [(n, 1) for n in RETENUS_P1] + [(n, 2) for n in RETENUS_P2]
+    seen = set()
+    for n, part in retenus:
+        if n in seen or n in EXCLUS:
+            continue
+        seen.add(n)
+        v = an.get(n)
+        if not v:
+            print("!! amendement AN absent des données :", n)
+            continue
+        art = v.get("art", "")
+        aut = html.unescape(v.get("aut", "")).replace("\xa0", " ")
+        rec = {"ch": "AN", "num": n, "aut": re.sub(r"\s+", " ", aut).strip(), "nom": "",
+               "d": "2026-12-11" if part == 1 else "2026-12-14",
+               "u": f"https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/{n}",
+               "x": clean(v.get("e", "")), "p": clean(v.get("p", "")), "sub": art}
+        k = nav_key(art)
+        if re.match(r"(?i)^(après|avant)", art):
+            pending_an_add[(art.split()[0].lower().replace("è", "e"), k)].append(rec)
+            continue
+        a = art_of_nav.get(ETATS[k]) if k in ETATS and re.search(r"(?i)mission|programme|crédits|autorisations d.engagement|ligne", rec["p"][:400]) else art_of_nav.get(k)
+        if a is None:
+            a = art_of_nav.get(k)
+        rec["a"] = a
+        amdts.append(rec)
+
+    # ---------------------------------------------------------------- articles additionnels
+    def place_additional(groups, ch):
+        for (pos, after), recs in groups.items():
+            cands = additional_candidates(after)
+            taken = defaultdict(int)
+            unplaced = []
+            for r in sorted(recs, key=lambda r: r["d"]):
+                dw = windows(norm(r["p"]))
+                scored = sorted(((len(dw & art_wins(c[1])), similarity(norm(r["p"]), c[1]), c) for c in cands), key=lambda t: (t[0], t[1]), reverse=True)
+                if scored and (scored[0][0] >= 3 or (scored[0][0] >= 1 and scored[0][1] >= 0.6)):
+                    best = scored[0][2]
+                    r["a"] = best[1]; taken[best[1]] += 1
+                else:
+                    unplaced.append(r)
+            # articles créés puis supprimés : pas de texte, on suit l'ordre d'adoption
+            free = [c for c in cands if blocks[c[1]].get("supp") and not taken[c[1]]] if ch == "S" else []
+            free.sort(key=lambda c: ORD.index(c[0].split()[1]) if len(c[0].split()) > 1 and c[0].split()[1] in ORD else 99)
+            groups_txt = []
+            for r in unplaced:
+                key = " ".join(norm(r["p"])[:40])
+                same = next((g for g in groups_txt if g[0] == key), None)
+                if same:
+                    same[1].append(r)
+                else:
+                    groups_txt.append((key, [r]))
+            for key, rs in groups_txt:
+                if free:
+                    nv, i = free.pop(0)
+                    for r in rs:
+                        r["a"] = i; r["approx"] = 1
+                else:
+                    i = art_of_nav.get(after)
+                    for r in rs:
+                        r["a"] = i; r["approx"] = 1
+            for r in recs:
+                r["add"] = 1
+                amdts.append(r)
+
+    place_additional(pending_add, "S")
+    place_additional(pending_an_add, "AN")
+
+    # ---------------------------------------------------------------- alinéa précis
+    for r in amdts:
+        a = r.get("a")
+        if a is None:
+            r["b"] = None; r["prec"] = ""
+            continue
+        if re.match(r"(?i)^\s*(I\.\s*–\s*)?supprimer cet article", r["p"]) or r.get("add") and blocks[a].get("supp"):
+            r["b"], r["prec"] = a, "article"
+            continue
+        if r.get("add") and not r.get("approx"):
+            r["b"], r["prec"] = a, "creation"   # l'amendement a créé l'article entier
+            continue
+        b, prec = locate(a, r["p"], r["ch"])
+        r["b"], r["prec"] = b, prec
+
+    # sous-amendements : placés au même endroit que l'amendement qu'ils modifient, s'il a été adopté
+    by_num = {}
+    for r in amdts:
+        if not r.get("sa"):
+            by_num.setdefault((r["ch"], re.sub(r"\s*rect.*$", "", r["num"]).strip()), r)
+    for r in amdts:
+        if r.get("sa"):
+            m = re.search(r"amendement\s+n°\s*([IA]{1,2}-\d+|\d+)", r["p"] + " " + r["x"], re.I)
+            par = by_num.get((r["ch"], m.group(1).upper())) if m else None
+            if par and par.get("b") is not None:
+                r["b"], r["a"], r["prec"] = par["b"], par.get("a"), par.get("prec", "")
+                r["par"] = par["num"]
+                r.pop("approx", None)
+
+    # sortie compacte
+    out_amdts = []
+    for r in amdts:
+        o = {k: r[k] for k in ("ch", "num", "aut", "nom", "d", "u", "x", "p", "sub") if r.get(k)}
+        o["b"] = r.get("b")
+        o["a"] = r.get("a")
+        if r.get("prec"):
+            o["prec"] = r["prec"]
+        if r.get("sa"):
+            o["sa"] = 1
+        if r.get("approx"):
+            o["approx"] = 1
+        if r.get("add"):
+            o["add"] = 1
+        if r.get("par"):
+            o["par"] = r["par"]
+        out_amdts.append(o)
+    for b in blocks:
+        for k in ("tag",):
+            if not b.get(k):
+                b.pop(k, None)
+    meta = {"titre": "Loi de finances pour 2027 — texte définitif",
+            "source": "Assemblée nationale, texte adopté n° 413 (lecture définitive, 18 décembre 2026), version provisoire",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+            "pdf": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"}
+    json.dump({"meta": meta, "blocks": blocks, "amdts": out_amdts}, open(out_path, "w", encoding="utf-8"),
+              ensure_ascii=False, separators=(",", ":"))
+    from collections import Counter
+    print("amendements :", len(out_amdts), Counter(r["ch"] for r in out_amdts))
+    print("précision :", Counter((r["ch"], r.get("prec", "")) for r in out_amdts))
+    print("non rattachés :", [r["num"] for r in out_amdts if r.get("b") is None][:40])
+
+
+def regen(out="texte_adopte.json"):
+    """Tout refaire à partir du dossier sources/ (PDF du texte adopté et amendements archivés)."""
+    import gzip, os, tempfile
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import parse_texte_adopte
+    d = json.load(gzip.open("sources/amendements_texte_adopte.json.gz", "rt", encoding="utf-8"))
+    tmp = tempfile.mkdtemp()
+    paths = {}
+    for k in ("an3609_retenus", "an_fiches_xml", "senat_adoptes"):
+        paths[k] = os.path.join(tmp, k + ".json")
+        json.dump(d[k], open(paths[k], "w", encoding="utf-8"), ensure_ascii=False)
+    blocs = os.path.join(tmp, "blocs.json")
+    parse_texte_adopte.main("sources/ta413_provisoire.pdf", blocs)
+    main(blocs, paths["senat_adoptes"], paths["an3609_retenus"], paths["an_fiches_xml"], out)
+
+
+if __name__ == "__main__":
+    if sys.argv[1:2] == ["--sources"]:
+        regen(*sys.argv[2:])
+    else:
+        main(*sys.argv[1:])
