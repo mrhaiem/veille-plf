@@ -110,6 +110,19 @@ body.f-S .am.AN, body.f-AN .am.S{display:none}
 body.f-S .row.has.an-only .txt, body.f-AN .row.has.s-only .txt{border-left-color:transparent}
 footer{max-width:1480px;margin:0 auto;padding:16px 20px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .load{padding:60px 0;color:var(--muted);text-align:center}
+.chg{background:rgba(198,0,118,.09);border-bottom:2px solid rgba(198,0,118,.55);cursor:pointer;transition:background .15s}
+.chg.s{background:rgba(29,78,137,.08);border-bottom-color:rgba(29,78,137,.55)}
+.chg.part{border-bottom-style:dashed}
+.chg.on{background:rgba(198,0,118,.30);box-shadow:0 0 0 2px rgba(198,0,118,.30)}
+.chg.s.on{background:rgba(29,78,137,.26);box-shadow:0 0 0 2px rgba(29,78,137,.26)}
+del .chg,.chg.del{text-decoration:line-through}
+#wire{position:absolute;left:0;top:0;pointer-events:none;z-index:15;overflow:visible}
+#wire path{fill:none;stroke-width:2}
+.am.on{box-shadow:0 0 0 2px rgba(198,0,118,.35)}
+.am.S.on{box-shadow:0 0 0 2px rgba(29,78,137,.35)}
+.am .psg{display:block;width:100%;text-align:left;background:var(--soft);border:0;border-left:2px solid var(--an);padding:5px 8px;margin:6px 0 2px;font:italic 13px/1.45 "Source Serif 4",Georgia,serif;color:var(--ink);cursor:pointer}
+.am.S .psg{border-left-color:var(--sen)}
+.am .psg b{font:600 10.5px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-style:normal;color:var(--muted);display:block;margin-bottom:3px}
 mark{background:#ffe066;color:inherit;padding:0 1px}
 @media (max-width:700px){
   .bar{position:static}
@@ -139,7 +152,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
   <h1>Loi de finances pour 2027 : le texte adopté et les amendements qui l'ont construit</h1>
   <p class="sub">Texte adopté en lecture définitive par l'Assemblée nationale le 18 décembre 2026 (<a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance" target="_blank" rel="noopener">T.A. n° 413</a>, version provisoire), avant décision du Conseil constitutionnel et promulgation. Chaque amendement adopté est placé en face du passage qu'il a modifié, avec son exposé des motifs.</p>
   <div class="stats" id="stats"></div>
-  <div class="legend"><span><span class="otag S1">S1</span>rédaction issue du Sénat (1re lecture)</span><span><span class="otag ANNL">AN NL</span>rédaction issue de l'Assemblée (nouvelle lecture)</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
+  <div class="legend"><span><span class="otag S1">S1</span>rédaction issue du Sénat (1re lecture)</span><span><span class="otag ANNL">AN NL</span>rédaction issue de l'Assemblée (nouvelle lecture)</span><span><span class="chg" style="cursor:default">mots surlignés</span> : passage ajouté ou modifié par un amendement ; survolez une carte (ou le passage) pour voir la flèche qui les relie.</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
 </div>
 <div class="bar"><div class="in">
   <button class="chip toc-btn" id="tocb" aria-pressed="false">Sommaire</button>
@@ -182,8 +195,12 @@ function amHtml(a, i){
   else if (a.approx) note = "Article additionnel : emplacement déduit de l'ordre d'adoption (article supprimé ou réécrit depuis).";
   else if (a.prec === "article" && !/^\s*(I\.\s*–\s*)?Supprimer cet article/i.test(a.p || "")) note = "Placé en tête d'article : passage réécrit ou supprimé depuis.";
   else if (a.prec === "alinea~") note = "Placé à l'alinéa le plus proche de celui cité par l'amendement.";
+  else if (a.prec === "texte" || a.prec === "alinea") note = "Alinéa modifié ; les mots exacts n'ont pas pu être isolés.";
+  const lab = { new: "Passage ajouté ou modifié", del: "Passage supprimé (visible avec « Passages supprimés »)", part: "Passage approché (réécrit depuis)", pos: "Repère dans le texte", old: "Passage visé" }[a.pk] || "";
+  const psg = a.pt ? `<button class="psg" data-psg="${i}"><b>${lab}</b>« ${esc(a.pt)}${a.pt.length >= 220 ? "…" : ""} »</button>` : "";
   return `<div class="am ${a.ch}" id="am-${i}">
     <div class="h"><span class="ch">${ch}</span><a class="nb" href="${esc(a.u)}" target="_blank" rel="noopener">${a.sa ? "Sous-amdt " : "Amdt "}${esc(num)}</a>${a.par ? `<span class="au">à l'amdt ${esc(a.par)}</span>` : ""}<span class="au">${esc(aut)}${nom}</span></div>
+    ${psg}
     <div class="x cl">${x}</div>
     <button class="more" data-more>Lire tout l'exposé</button>
     <details><summary>Dispositif</summary><div>${esc(a.p || "")}</div></details>
@@ -246,6 +263,7 @@ function render(){
   close();
   $("#doc").innerHTML = h;
   $("#toc").innerHTML = toc;
+  document.querySelectorAll("#doc .chg[data-a]").forEach(e => { if (e.dataset.a.split(" ").every(k => D.amdts[+k] && D.amdts[+k].ch === "S")) e.classList.add("s"); });
 }
 
 function buildIndex(){
@@ -304,7 +322,78 @@ function go(id){
   $("#res").hidden = true; $("#toc").classList.remove("open"); $("#tocb").setAttribute("aria-pressed", "false");
 }
 
+// ------------------------------------------------------------- flèche carte -> passage modifié
+let ACTIVE = null, PINNED = null;
+function spansOf(k){ return [...document.querySelectorAll(`.chg[data-a~="${k}"]`)]; }
+function wireSvg(){
+  let w = document.getElementById("wire");
+  if (!w){
+    w = document.createElementNS("http://www.w3.org/2000/svg", "svg"); w.id = "wire";
+    w.innerHTML = `<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><g></g>`;
+    document.body.appendChild(w);
+  }
+  w.setAttribute("width", document.documentElement.scrollWidth); w.setAttribute("height", document.documentElement.scrollHeight);
+  return w;
+}
+function clearWire(){
+  const w = document.getElementById("wire"); if (w) w.querySelector("g").innerHTML = "";
+  document.querySelectorAll(".chg.on,.am.on").forEach(e => e.classList.remove("on"));
+}
+function activate(k){
+  clearWire(); ACTIVE = k; if (k === null) return;
+  const card = document.getElementById("am-" + k); const sp = spansOf(k);
+  if (card) card.classList.add("on");
+  sp.forEach(e => e.classList.add("on"));
+  if (!card || !sp.length || window.innerWidth < 1100) return;
+  const vis = sp.filter(e => e.offsetParent !== null && e.getClientRects().length);
+  if (!vis.length) return;
+  const w = wireSvg(), g = w.querySelector("g"), sx = window.scrollX, sy = window.scrollY;
+  const cr = card.getBoundingClientRect();
+  const col = card.classList.contains("S") ? "#1d4e89" : "#c60076";
+  const x0 = cr.left - 4 + sx, y0 = cr.top + 18 + sy;
+  // une flèche par passage (au plus 6), vers la fin de la dernière ligne du passage la plus proche
+  const seen = new Set();
+  vis.slice(0, 12).forEach(e => {
+    const rs = [...e.getClientRects()]; const r = rs[0];
+    const key = Math.round(r.top / 4); if (seen.has(key) || seen.size >= 6) return; seen.add(key);
+    // la flèche descend dans la marge, puis file sous la ligne jusqu'au passage (sans barrer le texte)
+    const txt = e.closest(".txt"); const tr = txt ? txt.getBoundingClientRect() : r;
+    const xg = Math.max(r.right, tr.right) + 8 + sx, y1 = r.bottom + 2 + sy, xe = r.right + 1 + sx;
+    const dx = Math.max(10, (x0 - xg) / 2);
+    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    p.setAttribute("d", `M${x0},${y0} C${x0 - dx},${y0} ${xg + dx},${y1} ${xg},${y1} L${xe},${y1}`);
+    p.setAttribute("stroke", col); p.setAttribute("marker-end", "url(#ah)"); p.setAttribute("opacity", ".9"); p.style.strokeWidth = "1.6";
+    g.appendChild(p);
+  });
+}
+document.addEventListener("mouseover", e => {
+  if (PINNED !== null) return;
+  const c = e.target.closest(".am"); const s = e.target.closest(".chg");
+  if (c){ const k = c.id.slice(3); if (k !== ACTIVE) activate(k); return; }
+  if (s){ const k = s.dataset.a.split(" ")[0]; if (k !== ACTIVE) activate(k); return; }
+  if (ACTIVE !== null && !e.target.closest(".notes,.txt")) activate(null);
+});
+window.addEventListener("resize", () => { if (ACTIVE !== null) activate(ACTIVE); });
+
+function showPassage(k){
+  const a = D.amdts[k];
+  if (a.pk === "del" && !document.body.classList.contains("showdel")){ $("#showdel").checked = true; document.body.classList.add("showdel"); }
+  const sp = spansOf(k); const t = sp.find(e => e.offsetParent !== null) || sp[0];
+  if (!t) return;
+  PINNED = k; activate(null);
+  t.scrollIntoView({ behavior: "smooth", block: "center" });
+  setTimeout(() => { activate(k); setTimeout(() => { PINNED = null; }, 1500); }, 550);
+}
+
 document.addEventListener("click", e => {
+  const ps = e.target.closest("[data-psg]");
+  if (ps){ showPassage(+ps.dataset.psg); return; }
+  const ch = e.target.closest(".chg");
+  if (ch){ const ids = ch.dataset.a.split(" "); const k = ids[0];
+    let card = document.getElementById("am-" + k);
+    if (!card){ const btn = [...document.querySelectorAll("[data-rest]")].find(b => b.dataset.rest.split(",").includes(k)); if (btn){ btn.click(); card = document.getElementById("am-" + k); } }
+    if (card){ PINNED = k; card.scrollIntoView({ behavior: "smooth", block: "nearest" }); setTimeout(() => { activate(k); PINNED = null; }, 400); }
+    return; }
   const m = e.target.closest("[data-more]");
   if (m){ const x = m.previousElementSibling; const open = x.classList.toggle("cl"); m.textContent = open ? "Lire tout l'exposé" : "Réduire"; return; }
   const r = e.target.closest("[data-rest]");
@@ -327,7 +416,7 @@ function fixMore(){ document.querySelectorAll(".am .x.cl").forEach(x => { const 
 let tmr; $("#q").addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(doSearch, 180); });
 $("#q").addEventListener("focus", () => { if ($("#q").value.trim().length > 1) doSearch(); });
 $("#qx").addEventListener("click", () => { $("#q").value = ""; doSearch(); $("#q").focus(); });
-$("#showdel").addEventListener("change", e => document.body.classList.toggle("showdel", e.target.checked));
+$("#showdel").addEventListener("change", e => { document.body.classList.toggle("showdel", e.target.checked); if (ACTIVE !== null) activate(ACTIVE); });
 
 fetch("texte_adopte.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
   D = j; buildIndex(); render();

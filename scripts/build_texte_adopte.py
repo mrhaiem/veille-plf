@@ -22,7 +22,8 @@ Rattachement :
 Usage : python scripts/build_texte_adopte.py --sources [sortie.json]   (tout refaire depuis sources/)
         python scripts/build_texte_adopte.py blocs.json senat_adoptes.json an3609.json [complements.json …] sortie.json
 """
-import html, json, re, sys
+import html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from collections import defaultdict
 
 # Listes des amendements retenus par le Gouvernement en nouvelle lecture (49.3)
@@ -315,6 +316,55 @@ def main(blocks_path, senat_path, an_path, *rest):
                 r["par"] = par["num"]
                 r.pop("approx", None)
 
+    # passage précis : mots insérés, substitués ou supprimés, retrouvés dans le texte de l'article
+    from passages import Seg, find_passages
+    seg_cache = {}
+
+    def segs_of(a):
+        if a not in seg_cache:
+            d = {}
+            for j in art_blocks[a]:
+                if blocks[j].get("h"):
+                    d[j] = Seg(blocks[j]["h"])
+                for ri, row in enumerate(blocks[j].get("rows") or []):
+                    for ci, c in enumerate(row):
+                        d[(j, ri, ci)] = Seg(c["h"])
+            seg_cache[a] = d
+        return seg_cache[a]
+
+    marks = defaultdict(list)
+    for k, r in enumerate(amdts):
+        a = r.get("a")
+        if a is None or r.get("prec") == "creation" or re.match(r"(?i)^\s*(I\.\s*–\s*)?supprimer cet article", r["p"]):
+            continue
+        prefer = r.get("b") if r.get("b") not in (None, a) else None
+        sp = find_passages(segs_of(a), prefer, r["p"])
+        if not sp and r["ch"] == "AN":
+            # « Supprimer l'alinéa 42 » / « Supprimer les alinéas 9 à 27 » : alinéas barrés du texte
+            m = re.match(r"(?i)^\s*(?:I\.\s*–\s*)?supprimer\s+(?:l['’]alinéa|les\s+alinéas)\s+(\d+)(?:\s+(?:à|et)\s+(\d+))?", r["p"])
+            if m:
+                lo, hi = int(m.group(1)), int(m.group(2) or m.group(1))
+                sg = segs_of(a)
+                sp = [(j, sg[j].skip, len(sg[j].chars), "del") for j in art_blocks[a]
+                      if j in sg and blocks[j].get("n") and lo <= blocks[j]["n"] <= hi]
+        if not sp:
+            continue
+        r["sp"] = [[x[0] if isinstance(x[0], int) else list(x[0]), x[1], x[2], x[3]] for x in sp]
+        first = sp[0][0]
+        r["b"] = first if isinstance(first, int) else first[0]
+        r["prec"] = "passage"
+        sg0 = segs_of(a)[sp[0][0]]
+        r["pt"] = re.sub(r"\s+", " ", sg0.plain[sp[0][1]:sp[0][2]]).strip()[:220]
+        r["pk"] = sp[0][3]
+        for key, s0, s1, kind in sp:
+            marks[key].append((s0, s1, [str(k)], kind))
+    for key, spans in marks.items():
+        if isinstance(key, int):
+            blocks[key]["h"] = seg_cache_lookup(seg_cache, key).mark(spans)
+        else:
+            j, ri, ci = key
+            blocks[j]["rows"][ri][ci]["h"] = seg_cache_lookup(seg_cache, key).mark(spans)
+
     # sortie compacte
     out_amdts = []
     for r in amdts:
@@ -331,6 +381,8 @@ def main(blocks_path, senat_path, an_path, *rest):
             o["add"] = 1
         if r.get("par"):
             o["par"] = r["par"]
+        if r.get("sp"):
+            o["sp"] = r["sp"]; o["pt"] = r["pt"]; o["pk"] = r["pk"]
         out_amdts.append(o)
     for b in blocks:
         for k in ("tag",):
@@ -346,6 +398,13 @@ def main(blocks_path, senat_path, an_path, *rest):
     print("amendements :", len(out_amdts), Counter(r["ch"] for r in out_amdts))
     print("précision :", Counter((r["ch"], r.get("prec", "")) for r in out_amdts))
     print("non rattachés :", [r["num"] for r in out_amdts if r.get("b") is None][:40])
+
+
+def seg_cache_lookup(cache, key):
+    for d in cache.values():
+        if key in d:
+            return d[key]
+    raise KeyError(key)
 
 
 def regen(out="texte_adopte.json"):
