@@ -75,7 +75,9 @@ def block_text(b):
 def nav_key(s):
     """« ART. 2 TER » / « Article 13 » / « Article 82 octies A » -> « 2 ter » ; « liminaire »."""
     s = re.sub(r"\s+", " ", s or "").strip()
-    m = re.search(r"(liminaire|premier|1er|\d+)((?:\s+(?:%s))?)((?:\s+[A-Z]\b)?)" % "|".join(o for o in ORD if o), s, re.I)
+    # suffixes du plus long au plus court, en mot entier : « 19 TERDECIES » ne doit pas être lu « 19 ter »
+    suf = "|".join(sorted((o for o in ORD if o), key=len, reverse=True))
+    m = re.search(r"(liminaire|premier|1er|\d+)((?:\s+(?:%s)\b)?)((?:\s+[A-Z]\b)?)" % suf, s, re.I)
     if not m:
         return ""
     n = m.group(1).lower()
@@ -332,10 +334,47 @@ def main(blocks_path, senat_path, an_path, *rest):
             seg_cache[a] = d
         return seg_cache[a]
 
+    from passages import normalize as _norm
+    # articles créés par le Sénat : part du dispositif (groupes de 5 mots) retrouvée telle quelle
+    GAGE = re.compile(r"perte de recettes|due concurrence|taxe additionnelle|Pour compenser|Insérer un article additionnel"
+                      r"|Après l.article|ne s.appliquen?t? qu.aux sommes venant", re.I)
+
+    def _w(t):
+        return re.findall(r"\w+", _norm(t))
+
+    def _sh(w):
+        return {tuple(w[i:i + 5]) for i in range(len(w) - 4)}
+    def _live(h):   # texte en vigueur : sans les passages barrés
+        return re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<del\b.*?</del>", " ", h or ""))
+    art_sh = {c: _sh(_w(" ".join(html.unescape(_live(blocks[j].get("h"))) for j in art_blocks[c])))
+              for c in order if not blocks[c].get("supp")}
+
+    def new_ratio(c, disp):
+        # mots que l'amendement introduit (entre guillemets, ou après « ainsi rédigé : ») retrouvés tels quels
+        q = re.findall(r"«\s*(.+?)\s*»", disp, re.S)
+        m = re.split(r"ainsi rédigée?s?\s*:", disp, maxsplit=1)
+        sh = _sh(_w(" ".join(q) if q else (m[1] if len(m) > 1 else disp)))
+        return len(sh & art_sh.get(c, set())) / len(sh) if sh else 0
+
+    def crea_ratio(c, disp):
+        sh = _sh(_w(" ".join(x for x in disp.split("\n") if not GAGE.search(x))))
+        return len(sh & art_sh.get(c, set())) / max(1, len(sh))
+
+    SUPPR = re.compile(r"(?i)^\s*(I\.\s*–\s*)?supprimer cet article")
     marks = defaultdict(list)
     for k, r in enumerate(amdts):
         a = r.get("a")
-        if a is None or r.get("prec") == "creation" or re.match(r"(?i)^\s*(I\.\s*–\s*)?supprimer cet article", r["p"]):
+        if a is not None and r.get("prec") == "creation" and r["ch"] == "S":
+            # article créé par le Sénat : survit si au moins 40 % de son dispositif se retrouve tel quel dans
+            # l'article définitif ; sinon on le cherche dans les autres articles (rattachement par l'ordre
+            # parfois erroné), où il en faut 60 %
+            r["_crea_ok"] = crea_ratio(a, r["p"]) >= 0.4
+            if not r["_crea_ok"]:
+                best = max(((crea_ratio(c, r["p"]), c) for c in art_sh if c != a), default=(0, None))
+                if best[0] >= 0.6:
+                    r["a"] = r["b"] = best[1]
+                    r["_crea_ok"] = True
+        if a is None or r.get("prec") == "creation" or SUPPR.match(r["p"]):
             continue
         prefer = r.get("b") if r.get("b") not in (None, a) else None
         sp = find_passages(segs_of(a), prefer, r["p"])
@@ -356,7 +395,44 @@ def main(blocks_path, senat_path, an_path, *rest):
         sg0 = segs_of(a)[sp[0][0]]
         r["pt"] = re.sub(r"\s+", " ", sg0.plain[sp[0][1]:sp[0][2]]).strip()[:220]
         r["pk"] = sp[0][3]
-        for key, s0, s1, kind in sp:
+
+    # ---------------------------------------------------------------- amendements encore « en vie »
+    # On ne garde que les amendements dont l'effet figure encore dans le texte définitif. Ceux de l'AN
+    # (nouvelle lecture, 49.3) sont dans le texte par construction. Ceux du Sénat (1re lecture) n'y
+    # survivent que si leurs mots s'y retrouvent tels quels (passage « new » ou « del »), si l'article
+    # qu'ils ont créé reprend leur dispositif, ou si l'article qu'ils supprimaient est resté supprimé.
+    def vivant(r):
+        a = r.get("a")
+        if a is None:
+            return False
+        if SUPPR.match(r["p"]):
+            return bool(blocks[a].get("supp"))
+        if r["ch"] == "AN":
+            return True
+        if r.get("prec") == "creation":
+            return bool(r.get("_crea_ok"))
+        if r.get("prec") == "passage" and r.get("pk") == "part":
+            # passage seulement approché : vivant si ses mots nouveaux figurent encore, pour l'essentiel
+            # (au moins 60 %), dans le texte définitif (simples retouches de forme)
+            return new_ratio(a, r["p"]) >= 0.6
+        return r.get("prec") == "passage" and r.get("pk") in ("new", "del")
+    par_of = {}
+    for r in amdts:
+        if not r.get("sa"):
+            par_of.setdefault((r["ch"], re.sub(r"\s*rect.*$", "", r["num"]).strip()), r)
+    for r in amdts:
+        r["_vivant"] = vivant(r)
+    for r in amdts:
+        if r.get("sa") and r.get("par"):
+            # un sous-amendement vit avec l'amendement qu'il modifie
+            parent = par_of.get((r["ch"], re.sub(r"\s*rect.*$", "", r["par"]).strip()))
+            r["_vivant"] = bool(parent and parent["_vivant"]) and r["_vivant"] if r.get("prec") == "passage" else bool(parent and parent["_vivant"])
+    from collections import Counter as _C
+    print("écartés (effet disparu du texte définitif) :", _C((r["ch"], r.get("prec", ""), r.get("pk", "")) for r in amdts if not r["_vivant"]))
+    amdts = [r for r in amdts if r["_vivant"]]
+    for k, r in enumerate(amdts):
+        for key, s0, s1, kind in r.get("sp") or []:
+            key = key if isinstance(key, int) else tuple(key)
             marks[key].append((s0, s1, [str(k)], kind))
     for key, spans in marks.items():
         if isinstance(key, int):

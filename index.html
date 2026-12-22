@@ -197,7 +197,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 <div class="top">
   <div class="kicker"><span>Veille PLF 2027 · texte définitif</span><span class="kl"><a class="dl" href="texte_adopte.pdf" download="Loi de finances 2027 - texte definitif et amendements.pdf">↓ Télécharger en PDF</a><a href="veille.html">Veille quotidienne, recherche et fil d'actu →</a></span></div>
   <h1>Loi de finances pour 2027 : le texte adopté et les amendements qui l'ont construit</h1>
-  <p class="sub">Texte adopté en lecture définitive par l'Assemblée nationale le 18 décembre 2026 (<a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance" target="_blank" rel="noopener">T.A. n° 413</a>, version provisoire), avant décision du Conseil constitutionnel et promulgation. Chaque amendement adopté est placé en face du passage qu'il a modifié, avec son exposé des motifs.</p>
+  <p class="sub">Texte adopté en lecture définitive par l'Assemblée nationale le 18 décembre 2026 (<a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance" target="_blank" rel="noopener">T.A. n° 413</a>, version provisoire), avant décision du Conseil constitutionnel et promulgation. Seuls figurent les amendements dont l'effet se retrouve encore dans le texte définitif, chacun placé en face du passage qu'il a modifié, avec son exposé des motifs. Les amendements adoptés puis supprimés ou réécrits au cours de la navette sont écartés.</p>
   <div class="stats" id="stats"></div>
   <div class="legend"><span><span class="otag S1">S1</span>rédaction issue du Sénat (1re lecture)</span><span><span class="otag ANNL">AN NL</span>rédaction issue de l'Assemblée (nouvelle lecture)</span><span><span class="chg" style="cursor:default">mots surlignés</span> : passage ajouté ou modifié par un amendement ; survolez une carte (ou le passage) pour voir la flèche qui les relie.</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
 </div>
@@ -220,7 +220,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[\u2010-\u2013]/g, "-").replace(/\s+/g, " ");
-const DATA_V = "20261222d";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
+const DATA_V = "20261222e";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
 // Si le navigateur affiche une ancienne copie de la page, version.txt (jamais en cache) diffère : on recharge une fois.
 function checkVersion(){
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(v => {
@@ -256,8 +256,8 @@ function amHtml(a, i){
   else if (a.approx) note = "Article additionnel : emplacement déduit de l'ordre d'adoption (article supprimé ou réécrit depuis).";
   else if (a.prec === "article" && !/^\s*(I\.\s*–\s*)?Supprimer cet article/i.test(a.p || "")) note = "Placé en tête d'article : les mots qu'il visait ont été réécrits ou supprimés par la suite.";
   else if (a.prec === "alinea~") note = "Placé à l'alinéa le plus proche de celui cité par l'amendement.";
-  else if (a.prec === "texte" || a.prec === "alinea") note = "Cet amendement a modifié cet alinéa, mais les mots qu'il a changés n'ont pas été retrouvés tels quels dans le texte final (retouchés depuis) : voir son dispositif.";
-  const lab = { new: "Passage ajouté ou modifié", del: "Passage supprimé (visible avec « Passages supprimés »)", part: "Passage approché (réécrit depuis)", pos: "Repère dans le texte", old: "Passage visé" }[a.pk] || "";
+  else if (a.prec === "texte" || a.prec === "alinea") note = "Cet amendement a modifié cet alinéa ; le passage précis n'a pas pu être repéré automatiquement : voir son dispositif.";
+  const lab = { new: "Passage ajouté ou modifié", del: "Passage supprimé (visible avec « Passages supprimés »)", part: "Passage retouché depuis (forme)", pos: "Repère dans le texte", old: "Passage visé" }[a.pk] || "";
   const psg = a.pt ? `<button class="psg" data-psg="${i}"><b>${lab}</b>« ${esc(a.pt)}${a.pt.length >= 220 ? "…" : ""} »</button>` : "";
   return `<div class="am ${a.ch}" id="am-${i}">
     <div class="h">${tagHtml(i)}<span class="ch">${ch}</span><a class="nb" href="${esc(a.u)}" target="_blank" rel="noopener">${a.sa ? "Sous-amdt " : "Amdt "}${esc(num)}</a>${a.par ? `<span class="au">à l'amdt ${esc(a.par)}</span>` : ""}<span class="au">${esc(aut)}${nom}</span></div>
@@ -533,8 +533,8 @@ fetch("texte_adopte.json?v=" + DATA_V, { cache: "no-cache" }).then(r => r.ok ? r
   D = j; buildIndex(); render();
   const s = D.amdts.filter(a => a.ch === "S").length, a = D.amdts.length - s;
   const arts = ART.filter(x => x.b.fin && !x.b.etat).length;
-  $("#stats").innerHTML = `<span><b>${arts}</b> articles</span><span><b>${D.amdts.length}</b> amendements adoptés placés dans le texte</span><span style="color:var(--sen)"><b>${s}</b> du Sénat (1re lecture, dont crédits)</span><span style="color:var(--an)"><b>${a}</b> de l'Assemblée (nouvelle lecture, retenus au 49.3)</span>`;
-  $("#foot").innerHTML = `Source : ${esc(D.meta.source)} — <a href="${esc(D.meta.pdf)}" target="_blank" rel="noopener">PDF de l'Assemblée</a>. Amendements : jeu complet du Sénat (texte n° 155, sort « adopté ») et open data de l'Assemblée (texte n° 3609, listes des amendements retenus par le Gouvernement les 11 et 14 décembre 2026). Les amendements adoptés à l'Assemblée en 1re lecture ne figurent pas : la 1re partie y ayant été rejetée, le texte n'a pas été transmis avec eux. Le rattachement de chaque amendement à un alinéa est automatique ; la version publiée au Journal officiel fait seule foi.`;
+  $("#stats").innerHTML = `<span><b>${arts}</b> articles</span><span><b>${D.amdts.length}</b> amendements encore en vigueur dans le texte</span><span style="color:var(--sen)"><b>${s}</b> du Sénat (1re lecture)</span><span style="color:var(--an)"><b>${a}</b> de l'Assemblée (nouvelle lecture, retenus au 49.3)</span>`;
+  $("#foot").innerHTML = `Source : ${esc(D.meta.source)} — <a href="${esc(D.meta.pdf)}" target="_blank" rel="noopener">PDF de l'Assemblée</a>. Amendements : ceux du Sénat (texte n° 155, sort « adopté ») dont le dispositif se retrouve encore dans le texte définitif et open data de l'Assemblée (texte n° 3609, listes des amendements retenus par le Gouvernement les 11 et 14 décembre 2026). Les amendements adoptés à l'Assemblée en 1re lecture ne figurent pas : la 1re partie y ayant été rejetée, le texte n'a pas été transmis avec eux. Le rattachement de chaque amendement à un alinéa est automatique ; la version publiée au Journal officiel fait seule foi.`;
   fixMore();
   if (location.hash) setTimeout(() => go(location.hash.slice(1)), 100);
 }).catch(e => { $("#doc").innerHTML = `<div class="load">Impossible de charger le texte (${esc(e)}).</div>`; });
