@@ -63,8 +63,7 @@ nav.toc.open{display:block;position:fixed;inset:56px 0 0 0;background:#fff;z-ind
 .atitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:10px 0 6px}
 .atitle h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:22px;margin:0}
 .atitle .ex{font-size:12.5px;color:var(--muted)}
-.orig{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:1px 7px;border:1px solid currentColor;border-radius:999px}
-.orig.S1{color:var(--sen)} .orig.ANNL{color:var(--an)}
+.cnt{font-size:12.5px;color:var(--muted)} .cnt b{font-weight:600} .cnt .S{color:var(--sen)} .cnt .AN{color:var(--an)}
 .art.supp .atitle h2{font-size:17px;color:#888;font-weight:400}
 .row{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:2px 0}
 .txt{font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;line-height:1.62;position:relative;padding:4px 0 4px 34px}
@@ -78,8 +77,6 @@ nav.toc.open{display:block;position:fixed;inset:56px 0 0 0;background:#fff;z-ind
 @keyframes fl{0%{background:#ffe3f2}100%{background:transparent}}
 .mk{display:inline-block;font:600 11px/1 Inter,sans-serif;color:#fff;background:var(--accent);padding:2px 5px;margin-left:6px;vertical-align:2px;border-radius:2px;cursor:pointer}
 .mk.s{background:var(--sen)}
-.otag{font:600 10px/1 Inter,sans-serif;letter-spacing:.04em;padding:2px 5px;border-radius:2px;margin-right:6px;vertical-align:2px;border:1px solid currentColor}
-.otag.S1{color:var(--sen)}.otag.ANNL{color:var(--an)}
 del{color:#9a9a9a;text-decoration:line-through;text-decoration-color:#c99}
 body:not(.showdel) del{display:none}
 body:not(.showdel) .row.gone:not(.has){display:none}
@@ -164,7 +161,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
   .row,.ahead{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0 6mm;break-inside:auto}
   .atitle{padding:6px 0 4px}
   .atitle h2{font-size:14pt}
-  .orig{font-size:7pt}
+  .cnt{font-size:7.5pt}
   .txt{font-size:9.5pt;line-height:1.42;padding:2px 0 2px 24px}
   .row.has .txt{padding-left:22px}
   .txt .n{font-size:7pt;top:4px;width:18px}
@@ -195,7 +192,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
   <h1>Loi de finances pour 2027 : le texte adopté et les amendements qui l'ont construit</h1>
   <p class="sub">Texte adopté en lecture définitive par l'Assemblée nationale le 18 décembre 2026 (<a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance" target="_blank" rel="noopener">T.A. n° 413</a>, version provisoire), avant décision du Conseil constitutionnel et promulgation. Seuls figurent les amendements dont l'effet se retrouve encore dans le texte définitif, chacun placé en face du passage qu'il a modifié, avec son exposé des motifs. Les amendements adoptés puis supprimés ou réécrits au cours de la navette sont écartés.</p>
   <div class="stats" id="stats"></div>
-  <div class="legend"><span><span class="otag S1">S1</span>rédaction issue du Sénat (1re lecture)</span><span><span class="otag ANNL">AN NL</span>rédaction issue de l'Assemblée (nouvelle lecture)</span><span><span class="chg" style="cursor:default">mots surlignés</span> : passage ajouté ou modifié par un amendement ; survolez une carte (ou le passage) pour voir la flèche qui les relie.</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
+  <div class="legend"><span><b style="color:var(--ink)">Le texte de gauche est toujours le texte définitif.</b> Les cartes en face montrent les amendements qui l'ont modifié : <b style="color:var(--sen)">en bleu ceux du Sénat</b>, <b style="color:var(--an)">en magenta ceux de l'Assemblée</b>.</span><span><span class="chg" style="cursor:default">mots surlignés</span> : passage ajouté ou modifié par un amendement ; survolez une carte (ou le passage) pour voir la flèche qui les relie.</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
 </div>
 <div class="bar"><div class="in">
   <button class="chip toc-btn" id="tocb" aria-pressed="false">Sommaire</button>
@@ -216,7 +213,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[\u2010-\u2013]/g, "-").replace(/\s+/g, " ");
-const DATA_V = "20261222e";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
+const DATA_V = "20261222f";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
 // Si le navigateur affiche une ancienne copie de la page, version.txt (jamais en cache) diffère : on recharge une fois.
 function checkVersion(){
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(v => {
@@ -230,13 +227,11 @@ addEventListener("pageshow", e => { if (e.persisted) checkVersion(); });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) checkVersion(); });
 let D = null, BY = {}, ART = [], SEARCH = [];
 
-function tagOf(h){ const m = /^\s*(?:<[^>]+>)*\s*\((S1|AN NL)\)\s*/.exec(h); return m ? m[1] : ""; }
-function stripTag(h){ return h.replace(/^(\s*(?:<[^>]+>)*\s*)\((S1|AN NL)\)\s*/, "$1"); }
+function stripTag(h){ return h.replace(/\((S1|AN NL)\)\s*/g, ""); }
 function visible(h){ return h.replace(/<del>[\s\S]*?<\/del>/g, "").replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, " ").trim(); }
-function otag(t){ return t ? `<span class="otag ${t.replace(/\s/g,"")}" title="${t==="S1"?"Rédaction issue du Sénat, 1re lecture":"Rédaction issue de l'Assemblée, nouvelle lecture"}">${t}</span>` : ""; }
 
 function tableHtml(rows){
-  return `<div class="tbw"><table class="tb">${rows.map(r => `<tr>${r.map((c,i) => `<td class="${i && /^[\s<>\/a-z]*[-–]?[\d\s,.%]+[\s<>\/a-z]*$/i.test(c.h.replace(/<[^>]+>/g,"")) ? "r" : ""}">${c.h}</td>`).join("")}</tr>`).join("")}</table></div>`;
+  return `<div class="tbw"><table class="tb">${rows.map(r => `<tr>${r.map((c,i) => `<td class="${i && /^[\s<>\/a-z]*[-–]?[\d\s,.%]+[\s<>\/a-z]*$/i.test(c.h.replace(/<[^>]+>/g,"")) ? "r" : ""}">${stripTag(c.h)}</td>`).join("")}</tr>`).join("")}</table></div>`;
 }
 
 function tagLabel(a){ return String(a.num).replace(/\s*rect\..*$/, ""); }
@@ -274,6 +269,13 @@ function notesHtml(list){
   return `<div class="notes">${shown}${rest.length ? `<button class="grp-more" data-rest="${rest.join(",")}">+ ${rest.length} autre${rest.length > 1 ? "s" : ""} amendement${rest.length > 1 ? "s" : ""} à cet endroit</button>` : ""}</div>`;
 }
 
+// Combien d'amendements de chaque chambre ont construit l'article (et non « de qui vient le texte » : c'est toujours le texte définitif).
+function countHtml(i){
+  const x = ART.find(y => y.i === i); if (!x || !x.n) return "";
+  const nb = (n, mot) => `${n} amendement${n > 1 ? "s" : ""} ${mot}`;
+  return `<span class="cnt">Texte définitif, avec ${[x.s ? `<b class="S">${nb(x.s, "du Sénat")}</b>` : "", x.n - x.s ? `<b class="AN">${nb(x.n - x.s, "de l'Assemblée")}</b>` : ""].filter(Boolean).join(" et ")}</span>`;
+}
+
 function chClass(list){
   if (!list || !list.length) return "";
   const s = list.some(i => D.amdts[i].ch === "S"), a = list.some(i => D.amdts[i].ch === "AN");
@@ -301,21 +303,19 @@ function render(){
     }
     if (b.t === "art"){
       close(); curArt = i;
-      const tag = b.tag || tagOf(b.h);
       const nav = (b.nav || []).join(", ");
       const fin = b.fin;
       const title = b.etat ? fin : (fin ? (fin === "liminaire" ? "Article liminaire" : `Article ${fin === "1" ? "1<sup>er</sup>" : esc(fin)}`) : `Article${b.nav.length > 1 ? "s" : ""} ${esc(b.nav.length > 1 ? b.nav[0] + " à " + b.nav[b.nav.length - 1] : nav)}`);
       const ex = b.etat ? "" : (fin && nav && nav !== fin && fin !== "liminaire" ? `article ${esc(nav)} de la navette` : (!fin ? "supprimé au cours de la navette" : ""));
       const cnt = ART.find(x => x.i === i)?.n || 0;
-      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${ex ? `<span class="ex">${ex}</span>` : ""}${tag ? `<span class="orig ${tag.replace(/\s/g,"")}">${tag === "S1" ? "Sénat 1re lecture" : "AN nouvelle lecture"}</span>` : ""}${marks(list)}</div>${notesHtml(list)}</div>`;
+      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${ex ? `<span class="ex">${ex}</span>` : ""}${b.supp ? "" : countHtml(i)}${marks(list)}</div>${notesHtml(list)}</div>`;
       toc += `<a href="#b${i}" class="${b.supp ? "sup" : ""}"><span title="${esc(b.lab || "")}">${b.etat ? fin : (fin ? (fin === "liminaire" ? "Art. liminaire" : "Art. " + esc(fin)) : "Art. " + esc(b.nav[0]) + (b.nav.length > 1 ? "…" : "") + " (suppr.)")}${fin && nav && nav !== fin && !b.etat && fin !== "liminaire" ? ` <span style="color:#999">(${esc(nav)})</span>` : ""}${b.lc && !b.etat ? ` <b class="lc">· ${esc(b.lc)}</b>` : ""}</span><span class="c${cnt ? " on" : ""}">${cnt || ""}</span></a>`;
       return;
     }
     // alinéa
-    const tag = b.tag || tagOf(b.h);
     let body = stripTag(b.h);
     const gone = !visible(body) && !(b.rows && b.rows.length);
-    const txt = `${b.n ? `<span class="n" title="Alinéa ${b.n} (texte n° 3609)">${b.n}</span>` : ""}${tag ? otag(tag) : ""}${body}${gone ? `<span class="ph">alinéa supprimé au cours de la navette</span>` : ""}${b.rows && b.rows.length ? tableHtml(b.rows) : ""}${marks(list)}`;
+    const txt = `${b.n ? `<span class="n" title="Alinéa ${b.n} (texte n° 3609)">${b.n}</span>` : ""}${body}${gone ? `<span class="ph">alinéa supprimé au cours de la navette</span>` : ""}${b.rows && b.rows.length ? tableHtml(b.rows) : ""}${marks(list)}`;
     h += `<div class="row${gone ? " gone" : ""}${chClass(list)}" id="b${i}"><div class="txt">${txt}</div>${notesHtml(list)}</div>`;
   });
   close();
@@ -328,7 +328,7 @@ function render(){
 function buildIndex(){
   const B = D.blocks; let art = null;
   B.forEach((b, i) => {
-    if (b.t === "art"){ art = { i, n: 0, b }; ART.push(art); }
+    if (b.t === "art"){ art = { i, n: 0, s: 0, b }; ART.push(art); }
     const txt = b.h.replace(/<[^>]+>/g, " ") + (b.rows ? " " + b.rows.map(r => r.map(c => c.h.replace(/<[^>]+>/g, "")).join(" ")).join(" ") : "");
     SEARCH.push({ i, art: art ? art.i : null, f: fold(txt), t: txt.replace(/\s+/g, " ").trim() });
   });
@@ -336,7 +336,7 @@ function buildIndex(){
     if (a.b === null || a.b === undefined) return;
     (BY[a.b] = BY[a.b] || []).push(k);
     const ai = a.a ?? a.b; const ar = ART.find(x => x.i === ai) || ART.filter(x => x.i <= a.b).pop();
-    if (ar) ar.n++;
+    if (ar){ ar.n++; if (a.ch === "S") ar.s++; }
   });
 }
 
@@ -415,7 +415,7 @@ function placeTags(){
       const frag = document.createRange().createContextualFragment(html);
       if (x.mode === "after") x.anchor.after(frag);
       else if (x.mode === "end") box.appendChild(frag);
-      else { const n = box.querySelector(":scope > .n, :scope > .otag"); const ref = box.querySelector(":scope > .otag") || n; if (ref) ref.after(frag); else box.prepend(frag); }
+      else { const ref = box.querySelector(":scope > .n"); if (ref) ref.after(frag); else box.prepend(frag); }
     });
     const total = list.length;
     if (total > MAX){
