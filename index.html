@@ -148,25 +148,35 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 }
 @media (min-width:1400px){ .row,.ahead{grid-template-columns:minmax(0,1fr) 460px} }
 @media print{
-  @page{size:A4;margin:16mm 14mm 16mm 14mm}
-  body{font-size:10pt}
-  .bar,nav.toc,#wire,.more,.grp-more,.kicker .kl,.mk,.am details,.load,.legend span:last-child{display:none!important}
-  .top{border-top:3px solid var(--accent);padding:0}
-  h1{font-size:22pt}
+  @page{size:A4;margin:14mm 10mm 14mm 10mm}
+  body{font-size:9pt}
+  .top,.bar,nav.toc,#wire,.more,.grp-more,.mk,.am details,.load,footer{display:none!important}
   .layout{display:block;padding:0;max-width:none}
-  .art{content-visibility:visible;contain-intrinsic-size:none;break-before:auto}
-  .row,.ahead{display:block}
-  .txt{font-size:10.5pt;line-height:1.45;break-inside:auto}
-  .notes{padding:2px 0 8px 34px;gap:5px}
-  .am{font-size:8.6pt;line-height:1.4;padding:6px 9px;break-inside:avoid;border-width:1px;border-left-width:3px}
-  .am:before{content:"↑";left:auto;right:8px;top:5px;font-size:11pt}
+  .art{content-visibility:visible;contain-intrinsic-size:none;margin-top:10px;padding-top:2px}
+  .row,.ahead{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0 6mm;break-inside:auto}
+  .atitle{padding:6px 0 4px}
+  .atitle h2{font-size:14pt}
+  .orig{font-size:7pt}
+  .txt{font-size:9.5pt;line-height:1.42;padding:2px 0 2px 24px}
+  .row.has .txt{padding-left:22px}
+  .txt .n{font-size:7pt;top:4px;width:18px}
+  .notes{padding:2px 0 4px 0;gap:3px}
+  .am{font-size:6.9pt;line-height:1.32;padding:4px 6px 5px 7px;break-inside:avoid;border-width:.5px;border-left-width:2px}
+  .am:before{content:"⟵";left:-5.2mm;top:3px;font-size:10pt}
+  .am .h{gap:0 5px;margin-bottom:1px}
+  .am .ch{font-size:6pt}
+  .am .au{font-size:6.6pt}
+  .am .x{margin-top:2px}
+  .am .x p{margin:0 0 2px}
   .am .x.cl{display:block;-webkit-line-clamp:unset;overflow:visible}
-  .am .psg{font-size:8.6pt;padding:3px 6px}
-  .chg{border-bottom-width:1.5px}
-  .hd.l1{break-before:page}
+  .am .psg{font-size:6.9pt;padding:2px 5px;margin:3px 0 1px}
+  .am .psg b{font-size:5.8pt;margin-bottom:1px}
+  .am .note{font-size:6.2pt;margin-top:2px}
+  .chg{border-bottom-width:1.2px}
+  .hd{margin:14px 0 6px;font-size:11pt}
+  .hd.l1{break-before:page;margin-top:0;font-size:13pt}
   a{text-decoration:none}
-  table.tb{font-size:8pt}
-  footer{border:0;padding:8px 0 0}
+  table.tb{font-size:7pt}
 }
 </style>
 </head>

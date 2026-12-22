@@ -155,8 +155,13 @@ def candidates(disp):
     d = re.sub(r":\s*\n\s*(?!«)", " : ", d)   # « par les mots :\n xxx » -> même ligne
     for m in re.finditer(r"«\s*([^«»\n]+?)\s*»", d):
         before = d[max(0, m.start() - 70):m.start()]
+        after = d[m.end():m.end() + 40]
         kind = "new"
-        if DEL_BEFORE.search(before):
+        if re.match(r"\s*,?\s*(?:est|sont)\s+supprimée?s?", after):
+            kind = "del"
+        elif re.match(r"\s*,?\s*(?:est|sont)\s+remplacée?s?", after):
+            kind = "old"
+        elif DEL_BEFORE.search(before):
             kind = "del"
         elif OLD_BEFORE.search(before):
             kind = "old"
