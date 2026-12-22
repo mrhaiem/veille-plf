@@ -521,7 +521,7 @@ def main(blocks_path, senat_path, an_path, *rest):
         elif tag == "AN NL":
             b["prov"] = ("AN+" if an_cree else "R" if any(r["ch"] == "AN" and re.match(r"(?i)\s*(?:I\.\s*–\s*)?rétablir (?:ainsi )?cet article", r["p"]) for r in L)
                          else "ANr" if any(r["ch"] == "AN" and r.get("ent") for r in L) else "S+AN" if s_cree else "SAN")
-    # Parcours de chaque article dans la navette, en quelques étapes : projet du Gouvernement ou article
+    # Parcours de chaque article dans la navette, en quelques étapes : PLF initial ou article
     # créé, ce qu'en a fait le Sénat (1re lecture), puis l'Assemblée (nouvelle lecture, 49.3). Calculé sur
     # tous les amendements adoptés, y compris ceux dont l'effet a disparu depuis.
     REECR = re.compile(r"(?i)^\s*(?:I\.\s*–\s*)?rédiger ainsi cet article")
@@ -549,7 +549,7 @@ def main(blocks_path, senat_path, an_path, *rest):
         a_mod = any(not (SUPPR.match(r["p"]) or RETABLIR.match(r["p"]) or REECR.match(r["p"])) for r in A)
         tag = b.get("tag")
         if initial:
-            st = ["projet du Gouvernement"]
+            st = ["PLF initial"]
             if s_sup:
                 st.append(e("supprimé par le Sénat", "supprimés par le Sénat"))
             elif s_mod:
@@ -573,7 +573,7 @@ def main(blocks_path, senat_path, an_path, *rest):
             elif a_mod or tag == "AN NL":
                 st.append("modifié par l'Assemblée")
             elif len(st) == 1 and initial:
-                st = ["projet du Gouvernement, adopté sans modification"]
+                st = ["PLF initial, adopté sans modification"]
             else:
                 st.append("conservé tel quel par l'Assemblée")
         b["parc"] = st
