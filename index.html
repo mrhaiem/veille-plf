@@ -113,6 +113,15 @@ body.f-S .am.AN, body.f-AN .am.S{display:none}
 body.f-S .row.has.an-only .txt, body.f-AN .row.has.s-only .txt{border-left-color:transparent}
 footer{max-width:1480px;margin:0 auto;padding:16px 20px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .load{padding:60px 0;color:var(--muted);text-align:center}
+.toc a .tl{display:block;font-size:11px;line-height:1.3;color:var(--muted);margin:1px 0 2px}
+.toc a.sup .tl{color:#bbb}
+.atitle .lab{font:500 14px/1.3 Inter,sans-serif;color:var(--ink);background:var(--soft);padding:3px 9px}
+.tg{display:inline-block;font:600 10.5px/1.25 Inter,sans-serif;color:#fff;background:var(--an);padding:1px 5px;margin:0 2px 0 3px;border-radius:2px;vertical-align:1px;cursor:pointer;white-space:nowrap;text-decoration:none;font-style:normal}
+.tg.S{background:var(--sen)}
+.tg.more{background:#888}
+.txt > .tg:first-of-type{margin-left:0}
+.am .h .tg{font-size:11px;margin:0 2px 0 0}
+body.f-S .tg.AN, body.f-AN .tg.S{display:none}
 .chg{background:rgba(198,0,118,.09);border-bottom:2px solid rgba(198,0,118,.55);cursor:pointer;transition:background .15s}
 .chg.s{background:rgba(29,78,137,.08);border-bottom-color:rgba(29,78,137,.55)}
 .chg.part{border-bottom-style:dashed}
@@ -173,6 +182,8 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
   .am .psg b{font-size:5.8pt;margin-bottom:1px}
   .am .note{font-size:6.2pt;margin-top:2px}
   .chg{border-bottom-width:1.2px}
+  .tg{font-size:6.5pt;padding:0 3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .atitle .lab{font-size:9pt;padding:1px 6px}
   .hd{margin:14px 0 6px;font-size:11pt}
   .hd.l1{break-before:page;margin-top:0;font-size:13pt}
   a{text-decoration:none}
@@ -218,6 +229,8 @@ function tableHtml(rows){
   return `<div class="tbw"><table class="tb">${rows.map(r => `<tr>${r.map((c,i) => `<td class="${i && /^[\s<>\/a-z]*[-–]?[\d\s,.%]+[\s<>\/a-z]*$/i.test(c.h.replace(/<[^>]+>/g,"")) ? "r" : ""}">${c.h}</td>`).join("")}</tr>`).join("")}</table></div>`;
 }
 
+function tagLabel(a){ return String(a.num).replace(/\s*rect\..*$/, ""); }
+function tagHtml(k, extra){ const a = D.amdts[k]; return `<span class="tg ${a.ch}" data-tg="${k}" title="${a.ch === "S" ? "Amendement du Sénat" : "Amendement de l'Assemblée"} n° ${esc(a.num)}">${esc(tagLabel(a))}</span>`; }
 function amHtml(a, i){
   const ch = a.ch === "S" ? "Sénat · 1re lecture" : "Assemblée · nouvelle lecture (49.3)";
   const num = a.ch === "S" ? `n° ${a.num}` : `n° ${a.num}`;
@@ -233,7 +246,7 @@ function amHtml(a, i){
   const lab = { new: "Passage ajouté ou modifié", del: "Passage supprimé (visible avec « Passages supprimés »)", part: "Passage approché (réécrit depuis)", pos: "Repère dans le texte", old: "Passage visé" }[a.pk] || "";
   const psg = a.pt ? `<button class="psg" data-psg="${i}"><b>${lab}</b>« ${esc(a.pt)}${a.pt.length >= 220 ? "…" : ""} »</button>` : "";
   return `<div class="am ${a.ch}" id="am-${i}">
-    <div class="h"><span class="ch">${ch}</span><a class="nb" href="${esc(a.u)}" target="_blank" rel="noopener">${a.sa ? "Sous-amdt " : "Amdt "}${esc(num)}</a>${a.par ? `<span class="au">à l'amdt ${esc(a.par)}</span>` : ""}<span class="au">${esc(aut)}${nom}</span></div>
+    <div class="h">${tagHtml(i)}<span class="ch">${ch}</span><a class="nb" href="${esc(a.u)}" target="_blank" rel="noopener">${a.sa ? "Sous-amdt " : "Amdt "}${esc(num)}</a>${a.par ? `<span class="au">à l'amdt ${esc(a.par)}</span>` : ""}<span class="au">${esc(aut)}${nom}</span></div>
     ${psg}
     <div class="x cl">${x}</div>
     <button class="more" data-more>Lire tout l'exposé</button>
@@ -256,7 +269,8 @@ function chClass(list){
   const s = list.some(i => D.amdts[i].ch === "S"), a = list.some(i => D.amdts[i].ch === "AN");
   return " has" + (s && !a ? " s-only" : "") + (a && !s ? " an-only" : "");
 }
-function marks(list){
+function marks(list){ return ""; }
+function marksOld(list){
   if (!list || !list.length) return "";
   const s = list.filter(i => D.amdts[i].ch === "S").length, a = list.length - s;
   return (s ? `<span class="mk s" title="Amendements du Sénat à cet endroit">→ ${s}</span>` : "") + (a ? `<span class="mk" title="Amendements de l'Assemblée à cet endroit">→ ${a}</span>` : "");
@@ -283,8 +297,8 @@ function render(){
       const title = b.etat ? fin : (fin ? (fin === "liminaire" ? "Article liminaire" : `Article ${fin === "1" ? "1<sup>er</sup>" : esc(fin)}`) : `Article${b.nav.length > 1 ? "s" : ""} ${esc(b.nav.length > 1 ? b.nav[0] + " à " + b.nav[b.nav.length - 1] : nav)}`);
       const ex = b.etat ? "" : (fin && nav && nav !== fin && fin !== "liminaire" ? `article ${esc(nav)} de la navette` : (!fin ? "supprimé au cours de la navette" : ""));
       const cnt = ART.find(x => x.i === i)?.n || 0;
-      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${ex ? `<span class="ex">${ex}</span>` : ""}${tag ? `<span class="orig ${tag.replace(/\s/g,"")}">${tag === "S1" ? "Sénat 1re lecture" : "AN nouvelle lecture"}</span>` : ""}${marks(list)}</div>${notesHtml(list)}</div>`;
-      toc += `<a href="#b${i}" class="${b.supp ? "sup" : ""}"><span>${b.etat ? fin : (fin ? (fin === "liminaire" ? "Art. liminaire" : "Art. " + esc(fin)) : "Art. " + esc(b.nav[0]) + (b.nav.length > 1 ? "…" : "") + " (suppr.)")}${fin && nav && nav !== fin && !b.etat && fin !== "liminaire" ? ` <span style="color:#999">(${esc(nav)})</span>` : ""}</span><span class="c${cnt ? " on" : ""}">${cnt || ""}</span></a>`;
+      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${b.lab && !b.etat ? `<span class="lab">${esc(b.lab)}</span>` : ""}${ex ? `<span class="ex">${ex}</span>` : ""}${tag ? `<span class="orig ${tag.replace(/\s/g,"")}">${tag === "S1" ? "Sénat 1re lecture" : "AN nouvelle lecture"}</span>` : ""}${marks(list)}</div>${notesHtml(list)}</div>`;
+      toc += `<a href="#b${i}" class="${b.supp ? "sup" : ""}"><span>${b.etat ? fin : (fin ? (fin === "liminaire" ? "Art. liminaire" : "Art. " + esc(fin)) : "Art. " + esc(b.nav[0]) + (b.nav.length > 1 ? "…" : "") + " (suppr.)")}${fin && nav && nav !== fin && !b.etat && fin !== "liminaire" ? ` <span style="color:#999">(${esc(nav)})</span>` : ""}${b.lab && !b.etat ? `<small class="tl">${esc(b.lab)}</small>` : ""}</span><span class="c${cnt ? " on" : ""}">${cnt || ""}</span></a>`;
       return;
     }
     // alinéa
@@ -297,6 +311,7 @@ function render(){
   close();
   $("#doc").innerHTML = h;
   $("#toc").innerHTML = toc;
+  placeTags();
   document.querySelectorAll("#doc .chg[data-a]").forEach(e => { if (e.dataset.a.split(" ").every(k => D.amdts[+k] && D.amdts[+k].ch === "S")) e.classList.add("s"); });
 }
 
@@ -356,6 +371,51 @@ function go(id){
   $("#res").hidden = true; $("#toc").classList.remove("open"); $("#tocb").setAttribute("aria-pressed", "false");
 }
 
+// ------------------------------------------------------------- étiquettes dans le texte
+// Après chaque passage surligné : le numéro de l'amendement qui l'a écrit. Sans passage précis :
+// en début d'alinéa, ou à côté du titre de l'article.
+function placeTags(){
+  const MAX = 6;
+  const byK = new Map();
+  document.querySelectorAll("#doc .chg[data-a]").forEach(e => e.dataset.a.split(" ").forEach(k => { if (!byK.has(k)) byK.set(k, []); byK.get(k).push(e); }));
+  const perBox = new Map();   // conteneur -> [[ancre, k]]
+  const push = (box, anchor, k, mode) => { if (!perBox.has(box)) perBox.set(box, []); perBox.get(box).push({ anchor, k, mode }); };
+  D.amdts.forEach((a, k) => {
+    if (a.b === null || a.b === undefined) return;
+    const els = byK.get(String(k));
+    if (els && els.length){
+      // un passage peut être découpé (italiques) : étiquette après le dernier morceau de chaque groupe
+      const groups = [];
+      els.forEach(e => { const box = e.closest(".txt,td") || e.parentElement; const g = groups.find(x => x.box === box); if (g) g.last = e; else groups.push({ box, last: e }); });
+      groups.forEach(g => push(g.box, g.last, k, "after"));
+      return;
+    }
+    const blk = document.getElementById("b" + a.b); if (!blk) return;
+    if (blk.classList.contains("art")){ const t = blk.querySelector(".atitle"); if (t) push(t, null, k, "end"); }
+    else { const t = blk.querySelector(".txt"); if (t) push(t, null, k, "start"); }
+  });
+  perBox.forEach((list, box) => {
+    // regroupe par ancre pour garder les étiquettes côte à côte
+    const byAnchor = new Map();
+    list.forEach(x => { const key = x.anchor || box; if (!byAnchor.has(key)) byAnchor.set(key, { x, ks: [] }); byAnchor.get(key).ks.push(x.k); });
+    let shown = 0;
+    byAnchor.forEach(({ x, ks }) => {
+      let html = "";
+      ks.forEach(k => { if (shown < MAX) { html += tagHtml(k); shown++; } });
+      const frag = document.createRange().createContextualFragment(html);
+      if (x.mode === "after") x.anchor.after(frag);
+      else if (x.mode === "end") box.appendChild(frag);
+      else { const n = box.querySelector(":scope > .n, :scope > .otag"); const ref = box.querySelector(":scope > .otag") || n; if (ref) ref.after(frag); else box.prepend(frag); }
+    });
+    const total = list.length;
+    if (total > MAX){
+      const more = document.createElement("span"); more.className = "tg more"; more.textContent = "+" + (total - MAX);
+      more.title = (total - MAX) + " autres amendements à cet endroit"; more.dataset.tg = list[MAX].k;
+      box.appendChild(more);
+    }
+  });
+}
+
 // ------------------------------------------------------------- flèche carte -> passage modifié
 let ACTIVE = null, PINNED = null;
 function spansOf(k){ return [...document.querySelectorAll(`.chg[data-a~="${k}"]`)]; }
@@ -402,6 +462,8 @@ function activate(k){
 }
 document.addEventListener("mouseover", e => {
   if (PINNED !== null) return;
+  const t = e.target.closest("#doc [data-tg]");
+  if (t){ const k = t.dataset.tg; if (k !== ACTIVE) activate(k); return; }
   const c = e.target.closest(".am"); const s = e.target.closest(".chg");
   if (c){ const k = c.id.slice(3); if (k !== ACTIVE) activate(k); return; }
   if (s){ const k = s.dataset.a.split(" ")[0]; if (k !== ACTIVE) activate(k); return; }
@@ -422,8 +484,9 @@ function showPassage(k){
 document.addEventListener("click", e => {
   const ps = e.target.closest("[data-psg]");
   if (ps){ showPassage(+ps.dataset.psg); return; }
-  const ch = e.target.closest(".chg");
-  if (ch){ const ids = ch.dataset.a.split(" "); const k = ids[0];
+  const tgEl = e.target.closest("[data-tg]");
+  const ch = tgEl || e.target.closest(".chg");
+  if (ch){ const k = tgEl ? tgEl.dataset.tg : ch.dataset.a.split(" ")[0];
     let card = document.getElementById("am-" + k);
     if (!card){ const btn = [...document.querySelectorAll("[data-rest]")].find(b => b.dataset.rest.split(",").includes(k)); if (btn){ btn.click(); card = document.getElementById("am-" + k); } }
     if (card){ PINNED = k; card.scrollIntoView({ behavior: "smooth", block: "nearest" }); setTimeout(() => { activate(k); PINNED = null; }, 400); }

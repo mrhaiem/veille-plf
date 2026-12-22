@@ -384,6 +384,14 @@ def main(blocks_path, senat_path, an_path, *rest):
         if r.get("sp"):
             o["sp"] = r["sp"]; o["pt"] = r["pt"]; o["pk"] = r["pk"]
         out_amdts.append(o)
+    # intitulés courts des articles (rédigés à partir du texte, sources/intitules_articles.json)
+    try:
+        labs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sources", "intitules_articles.json"), encoding="utf-8"))
+    except Exception:
+        labs = {}
+    for b in blocks:
+        if b["t"] == "art" and b.get("nav") and labs.get(b["nav"][0]):
+            b["lab"] = labs[b["nav"][0]]
     for b in blocks:
         for k in ("tag",):
             if not b.get(k):
