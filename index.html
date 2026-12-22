@@ -220,6 +220,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[\u2010-\u2013]/g, "-").replace(/\s+/g, " ");
+const DATA_V = "20261222b";   // à changer à chaque nouvelle version de texte_adopte.json (évite l'ancienne en cache)
 let D = null, BY = {}, ART = [], SEARCH = [];
 
 function tagOf(h){ const m = /^\s*(?:<[^>]+>)*\s*\((S1|AN NL)\)\s*/.exec(h); return m ? m[1] : ""; }
@@ -299,7 +300,7 @@ function render(){
       const title = b.etat ? fin : (fin ? (fin === "liminaire" ? "Article liminaire" : `Article ${fin === "1" ? "1<sup>er</sup>" : esc(fin)}`) : `Article${b.nav.length > 1 ? "s" : ""} ${esc(b.nav.length > 1 ? b.nav[0] + " à " + b.nav[b.nav.length - 1] : nav)}`);
       const ex = b.etat ? "" : (fin && nav && nav !== fin && fin !== "liminaire" ? `article ${esc(nav)} de la navette` : (!fin ? "supprimé au cours de la navette" : ""));
       const cnt = ART.find(x => x.i === i)?.n || 0;
-      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${b.lab && !b.etat ? `<span class="lab">${esc(b.lab)}</span>` : ""}${ex ? `<span class="ex">${ex}</span>` : ""}${tag ? `<span class="orig ${tag.replace(/\s/g,"")}">${tag === "S1" ? "Sénat 1re lecture" : "AN nouvelle lecture"}</span>` : ""}${marks(list)}</div>${notesHtml(list)}</div>`;
+      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${ex ? `<span class="ex">${ex}</span>` : ""}${tag ? `<span class="orig ${tag.replace(/\s/g,"")}">${tag === "S1" ? "Sénat 1re lecture" : "AN nouvelle lecture"}</span>` : ""}${marks(list)}</div>${notesHtml(list)}</div>`;
       toc += `<a href="#b${i}" class="${b.supp ? "sup" : ""}"><span title="${esc(b.lab || "")}">${b.etat ? fin : (fin ? (fin === "liminaire" ? "Art. liminaire" : "Art. " + esc(fin)) : "Art. " + esc(b.nav[0]) + (b.nav.length > 1 ? "…" : "") + " (suppr.)")}${fin && nav && nav !== fin && !b.etat && fin !== "liminaire" ? ` <span style="color:#999">(${esc(nav)})</span>` : ""}${b.lc && !b.etat ? ` <b class="lc">· ${esc(b.lc)}</b>` : ""}${b.lab && !b.etat && b.lab !== b.lc ? `<small class="tl">${esc(b.lab)}</small>` : ""}</span><span class="c${cnt ? " on" : ""}">${cnt || ""}</span></a>`;
       return;
     }
@@ -517,7 +518,7 @@ $("#q").addEventListener("focus", () => { if ($("#q").value.trim().length > 1) d
 $("#qx").addEventListener("click", () => { $("#q").value = ""; doSearch(); $("#q").focus(); });
 $("#showdel").addEventListener("change", e => { document.body.classList.toggle("showdel", e.target.checked); if (ACTIVE !== null) activate(ACTIVE); });
 
-fetch("texte_adopte.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
+fetch("texte_adopte.json?v=" + DATA_V, { cache: "no-cache" }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
   D = j; buildIndex(); render();
   const s = D.amdts.filter(a => a.ch === "S").length, a = D.amdts.length - s;
   const arts = ART.filter(x => x.b.fin && !x.b.etat).length;
