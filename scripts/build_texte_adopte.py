@@ -430,6 +430,7 @@ def main(blocks_path, senat_path, an_path, *rest):
             r["_vivant"] = bool(parent and parent["_vivant"]) and r["_vivant"] if r.get("prec") == "passage" else bool(parent and parent["_vivant"])
     from collections import Counter as _C
     print("écartés (effet disparu du texte définitif) :", _C((r["ch"], r.get("prec", ""), r.get("pk", "")) for r in amdts if not r["_vivant"]))
+    tous = list(amdts)   # tous les amendements adoptés, avant tri : sert au parcours de chaque article
     amdts = [r for r in amdts if r["_vivant"]]
     # tout ce que chaque amendement conservé a écrit : rédactions longues alignées mot à mot sur le texte
     for r in amdts:
@@ -457,6 +458,52 @@ def main(blocks_path, senat_path, an_path, *rest):
             r["b"] = k0 if isinstance(k0, int) else k0[0]
             r["prec"], r["pk"] = "passage", kd
             r["pt"] = re.sub(r"\s+", " ", segs_of(a)[k0].plain[s0:s1]).strip()[:220]
+    # Articles réécrits en entier par l'Assemblée (« Rédiger ainsi cet article ») : l'amendement reprend
+    # l'essentiel du texte du Sénat. Les mots qui reprennent la rédaction d'un amendement du Sénat sont
+    # rendus au Sénat ; l'amendement de l'Assemblée ne garde que le reste.
+    RETABLIR = re.compile(r"(?i)^\s*(?:I\.\s*–\s*)?rétablir (?:ainsi )?cet article")
+    vivants = {id(r) for r in amdts}
+    for a in sorted({r.get("a") for r in amdts if r["ch"] == "AN" and r.get("ent") and r.get("a") is not None}):
+        ans = [r for r in amdts if r.get("a") == a and r["ch"] == "AN" and r.get("ent")]
+        if any(RETABLIR.match(r["p"]) for r in ans):
+            continue   # article supprimé par le Sénat puis rétabli : rien du Sénat à y retrouver
+        couvert = defaultdict(list)
+        for r in [r for r in tous if r["ch"] == "S" and r.get("a") == a and not SUPPR.match(r["p"])]:
+            al = align_passages(segs_of(a), r["p"], whole=r.get("prec") == "creation", strict=False)
+            if not al:
+                continue
+            deja = [(tuple(x[0]) if isinstance(x[0], list) else x[0], x[1], x[2], x[3]) for x in r.get("sp") or []]
+            sp = merge_spans([x for x in deja if x[3] in ("new", "del")], al)
+            cle = lambda k: (k, -1, -1) if isinstance(k, int) else k
+            sp.sort(key=lambda x: (cle(x[0]), x[1]))
+            r["sp"] = [[x[0] if isinstance(x[0], int) else list(x[0]), x[1], x[2], x[3]] for x in sp]
+            k0, s0, s1, kd = sp[0]
+            if r.get("prec") != "creation":
+                r["b"] = k0 if isinstance(k0, int) else k0[0]
+                r["prec"], r["pk"] = "passage", kd
+                r["pt"] = re.sub(r"\s+", " ", segs_of(a)[k0].plain[s0:s1]).strip()[:220]
+            else:
+                r["b"], r["pt"], r["pk"], r["ent"] = a, "", "new", 1
+            r["repris"] = 1   # texte du Sénat repris par l'Assemblée dans sa réécriture
+            for k, x0, x1, kd in sp:
+                couvert[k].append((x0, x1))
+            if id(r) not in vivants:
+                amdts.append(r); vivants.add(id(r))
+        if not couvert:
+            continue
+        for r in ans:
+            reste = []
+            for k, x0, x1, kd in r.get("sp") or []:
+                kk = k if isinstance(k, int) else tuple(k)
+                parts = [(x0, x1)]
+                for c0, c1 in sorted(couvert.get(kk, [])):
+                    parts = [q for p0, p1 in parts for q in ((p0, min(p1, c0)), (max(p0, c1), p1)) if q[1] - q[0] > 0]
+                txt = segs_of(a)[kk].plain
+                for p0, p1 in parts:
+                    if len(re.findall(r"\w{2,}", txt[p0:p1])) >= 1:   # pas de reliquat fait de ponctuation seule
+                        reste.append([k, p0, p1, kd])
+            r["sp"] = reste
+            r["reprise"] = 1   # réécriture qui reprend en partie le texte du Sénat
     # d'où vient la rédaction de chaque article (mentions S1 / AN NL du document officiel + amendements)
     par_art = defaultdict(list)
     for r in amdts:
@@ -474,6 +521,62 @@ def main(blocks_path, senat_path, an_path, *rest):
         elif tag == "AN NL":
             b["prov"] = ("AN+" if an_cree else "R" if any(r["ch"] == "AN" and re.match(r"(?i)\s*(?:I\.\s*–\s*)?rétablir (?:ainsi )?cet article", r["p"]) for r in L)
                          else "ANr" if any(r["ch"] == "AN" and r.get("ent") for r in L) else "S+AN" if s_cree else "SAN")
+    # Parcours de chaque article dans la navette, en quelques étapes : projet du Gouvernement ou article
+    # créé, ce qu'en a fait le Sénat (1re lecture), puis l'Assemblée (nouvelle lecture, 49.3). Calculé sur
+    # tous les amendements adoptés, y compris ceux dont l'effet a disparu depuis.
+    REECR = re.compile(r"(?i)^\s*(?:I\.\s*–\s*)?rédiger ainsi cet article")
+    tous_art = defaultdict(list)
+    for r in tous:
+        tous_art[r.get("a")].append(r)
+    for i in order:
+        b = blocks[i]
+        if b.get("etat"):
+            continue
+        navs = b.get("nav") or [""]
+        pl = len(navs) > 1
+        e = (lambda sg, pr: pr if pl else sg)
+        initial = all(re.fullmatch(r"\d+|liminaire", n or "") for n in navs)
+        L = tous_art[i]
+        S = [r for r in L if r["ch"] == "S"]
+        A = [r for r in L if r["ch"] == "AN"]
+        s_sup = any(SUPPR.match(r["p"]) for r in S)
+        s_mod = any(not SUPPR.match(r["p"]) and not r.get("add") for r in S)
+        s_cre = any(r.get("add") for r in S)
+        a_sup = any(SUPPR.match(r["p"]) for r in A)
+        a_ret = any(RETABLIR.match(r["p"]) for r in A)
+        a_rew = any(REECR.match(r["p"]) for r in A)
+        a_cre = any(r.get("prec") == "creation" for r in A)
+        a_mod = any(not (SUPPR.match(r["p"]) or RETABLIR.match(r["p"]) or REECR.match(r["p"])) for r in A)
+        tag = b.get("tag")
+        if initial:
+            st = ["projet du Gouvernement"]
+            if s_sup:
+                st.append(e("supprimé par le Sénat", "supprimés par le Sénat"))
+            elif s_mod:
+                st.append(e("modifié par le Sénat", "modifiés par le Sénat"))
+        elif a_cre and not s_cre and tag != "S1":
+            st = [e("créé par l'Assemblée", "créés par l'Assemblée")]
+        else:
+            st = [e("créé par le Sénat", "créés par le Sénat")]
+        if b.get("supp"):
+            if not (initial and s_sup and not a_sup):
+                st.append(e("supprimé par l'Assemblée", "supprimés par l'Assemblée"))
+            else:
+                st.append("suppression maintenue par l'Assemblée")
+        elif not (a_cre and len(st) == 1 and st[0].startswith("créé par l'Assemblée")):
+            if initial and s_sup:
+                st.append("rétabli par l'Assemblée")
+            elif a_ret:
+                st.append("rétabli par l'Assemblée")
+            elif a_rew:
+                st.append("réécrit par l'Assemblée")
+            elif a_mod or tag == "AN NL":
+                st.append("modifié par l'Assemblée")
+            elif len(st) == 1 and initial:
+                st = ["projet du Gouvernement, adopté sans modification"]
+            else:
+                st.append("conservé tel quel par l'Assemblée")
+        b["parc"] = st
     for k, r in enumerate(amdts):
         for key, s0, s1, kind in r.get("sp") or []:
             key = key if isinstance(key, int) else tuple(key)
@@ -505,6 +608,9 @@ def main(blocks_path, senat_path, an_path, *rest):
             o["sp"] = r["sp"]; o["pt"] = r["pt"]; o["pk"] = r["pk"]
         if r.get("ent"):
             o["ent"] = 1
+        for k in ("repris", "reprise"):
+            if r.get(k):
+                o[k] = 1
         out_amdts.append(o)
     # intitulés courts des articles (rédigés à partir du texte, sources/intitules_articles.json)
     try:
@@ -519,6 +625,47 @@ def main(blocks_path, senat_path, an_path, *rest):
                 b["lab"] = long_[k]
             if court.get(k):
                 b["lc"] = court[k]
+    # Liens de chaque article vers le projet de loi initial (texte et exposé des motifs) et vers les
+    # commentaires d'article des rapports (sources/liens_articles.json : pages des sommaires, ancres du Sénat)
+    try:
+        L = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sources", "liens_articles.json"), encoding="utf-8"))
+    except Exception:
+        L = {}
+    def pg(doc, k):
+        d = L.get(doc) or {}
+        n = (d.get("pages") or {}).get(k)
+        return (f"{d['url']}#page={n}", n) if n else (None, None)
+    for b in blocks:
+        if b["t"] != "art" or not b.get("nav"):
+            continue
+        liens = []
+        for k in b["nav"]:
+            suf = f" (art. {k})" if len(b["nav"]) > 1 else ""
+            u, n = pg("plf", k)
+            if u:
+                liens.append({"g": "Projet de loi initial", "t": f"Texte et exposé des motifs{suf}", "p": n, "u": u})
+            u, n = pg("an1", k)
+            if u:
+                liens.append({"g": "Assemblée, 1re lecture", "t": f"Commentaire du rapporteur général{suf}", "p": n, "u": u})
+            u = (L.get("sen1") or {}).get("liens", {}).get(k)
+            if u:
+                liens.append({"g": "Sénat, 1re lecture", "t": f"Commentaire de la rapporteure générale{suf}", "u": u})
+            u, n = pg("annl1", k)
+            if not u:
+                u, n = pg("annl2", k)
+            if u:
+                liens.append({"g": "Assemblée, nouvelle lecture", "t": f"Commentaire du rapporteur général{suf}", "p": n, "u": u})
+        if liens:
+            b["liens"] = liens
+    # résumé d'une phrase de chaque amendement (resumes_texte_adopte.json, clé « S:I-9 » / « AN:1845 »), pour le PDF
+    try:
+        RS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "resumes_texte_adopte.json"), encoding="utf-8"))
+    except Exception:
+        RS = {}
+    for o in out_amdts:
+        v = RS.get(f"{o['ch']}:{o['num']}")
+        if v:
+            o["rs"] = v
     for b in blocks:
         for k in ("tag",):
             if not b.get(k):

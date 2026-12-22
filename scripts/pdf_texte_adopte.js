@@ -1,4 +1,5 @@
-// Génère texte_adopte.pdf (texte définitif + amendements dépliés) à partir de index.html.
+// Génère texte_adopte.pdf (texte définitif + amendements dépliés, chacun réduit à son résumé d'une phrase :
+// les règles @media print de index.html masquent exposés et passages cités) à partir de index.html.
 // Usage : (depuis la racine du site, servi en local)  python3 -m http.server 8790 &
 //         node scripts/pdf_texte_adopte.js http://localhost:8790/ texte_adopte.pdf <dossier node_modules avec @fontsource/source-serif-4 et @fontsource/inter>
 const fs = require("fs"), path = require("path");

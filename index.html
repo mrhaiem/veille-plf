@@ -63,7 +63,16 @@ nav.toc.open{display:block;position:fixed;inset:56px 0 0 0;background:#fff;z-ind
 .atitle{align-content:flex-start;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:10px 0 6px}
 .atitle h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:22px;margin:0}
 .atitle .ex{font-size:12.5px;color:var(--muted)}
-.cnt{flex-basis:100%;font-size:13px;color:var(--muted)} .cnt .o{color:var(--ink)} .cnt b{font-weight:600} .cnt .S{color:var(--sen)} .cnt .AN{color:var(--an)}
+.cnt{flex-basis:100%;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline} .cnt .o{color:var(--ink)} .cnt b{font-weight:600} .cnt .S{color:var(--sen)} .cnt .AN{color:var(--an)}
+.cnt .lb{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-right:6px}
+.cnt .ar{color:#aaa;margin:0 5px}
+.lk{flex-basis:100%;font-size:12.5px;color:var(--muted);line-height:1.5}
+.lk .lb{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;margin-right:6px}
+.lk a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
+.lk a:hover{color:var(--accent)}
+.lk .pg{color:var(--muted)}
+.lk .sep{margin:0 6px;color:#bbb}
+.am .rs{display:none}
 .otag{font:500 10.5px/1 Inter,sans-serif;padding:2px 5px;border-radius:2px;margin-right:6px;vertical-align:2px;border:1px solid currentColor}
 .otag.S{color:var(--sen)}.otag.AN{color:var(--an)}
 .art.supp .atitle h2{font-size:17px;color:#888;font-weight:400}
@@ -176,7 +185,13 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
   .am .au{font-size:6.6pt}
   .am .x{margin-top:2px}
   .am .x p{margin:0 0 2px}
-  .am .x.cl{display:block;-webkit-line-clamp:unset;overflow:visible}
+  .am .x,.am .psg{display:none!important}
+  .am .rs{display:block;margin-top:2px}
+  .cnt{font-size:7.5pt;gap:0 8px}
+  .cnt .lb{font-size:6pt}
+  .lk{font-size:6.8pt}
+  .lk .lb{font-size:6pt}
+  .lk a{border-bottom-width:.5px}
   .am .psg{font-size:6.9pt;padding:2px 5px;margin:3px 0 1px}
   .am .psg b{font-size:5.8pt;margin-bottom:1px}
   .am .note{font-size:6.2pt;margin-top:2px}
@@ -196,7 +211,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
   <h1>Loi de finances pour 2027 : le texte adopté et les amendements qui l'ont construit</h1>
   <p class="sub">Texte adopté en lecture définitive par l'Assemblée nationale le 18 décembre 2026 (<a href="https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance" target="_blank" rel="noopener">T.A. n° 413</a>, version provisoire), avant décision du Conseil constitutionnel et promulgation. Seuls figurent les amendements dont l'effet se retrouve encore dans le texte définitif, chacun placé en face du passage qu'il a modifié, avec son exposé des motifs. Les amendements adoptés puis supprimés ou réécrits au cours de la navette sont écartés.</p>
   <div class="stats" id="stats"></div>
-  <div class="legend"><span><b style="color:var(--ink)">Le texte affiché est le texte définitif.</b> Sous chaque titre, « Origine » dit quelle chambre a écrit l'article : le Sénat en 1re lecture, l'Assemblée en nouvelle lecture (49.3), ou les deux.</span><span><span class="chg s" style="cursor:default">bleu</span> : écrit par un amendement du Sénat. <span class="chg" style="cursor:default">magenta</span> : de l'Assemblée. <span class="chg mix" style="cursor:default">bleu souligné de magenta</span> : apport du Sénat repris par l'Assemblée. Survolez un passage pour voir son amendement.</span><span>Ce qui n'est pas surligné vient du projet de loi ou n'a pas pu être rattaché automatiquement à un amendement.</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
+  <div class="legend"><span><b style="color:var(--ink)">Le texte affiché est le texte définitif.</b> Sous chaque titre, « Parcours » retrace l'article dans la navette : projet du Gouvernement ou article créé, puis ce qu'en ont fait le Sénat (1re lecture) et l'Assemblée (nouvelle lecture, 49.3). Les liens mènent au projet de loi initial (texte et exposé des motifs) et aux commentaires de l'article dans les rapports des deux commissions des finances.</span><span><span class="chg s" style="cursor:default">bleu</span> : écrit par un amendement du Sénat. <span class="chg" style="cursor:default">magenta</span> : de l'Assemblée. <span class="chg mix" style="cursor:default">bleu souligné de magenta</span> : apport du Sénat repris par l'Assemblée. Survolez un passage pour voir son amendement.</span><span>Ce qui n'est pas surligné vient du projet de loi ou n'a pas pu être rattaché automatiquement à un amendement.</span><span>Les numéros en marge sont ceux des alinéas du texte de nouvelle lecture (n° 3609), cités par les amendements de l'Assemblée.</span></div>
 </div>
 <div class="bar"><div class="in">
   <button class="chip toc-btn" id="tocb" aria-pressed="false">Sommaire</button>
@@ -217,7 +232,7 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[\u2010-\u2013]/g, "-").replace(/\s+/g, " ");
-const DATA_V = "20261222g";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
+const DATA_V = "20261222h";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
 // Si le navigateur affiche une ancienne copie de la page, version.txt (jamais en cache) diffère : on recharge une fois.
 function checkVersion(){
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(v => {
@@ -249,6 +264,8 @@ function amHtml(a, i){
   const x = (a.x || "").split("\n").filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("") || `<p><i>Pas d'exposé publié.</i></p>`;
   let note = "";
   if (a.prec === "creation") note = "Cet amendement a créé l'article : son texte est surligné dans tout l'article.";
+  else if (a.repris) note = "Rédaction du Sénat reprise par l'Assemblée quand elle a réécrit l'article : ces passages sont surlignés en bleu.";
+  else if (a.reprise) note = "Cet amendement a réécrit tout l'article en reprenant en partie la rédaction du Sénat : les passages repris d'amendements du Sénat sont en bleu ; le magenta couvre le reste de sa rédaction, où peuvent figurer des mots du projet de loi initial qu'il a conservés.";
   else if (a.ent) note = "Cet amendement a réécrit tout l'article : son texte est surligné dans tout l'article.";
   else if (a.approx) note = "Article additionnel : emplacement déduit de l'ordre d'adoption (article supprimé ou réécrit depuis).";
   else if (a.prec === "article" && !/^\s*(I\.\s*–\s*)?Supprimer cet article/i.test(a.p || "")) note = "Placé en tête d'article : les mots qu'il visait ont été réécrits ou supprimés par la suite.";
@@ -259,6 +276,7 @@ function amHtml(a, i){
   return `<div class="am ${a.ch}" id="am-${i}">
     <div class="h">${tagHtml(i)}<span class="ch">${ch}</span><a class="nb" href="${esc(a.u)}" target="_blank" rel="noopener">${a.sa ? "Sous-amdt " : "Amdt "}${esc(num)}</a>${a.par ? `<span class="au">à l'amdt ${esc(a.par)}</span>` : ""}<span class="au">${esc(aut)}${nom}</span></div>
     ${psg}
+    <div class="rs">${esc(a.rs || "")}</div>
     <div class="x cl">${x}</div>
     <button class="more" data-more>Lire tout l'exposé</button>
     <details><summary>Dispositif</summary><div>${esc(a.p || "")}</div></details>
@@ -275,20 +293,17 @@ function notesHtml(list){
   return `<div class="notes">${shown}${rest.length ? `<button class="grp-more" data-rest="${rest.join(",")}">+ ${rest.length} autre${rest.length > 1 ? "s" : ""} amendement${rest.length > 1 ? "s" : ""} à cet endroit</button>` : ""}</div>`;
 }
 
-// D'où vient la rédaction de l'article (champ prov, calculé par build_texte_adopte.py) et combien d'amendements l'ont construite.
-const PROV = {
-  "S": "Texte voté par le Sénat", "S+": "Article créé par le Sénat",
-  "SAN": "Texte du Sénat, puis modifié par l'Assemblée", "S+AN": "Article créé par le Sénat, puis modifié par l'Assemblée",
-  "ANr": "Article réécrit par l'Assemblée", "R": "Article rétabli par l'Assemblée", "AN+": "Article créé par l'Assemblée" };
+// Parcours de l'article dans la navette (champ parc, calculé par build_texte_adopte.py) et nombre d'amendements encore en vigueur.
 function countHtml(i){
   const x = ART.find(y => y.i === i); if (!x) return "";
   const an = x.n - x.s, pl = n => n > 1 ? "s" : "";
-  let o = PROV[x.b.prov] || "";
-  if (x.b.prov === "S") o = x.s ? "Texte du projet de loi, modifié par le Sénat" : "Texte voté par le Sénat, sans amendement repéré";
-  if (x.b.prov === "ANr" && x.s) o += ", en gardant des apports du Sénat";
+  const st = x.b.parc || [];
+  const o = st.map((e, k) => `<span class="st">${esc(k ? e : e.charAt(0).toUpperCase() + e.slice(1))}</span>`).join('<span class="ar" aria-hidden="true">→</span>');
   const k = [x.s ? `<b class="S">${x.s} amendement${pl(x.s)} du Sénat</b>` : "", an ? `<b class="AN">${an} amendement${pl(an)} de l'Assemblée</b>` : ""].filter(Boolean).join(" et ");
-  if (!o && !k) return "";
-  return `<div class="cnt">${o ? `<span class="o">Origine : ${o.charAt(0).toLowerCase() + o.slice(1)}</span>` : ""}${o && k ? " · " : ""}${k}</div>`;
+  const COURT = { "Projet de loi initial": "Exposé des motifs (projet initial)", "Assemblée, 1re lecture": "Rapport AN, 1re lecture", "Sénat, 1re lecture": "Rapport Sénat", "Assemblée, nouvelle lecture": "Rapport AN, nouvelle lecture" };
+  const lk = (x.b.liens || []).map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener" title="${esc(l.g + " : " + l.t + (l.p ? ", page " + l.p : ""))}">${esc(COURT[l.g] || l.g)}${/\(art\./.test(l.t) ? " " + esc(l.t.replace(/^.*(\(art\.[^)]*\))$/, "$1")) : ""}${l.p ? ` <span class="pg">p. ${l.p}</span>` : ""}</a>`).join('<span class="sep">·</span>');
+  if (!o && !k && !lk) return "";
+  return `${o || k ? `<div class="cnt">${o ? `<span class="o"><span class="lb">Parcours</span>${o}</span>` : ""}${k ? `<span class="k">${o && !x.b.supp ? "En vigueur : " : ""}${k}</span>` : ""}</div>` : ""}${lk ? `<div class="lk"><span class="lb">Sources</span>${lk}</div>` : ""}`;
 }
 function otag(t){ return t ? `<span class="otag ${t === "S1" ? "S" : "AN"}" title="Alinéa dont la rédaction vient ${t === "S1" ? "du Sénat (1re lecture)" : "de l'Assemblée (nouvelle lecture)"}">${t === "S1" ? "texte du Sénat" : "texte de l'Assemblée"}</span>` : ""; }
 
@@ -324,7 +339,7 @@ function render(){
       const title = b.etat ? fin : (fin ? (fin === "liminaire" ? "Article liminaire" : `Article ${fin === "1" ? "1<sup>er</sup>" : esc(fin)}`) : `Article${b.nav.length > 1 ? "s" : ""} ${esc(b.nav.length > 1 ? b.nav[0] + " à " + b.nav[b.nav.length - 1] : nav)}`);
       const ex = b.etat ? "" : (fin && nav && nav !== fin && fin !== "liminaire" ? `article ${esc(nav)} de la navette` : (!fin ? "supprimé au cours de la navette" : ""));
       const cnt = ART.find(x => x.i === i)?.n || 0;
-      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${ex ? `<span class="ex">${ex}</span>` : ""}${b.supp ? "" : countHtml(i)}${marks(list)}</div>${notesHtml(list)}</div>`;
+      h += `<section class="art${b.supp ? " supp" : ""}" id="b${i}"><div class="ahead${chClass(list)}"><div class="atitle"><h2>${title}</h2>${ex ? `<span class="ex">${ex}</span>` : ""}${countHtml(i)}${marks(list)}</div>${notesHtml(list)}</div>`;
       toc += `<a href="#b${i}" class="${b.supp ? "sup" : ""}"><span title="${esc(b.lab || "")}">${b.etat ? fin : (fin ? (fin === "liminaire" ? "Art. liminaire" : "Art. " + esc(fin)) : "Art. " + esc(b.nav[0]) + (b.nav.length > 1 ? "…" : "") + " (suppr.)")}${fin && nav && nav !== fin && !b.etat && fin !== "liminaire" ? ` <span style="color:#999">(${esc(nav)})</span>` : ""}${b.lc && !b.etat ? ` <b class="lc">· ${esc(b.lc)}</b>` : ""}</span><span class="c${cnt ? " on" : ""}">${cnt || ""}</span></a>`;
       return;
     }
