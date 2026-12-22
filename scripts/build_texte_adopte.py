@@ -319,7 +319,8 @@ def main(blocks_path, senat_path, an_path, *rest):
                 r.pop("approx", None)
 
     # passage précis : mots insérés, substitués ou supprimés, retrouvés dans le texte de l'article
-    from passages import Seg, find_passages
+    from passages import Seg, align_passages, find_passages, merge_spans
+    REECRIT = re.compile(r"(?i)^\s*(?:I\.\s*–\s*)?(?:rédiger ainsi cet article|rétablir (?:ainsi )?cet article)")
     seg_cache = {}
 
     def segs_of(a):
@@ -430,6 +431,49 @@ def main(blocks_path, senat_path, an_path, *rest):
     from collections import Counter as _C
     print("écartés (effet disparu du texte définitif) :", _C((r["ch"], r.get("prec", ""), r.get("pk", "")) for r in amdts if not r["_vivant"]))
     amdts = [r for r in amdts if r["_vivant"]]
+    # tout ce que chaque amendement conservé a écrit : rédactions longues alignées mot à mot sur le texte
+    for r in amdts:
+        a = r.get("a")
+        if a is None or blocks[a].get("supp") or SUPPR.match(r["p"]):
+            continue
+        entier = r.get("prec") == "creation" or bool(REECRIT.match(r["p"]))
+        al = align_passages(segs_of(a), r["p"], whole=entier, strict=r["ch"] == "S" and not entier)
+        if entier:
+            r["ent"] = 1
+        if not al:
+            continue
+        deja = [(tuple(x[0]) if isinstance(x[0], list) else x[0], x[1], x[2], x[3]) for x in r.get("sp") or []]
+        # un repère approximatif (« part », « pos », « old ») ne sert plus dès qu'on a mieux
+        sp = merge_spans([x for x in deja if x[3] in ("new", "del")] or [], al)
+        cle = lambda k: (k, -1, -1) if isinstance(k, int) else k
+        sp.sort(key=lambda x: (cle(x[0]), x[1]))
+        r["sp"] = [[x[0] if isinstance(x[0], int) else list(x[0]), x[1], x[2], x[3]] for x in sp]
+        if entier:
+            r["b"] = a                       # carte en tête d'article : elle porte sur l'ensemble
+            r["pt"], r["pk"] = "", "new"
+            r["prec"] = "creation" if r.get("prec") == "creation" else "reecrit"
+        elif not deja or not r.get("pt") or r.get("pk") not in ("new", "del"):
+            k0, s0, s1, kd = sp[0]
+            r["b"] = k0 if isinstance(k0, int) else k0[0]
+            r["prec"], r["pk"] = "passage", kd
+            r["pt"] = re.sub(r"\s+", " ", segs_of(a)[k0].plain[s0:s1]).strip()[:220]
+    # d'où vient la rédaction de chaque article (mentions S1 / AN NL du document officiel + amendements)
+    par_art = defaultdict(list)
+    for r in amdts:
+        par_art[r.get("a")].append(r)
+    for i in order:
+        b = blocks[i]
+        if b.get("supp") or b.get("etat"):
+            continue
+        L, tag = par_art[i], b.get("tag")
+        suffixe = bool(re.search(r"[a-zA-Z]", (b.get("nav") or [""])[0])) and b.get("fin") != "liminaire"
+        an_cree = any(r["ch"] == "AN" and r.get("prec") == "creation" for r in L)
+        s_cree = suffixe and (tag == "S1" or any(r["ch"] == "S" for r in L))
+        if tag == "S1":
+            b["prov"] = "S+" if s_cree else "S"
+        elif tag == "AN NL":
+            b["prov"] = ("AN+" if an_cree else "R" if any(r["ch"] == "AN" and re.match(r"(?i)\s*(?:I\.\s*–\s*)?rétablir (?:ainsi )?cet article", r["p"]) for r in L)
+                         else "ANr" if any(r["ch"] == "AN" and r.get("ent") for r in L) else "S+AN" if s_cree else "SAN")
     for k, r in enumerate(amdts):
         for key, s0, s1, kind in r.get("sp") or []:
             key = key if isinstance(key, int) else tuple(key)
@@ -459,6 +503,8 @@ def main(blocks_path, senat_path, an_path, *rest):
             o["par"] = r["par"]
         if r.get("sp"):
             o["sp"] = r["sp"]; o["pt"] = r["pt"]; o["pk"] = r["pk"]
+        if r.get("ent"):
+            o["ent"] = 1
         out_amdts.append(o)
     # intitulés courts des articles (rédigés à partir du texte, sources/intitules_articles.json)
     try:

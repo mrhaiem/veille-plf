@@ -320,3 +320,109 @@ def find_passages(segs, prefer_key, disp, max_spans=6):
     # on ne garde les repères / anciens mots que si rien de plus parlant n'a été trouvé
     strong = [f for f in found if f[3] in ("new", "del", "part")]
     return strong or found[:1]
+
+
+# ------------------------------------------------------------------ rédactions longues (articles ou alinéas réécrits)
+# find_passages repère quelques mots ; ici on aligne mot à mot chaque ligne du dispositif avec chaque alinéa
+# du texte définitif, pour que TOUT ce qu'un amendement a écrit soit surligné et relié à sa carte.
+WORD = re.compile(r"[^\W_]+", re.U)
+LONG_REDAC = re.compile(r"(?i)r[ée]diger ainsi|ainsi r[ée]dig|ainsi r[ée]tabli|r[ée]tablir|ins[ée]rer|compl[ée]ter|remplacer|substituer|article additionnel")
+
+
+def _words(norm, idx=None):
+    return [(m.group(0), m.start(), m.end()) for m in WORD.finditer(norm)]
+
+
+def _new_lines(disp):
+    out = []
+    for line in (disp or "").split("\n"):
+        if GAGE.search(line) or not line.strip():
+            continue
+        # mots anciens ou repères cités dans une instruction : « supprimer les mots : « … » », « après le mot : … »
+        line = re.sub(r"(?i)(supprimer|après|avant|remplacer|substituer aux?)\s+(les?|la|l['’])?\s*(mots?|références?|montants?|taux|années?|dates?)\s*:\s*«[^»]*»", " ", line)
+        w = [x[0] for x in _words(normalize(line))]
+        if len(w) >= 6:
+            out.append(w)
+    return out
+
+
+def _shingles(w, n=5):
+    return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def align_passages(segs, disp, whole=False, strict=False):
+    """[(clé, début, fin, "new")] : portions d'alinéas en vigueur écrites par l'amendement.
+    whole : l'amendement a écrit tout l'article (création, « Rédiger ainsi cet article »).
+    strict : amendement de 1re lecture, dont l'alinéa a pu être réécrit ensuite : on exige davantage."""
+    from difflib import SequenceMatcher
+    if not LONG_REDAC.search(disp or "") or CREDITS.search(disp or ""):
+        return []
+    lines = [(w, _shingles(w)) for w in _new_lines(disp)]
+    courts = {tuple(x[0] for x in _words(normalize(l))) for l in (disp or "").split("\n")} if whole else set()
+    if not lines:
+        return []
+    out = []
+    for key, sg in segs.items():
+        # mots en vigueur seulement (hors passages barrés et hors marque d'origine)
+        ws = [(t, a, b) for t, a, b in _words(sg.norm) if sg.idx[a] >= sg.skip and not sg.chars[sg.idx[a]][4]]
+        toks = [w[0] for w in ws]
+        if len(ws) < 6:
+            # article entièrement écrit par l'amendement : ses alinéas très courts (« – le f est ainsi rédigé : ») comptent aussi
+            if whole and len(ws) >= 3 and tuple(toks) in courts:
+                out.append((key, sg.idx[ws[0][1]], sg.idx[ws[-1][2] - 1] + 1, "new"))
+            continue
+        # « L'article … est ainsi modifié : » : formule commune à tous les amendements, elle ne prouve rien
+        if not whole and len(toks) < 14 and re.search(r"ainsi (modifié|rédigé|rétabli)e?s?$", " ".join(toks)):
+            continue
+        sh = _shingles(toks)
+        best = None
+        for w, lsh in lines:
+            if not (sh & lsh) and w != toks:
+                continue
+            bl = [m for m in SequenceMatcher(None, w, toks, autojunk=False).get_matching_blocks() if m.size]
+            strong = [m for m in bl if m.size >= 4]
+            n = sum(m.size for m in strong)
+            if not strong or max(m.size for m in strong) < min(8, len(toks), len(w)):
+                continue
+            tot = sum(m.size for m in bl)
+            if best is None or n > best[0]:
+                best = (n, tot / len(toks), tot / len(w), strong)
+        if not best:
+            continue
+        n, cov, cov_line, strong = best
+        if strict and cov_line < .6:
+            continue
+        if not strict and not whole and max(cov, cov_line) < .5:
+            continue
+        # au-delà de 60 % de l'alinéa, les écarts sont des retouches de forme : on relie l'alinéa d'un seul tenant
+        gap = 10 ** 6 if cov >= .6 else 3
+        runs = []
+        for m in strong:
+            if runs and m.b - runs[-1][1] <= gap:
+                runs[-1][1] = m.b + m.size
+            else:
+                runs.append([m.b, m.b + m.size])
+        for a, b in runs:
+            out.append((key, sg.idx[ws[a][1]], sg.idx[ws[b - 1][2] - 1] + 1, "new"))
+    return out
+
+
+def merge_spans(*lists):
+    """Réunit des passages en fusionnant ceux qui se chevauchent dans un même alinéa."""
+    by = {}
+    for L in lists:
+        for k, a, b, kind in L:
+            by.setdefault(k, []).append((a, b, kind))
+    out = []
+    for k, L in by.items():
+        L.sort()
+        cur = None
+        for a, b, kind in L:
+            if cur and kind != "del" and cur[2] != "del" and a <= cur[1] + 3:
+                cur = (cur[0], max(cur[1], b), cur[2] if RANK[cur[2]] <= RANK[kind] else kind)
+            else:
+                if cur:
+                    out.append((k, *cur))
+                cur = (a, b, kind)
+        out.append((k, *cur))
+    return out
