@@ -220,7 +220,18 @@ mark{background:#ffe066;color:inherit;padding:0 1px}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[\u2010-\u2013]/g, "-").replace(/\s+/g, " ");
-const DATA_V = "20261222b";   // à changer à chaque nouvelle version de texte_adopte.json (évite l'ancienne en cache)
+const DATA_V = "20261222c";   // à changer à chaque nouvelle version de texte_adopte.json ou de cette page, avec version.txt (évite l'ancienne en cache)
+// Si le navigateur affiche une ancienne copie de la page, version.txt (jamais en cache) diffère : on recharge une fois.
+function checkVersion(){
+  fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(v => {
+    v = v.trim(); if (!v || v === DATA_V) return;
+    try { if (sessionStorage.getItem("vreload") === v) return; sessionStorage.setItem("vreload", v); } catch (e) {}
+    const u = new URL(location.href); u.searchParams.set("v", v); location.replace(u.toString());
+  }).catch(() => {});
+}
+checkVersion();
+addEventListener("pageshow", e => { if (e.persisted) checkVersion(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkVersion(); });
 let D = null, BY = {}, ART = [], SEARCH = [];
 
 function tagOf(h){ const m = /^\s*(?:<[^>]+>)*\s*\((S1|AN NL)\)\s*/.exec(h); return m ? m[1] : ""; }
