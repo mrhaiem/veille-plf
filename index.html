@@ -227,9 +227,9 @@ function amHtml(a, i){
   let note = "";
   if (a.prec === "creation") note = "Article additionnel : cet amendement a créé l'article.";
   else if (a.approx) note = "Article additionnel : emplacement déduit de l'ordre d'adoption (article supprimé ou réécrit depuis).";
-  else if (a.prec === "article" && !/^\s*(I\.\s*–\s*)?Supprimer cet article/i.test(a.p || "")) note = "Placé en tête d'article : passage réécrit ou supprimé depuis.";
+  else if (a.prec === "article" && !/^\s*(I\.\s*–\s*)?Supprimer cet article/i.test(a.p || "")) note = "Placé en tête d'article : les mots qu'il visait ont été réécrits ou supprimés par la suite.";
   else if (a.prec === "alinea~") note = "Placé à l'alinéa le plus proche de celui cité par l'amendement.";
-  else if (a.prec === "texte" || a.prec === "alinea") note = "Alinéa modifié ; les mots exacts n'ont pas pu être isolés.";
+  else if (a.prec === "texte" || a.prec === "alinea") note = "Cet amendement a modifié cet alinéa, mais les mots qu'il a changés n'ont pas été retrouvés tels quels dans le texte final (retouchés depuis) : voir son dispositif.";
   const lab = { new: "Passage ajouté ou modifié", del: "Passage supprimé (visible avec « Passages supprimés »)", part: "Passage approché (réécrit depuis)", pos: "Repère dans le texte", old: "Passage visé" }[a.pk] || "";
   const psg = a.pt ? `<button class="psg" data-psg="${i}"><b>${lab}</b>« ${esc(a.pt)}${a.pt.length >= 220 ? "…" : ""} »</button>` : "";
   return `<div class="am ${a.ch}" id="am-${i}">

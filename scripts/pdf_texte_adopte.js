@@ -19,6 +19,8 @@ const { chromium } = require("playwright");
     font("inter", "inter-latin-500-normal.woff2", "Inter", 500, "normal"),
     font("inter", "inter-latin-600-normal.woff2", "Inter", 600, "normal"),
     font("inter", "inter-latin-700-normal.woff2", "Inter", 700, "normal"),
+    font("inter", "inter-latin-400-italic.woff2", "Inter", 400, "italic"),
+    font("inter", "inter-latin-600-italic.woff2", "Inter", 600, "italic"),
   ].join("\n");
   const b = await chromium.launch();
   const p = await b.newPage();
