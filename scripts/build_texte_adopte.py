@@ -389,9 +389,14 @@ def main(blocks_path, senat_path, an_path, *rest):
         labs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sources", "intitules_articles.json"), encoding="utf-8"))
     except Exception:
         labs = {}
+    court, long_ = labs.get("court", {}), labs.get("long", labs)
     for b in blocks:
-        if b["t"] == "art" and b.get("nav") and labs.get(b["nav"][0]):
-            b["lab"] = labs[b["nav"][0]]
+        if b["t"] == "art" and b.get("nav"):
+            k = b["nav"][0]
+            if long_.get(k):
+                b["lab"] = long_[k]
+            if court.get(k):
+                b["lc"] = court[k]
     for b in blocks:
         for k in ("tag",):
             if not b.get(k):
