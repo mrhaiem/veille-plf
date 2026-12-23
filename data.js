@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "LF 2027 : cinq recours devant le Conseil constitutionnel",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 fait l'objet de cinq recours enregistrés le 21 décembre, dont celui du Premier ministre sur les indemnités de rupture (art. 2). Le Conseil statue dans le mois, ou sous huit jours si l'urgence est déclarée ; la promulgation est suspendue jusque-là.",
-  "alerte": "Texte non promulgué : indemnités de rupture (art. 2), LMNP (art. 17) et contrats solaires S06-S10 (art. 165) sont contestés ; surtaxe d'IS et autres mesures nouvelles attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-22T06:35:43Z",
+  "titre": "LF 2027 : décision du Conseil constitutionnel attendue avant fin décembre",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 fait l'objet de six saisines du 21 décembre, dont celle du Premier ministre sur les indemnités de rupture (art. 2). Selon un cabinet d'avocats, le Conseil statuerait en urgence, les 27 ou 28 décembre ; la promulgation est suspendue jusque-là.",
+  "alerte": "Texte non promulgué : indemnités de rupture (art. 2), LMNP (art. 17), TVA de la télévision (art. 59) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
+  "majLe": "2026-12-23T06:34:13Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -87,17 +87,131 @@ window.VEILLE = {
    },
    {
     "date": "21 déc.",
-    "label": "Cinq recours enregistrés au Conseil constitutionnel (Premier ministre, députés de la majorité, PS, LFI-écologistes, sénateurs LR)",
+    "label": "Six saisines du Conseil constitutionnel (Premier ministre, trois groupes de députés, deux groupes de sénateurs), affaire n° 2026-919 DC",
     "etat": "fait"
    },
    {
     "date": "Fin déc. – janv.",
-    "label": "Décision du Conseil constitutionnel (un mois, huit jours en cas d'urgence), puis promulgation et JO",
+    "label": "Décision du Conseil constitutionnel (27 ou 28 déc. selon Gossement Avocats, non confirmé), puis promulgation et JO",
     "etat": "encours"
    }
   ]
  },
  "amendements": [
+  {
+   "id": "art33-entree-vigueur",
+   "num": "Art. 33 (texte du Gouvernement)",
+   "titre": "Entrée en vigueur : la règle par défaut des mesures fiscales de la loi de finances",
+   "objet": "Sauf disposition contraire, les mesures fiscales entrent en vigueur le 1er janvier 2027. Par exception, celles relatives aux impositions dont le fait générateur est l'achèvement de l'année civile ou la clôture de l'exercice comptable entrent en vigueur le 31 décembre 2026.",
+   "pratique": "Réflexe à avoir pour chaque mesure sans date propre : en matière d'IR et d'IS, elle toucherait en principe les revenus de 2026 et les exercices clos à compter du 31 décembre 2026. La date de publication au JO est donc à surveiller de près.",
+   "statut": "adopte",
+   "articlePLF": "art. 33 (art. 105 du texte définitif)",
+   "cgi": "LF 2027, art. 105",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Texte définitif, art. 105 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-23T06:34:13Z"
+  },
+  {
+   "id": "senat-av-uc-dediees",
+   "num": "Sénat n° 2774, 10",
+   "titre": "Assurance-vie : les fonds dédiés ne pourront plus loger les titres du groupe familial",
+   "objet": "L'article interdit de loger dans des unités de compte dédiées des actifs émis, garantis ou dus par le souscripteur, l'assuré, un bénéficiaire, leurs proches ou les entités qu'ils contrôlent. Le n° 2774 prive des abattements et du taux réduit (125-0 A) les primes versées dès le 1er octobre 2026 sur les contrats antérieurs non conformes ; le n° 10 exclut les contrats collectifs de retraite professionnelle.",
+   "pratique": "Auditer les contrats français et étrangers qui portent des titres de holding ou de société familiale : l'interdiction s'appliquerait dès le 1er juillet 2027 aux contrats souscrits avant le 1er octobre 2026, et le régime successoral serait aussi en jeu (757 B).",
+   "statut": "adopte",
+   "articlePLF": "art. 6 (art. 16 du texte définitif)",
+   "cgi": "CGI, art. 122, 125-0 A et 757 B ; C. assur., art. L. 131-1-3",
+   "auteurs": "Gouvernement (n° 2774) ; Mme Lavarde, commission des finances (n° 10)",
+   "groupe": "",
+   "gouv": "",
+   "theme": "transmission",
+   "etape": "Repris dans le texte définitif, art. 16 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-11-25",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2774.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-23T06:34:13Z"
+  },
+  {
+   "id": "senat-option-tva-banque",
+   "num": "Sénat n° 2777",
+   "titre": "TVA : la faculté d'option des opérations bancaires et financières rétablie dans le nouveau code",
+   "objet": "La recodification de la TVA dans le code des impositions sur les biens et services (CIBS) ne reprenait plus la faculté d'option prévue par les articles 260 B et 260 C du CGI pour certaines opérations bancaires et financières. L'amendement du Gouvernement y remédie et procède à des corrections rédactionnelles.",
+   "pratique": "À vérifier pour les établissements financiers et les holdings facturant des opérations financières avec option : la recodification ne devrait pas leur faire perdre ce régime. Mettre à jour les renvois au CGI dans les contrats.",
+   "statut": "adopte",
+   "articlePLF": "art. 19 (art. 62 du texte définitif)",
+   "cgi": "CIBS, art. L. 213-52 et L. 213-135 ; CGI, art. 260 B et 260 C",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Repris dans le texte définitif, art. 62 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-11-26",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2777.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-23T06:34:13Z"
+  },
+  {
+   "id": "senat-taxe3-hlm",
+   "num": "Sénat n° 1097 rect.",
+   "titre": "Taxe de 3 % sur les immeubles (990 E) : exonération de plein droit pour le logement social",
+   "objet": "Les organismes HLM, sociétés d'économie mixte de logement social, sociétés de coordination et leurs filiales seraient exonérés de plein droit. L'exposé rappelle que la loi n° 2026-534 du 25 juin 2026 (art. 102) a supprimé l'exonération par simple engagement de communiquer : une déclaration annuelle est désormais nécessaire, hors exonération de plein droit.",
+   "pratique": "L'intérêt dépasse le logement social : pour les autres structures détenant des immeubles français, vérifier que l'exonération ne repose plus sur un ancien engagement de communiquer et calendrier la déclaration annuelle.",
+   "statut": "adopte",
+   "articlePLF": "après art. 8 (art. 34 du texte définitif)",
+   "cgi": "CGI, art. 990 E",
+   "auteurs": "M. Féraud",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Repris dans le texte définitif, art. 34 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-11-25",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1097.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-23T06:34:13Z"
+  },
+  {
+   "id": "senat-bureaux-231ter",
+   "num": "Sénat n° 1199 rect.",
+   "titre": "Taxe sur les bureaux (231 ter) : délais allongés pour transformer des bureaux en logements",
+   "objet": "Le délai de transformation passerait à six ans pour les opérations créant une emprise au sol d'au moins 20 000 m² ou touchant aux structures porteuses avec permis de construire, avec une prolongation possible d'un an au plus. Il serait de huit ans si au moins 50 % de la surface habitable est affectée à du logement locatif social conventionné.",
+   "pratique": "À intégrer aux plannings de restructuration immobilière : seules les opérations dont l'autorisation d'urbanisme est délivrée à compter du 1er janvier 2027 en profiteraient.",
+   "statut": "adopte",
+   "articlePLF": "après art. 8 (art. 33 du texte définitif)",
+   "cgi": "CGI, art. 231 ter et 231 quater",
+   "auteurs": "Mme Blatrix Contat",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Repris dans le texte définitif, art. 33 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-11-25",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1199.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-23T06:34:13Z"
+  },
+  {
+   "id": "art17-fusions-235terXB",
+   "num": "Art. 17 (texte du Gouvernement)",
+   "titre": "Fusions et taxe sur les réductions de capital : les définitions de l'article 210-0 A étendues à l'article 235 ter XB",
+   "objet": "Les définitions fiscales des fusions, scissions et apports de l'article 210-0 A du CGI s'appliqueraient aussi au 2° du II de l'article 235 ter XB, qui régit la taxe sur les réductions de capital par annulation d'actions rachetées. Les renvois propres à l'actionnariat salarié (fonds communs, entreprises solidaires) sont également revus.",
+   "pratique": "Portée surtout technique : pour les groupes qui annulent des titres rachetés après une fusion ou un apport, vérifier la qualification de l'opération au regard de l'article 210-0 A avant de liquider la taxe.",
+   "statut": "adopte",
+   "articlePLF": "art. 17 (art. 60 du texte définitif)",
+   "cgi": "CGI, art. 210-0 A et 235 ter XB",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "distrib",
+   "etape": "Texte définitif, art. 60 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-23T06:34:13Z"
+  },
   {
    "id": "senat-manpacks",
    "num": "Sénat n° 2013 rect. ter",
@@ -623,7 +737,7 @@ window.VEILLE = {
    "num": "Sénat n° 3084 (art. 15)",
    "titre": "Surtaxe d'IS : le Sénat reconduit la contribution exceptionnelle pour un 3e exercice",
    "objet": "Le Sénat a adopté l'article 15 du texte initial, qui reconduit pour un troisième exercice la contribution exceptionnelle sur les bénéfices des grandes entreprises, à un taux réduit par rapport à 2026 selon Ouest-France. Les amendements de suppression (dont n° 942 et n° 1605) et ceux relevant les taux ont été rejetés ; seul l'amendement n° 3084 de la commission, qui plafonne l'assiette de la contribution sur le fret maritime, a été adopté.",
-   "pratique": "La reconduction est acquise au Parlement, mais aux taux de 17,9 % et 35,8 % issus de la nouvelle lecture (voir AN NL n° 1860) : ne plus raisonner sur les taux de première lecture.",
+   "pratique": "La reconduction est acquise au Parlement, mais aux taux de 17,9 % et 35,8 % issus de la nouvelle lecture (voir AN NL n° 1860) : ne plus raisonner sur les taux de première lecture. Pour le fret maritime, le texte définitif fixe la contribution due au titre du second exercice à 8 %, sur une assiette plafonnée à 3,75 Md€ et sans versement anticipé.",
    "articlePLF": "art. 15",
    "auteurs": "Gouvernement ; Christine Lavarde (rapporteure générale) pour le n° 3084",
    "theme": "is",
@@ -1829,14 +1943,14 @@ window.VEILLE = {
   },
   {
    "id": "nl-1845-apport",
-   "num": "AN NL n° 1845",
+   "num": "AN NL n° 1845, 1868",
    "titre": "Apport-cession : le Gouvernement réécrit l'article 5 en nouvelle lecture",
-   "objet": "L'amendement propose une nouvelle rédaction de l'article 5 (régime de l'article 150-0 B ter). Selon l'exposé, il reprend des ajustements proposés par le rapporteur général Philippe Juvin, entend préserver le rôle de soutien à l'investissement du régime et répondre aux préoccupations exprimées en matière de transmission d'entreprises.",
-   "pratique": "Le texte définitif (art. 10) ne vise que les apports réalisés à compter du 1er janvier 2027 : une donation après cession insuffisamment réinvestie, dans les huit ans de l'apport, mettrait fin au report, avec paiement étalé possible sur dix ans.",
+   "objet": "L'amendement propose une nouvelle rédaction de l'article 5 (régime de l'article 150-0 B ter). Selon l'exposé, il reprend des ajustements proposés par le rapporteur général Philippe Juvin, entend préserver le rôle de soutien à l'investissement du régime et répondre aux préoccupations exprimées en matière de transmission d'entreprises. L'amendement n° 1868 de M. Juvin va dans le même sens : la succession n'entraîne pas de taxation et le report est maintenu en cas de donation à une fondation reconnue d'utilité publique, un fonds de dotation ou un fonds de pérennité.",
+   "pratique": "Le texte définitif (art. 10) ne vise que les apports réalisés dès le 1er janvier 2027 : une donation mettrait fin au report si les titres apportés ont été cédés plus de trois ans après l'apport et dans les huit ans, à hauteur du prix non réinvesti, avec paiement étalable sur dix ans.",
    "statut": "adopte",
    "articlePLF": "art. 5",
    "cgi": "CGI, art. 150-0 B ter",
-   "auteurs": "Gouvernement",
+   "auteurs": "Gouvernement (n° 1845) ; M. Juvin (n° 1868)",
    "groupe": "",
    "gouv": "auteur",
    "theme": "plusvalues",
@@ -2003,7 +2117,7 @@ window.VEILLE = {
    "num": "AN NL n° 1873",
    "titre": "TVA : le Gouvernement rétablit la fin du taux de 10 % sur les services de télévision",
    "objet": "L'amendement rétablit l'article 16 du projet initial, supprimé en cours de navette, qui met fin à l'application du taux intermédiaire de TVA de 10 % aux services de télévision. L'exposé invoque la complexité des offres composites associant télévision et vidéo à la demande, non éligible au taux réduit.",
-   "pratique": "Les distributeurs d'offres groupées devraient basculer les services de télévision au taux normal : revoir la ventilation des prix et la facturation, sous réserve de la date d'entrée en vigueur retenue dans le texte définitif.",
+   "pratique": "Les distributeurs d'offres groupées devraient basculer les services de télévision au taux normal : revoir la ventilation des prix et la facturation, sous réserve de la date d'entrée en vigueur retenue dans le texte définitif. Le passage à 20 % est contesté devant le Conseil constitutionnel, selon LegiFiscal.",
    "statut": "adopte",
    "articlePLF": "art. 16",
    "cgi": "CIBS (taux de TVA)",
@@ -2095,6 +2209,53 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-23",
+   "titre": "Six saisines et une décision possible dès les 27 ou 28 décembre ; six mesures ajoutées",
+   "intro": "La loi de finances pour 2027, définitivement adoptée le 18 décembre, reste devant le Conseil constitutionnel (affaire n° 2026-919 DC) et n'est pas promulguée.",
+   "items": [
+    {
+     "phrase": "Calendrier : selon le cabinet Gossement, le Conseil constitutionnel statuerait en urgence, avec une décision attendue les 27 ou 28 décembre ; ce calendrier, issu d'une seule source, n'est pas confirmé officiellement.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Correction : le Sénat et LegiFiscal comptent six saisines, et non cinq (Premier ministre, trois groupes de députés, deux de sénateurs) ; indemnités de rupture, LMNP, TVA de la télévision et contrats solaires sont notamment contestés.",
+     "num": "",
+     "cle": "2026-919 DC"
+    },
+    {
+     "phrase": "Entrée en vigueur : à défaut de date propre, l'article 105 retient le 31 décembre 2026 pour les impôts dont le fait générateur est la fin d'année ou la clôture, ce qui expose les revenus de 2026 et les exercices clos à cette date.",
+     "num": "Art. 33 (texte du Gouvernement)",
+     "cle": "art. 105"
+    },
+    {
+     "phrase": "Assurance-vie : les unités de compte dédiées ne pourraient plus porter des titres émis par le souscripteur, ses proches ou leurs sociétés, dès le 1er juillet 2027 pour les contrats antérieurs à octobre 2026 ; les contrats logeant une holding familiale sont à auditer.",
+     "num": "Sénat n° 2774, 10",
+     "cle": "131-1-3"
+    },
+    {
+     "phrase": "Apport-cession : la fiche précise que le report ne tomberait qu'en cas de donation suivant une cession intervenue entre trois et huit ans après l'apport, pour la seule part du prix non réinvestie ; la succession resterait neutre.",
+     "num": "AN NL n° 1845, 1868",
+     "cle": "150-0 B ter"
+    },
+    {
+     "phrase": "TVA financière : la faculté d'option pour certaines opérations bancaires et financières, oubliée lors de la recodification, est rétablie à l'article 62 ; les contrats qui s'y réfèrent sont à mettre à jour.",
+     "num": "Sénat n° 2777",
+     "cle": "213-135"
+    },
+    {
+     "phrase": "Immobilier d'entreprise : la taxe sur les bureaux laisserait six à huit ans aux transformations complexes en logements, et la taxe de 3 % suppose désormais une déclaration annuelle, sauf exonération de plein droit.",
+     "num": "Sénat n° 1199 rect.",
+     "cle": "231 ter"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort depuis le 4 novembre ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "titre": "Cinq recours au Conseil constitutionnel ; la sélection recalée sur le texte définitif",
@@ -3032,36 +3193,170 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-23",
-   "titre": "Sénat : la 1re partie du PLF 2027 votée d'ici le 28 ou 29 novembre",
-   "intro": "Le Sénat reprend aujourd'hui l'examen de la 1re partie du texte initial du Gouvernement, qui doit se conclure par un scrutin public le 28 ou le 29 novembre.",
-   "items": [
-    {
-     "phrase": "Calendrier précisé par le Sénat : recettes jusqu'au samedi 28 (ou dimanche 29) novembre, dépenses du 30 novembre au 9 décembre ; les votes sur la surtaxe d'IS (art. 15) et l'apport-cession (art. 5) sont donc attendus cette semaine.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "La commission des finances du Sénat examine ce lundi 23 novembre les amendements de séance sur la 1re partie : ses avis donneront une première indication sur les retouches sénatoriales de la fiscalité des entreprises.",
-     "num": "",
-     "cle": "Sénat"
-    },
-    {
-     "phrase": "Aucun résultat de vote du Sénat en séance sur les articles fiscaux des entreprises n'était publié ce matin : rien à intégrer à ce stade dans les simulations clients.",
-     "num": "",
-     "cle": "apport-cession"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée (collecte du 23 novembre) : aucun nouvel amendement, aucun nouveau sort pertinent, aucune correction de la sélection.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-22-six-saisines",
+   "date": "2026-12-22",
+   "titre": "Six saisines, et non cinq : la carte des articles contestés dans la loi de finances pour 2027",
+   "source": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html",
+   "sourceTitre": "LegiFiscal — Loi de finances 2027 : 6 saisines du Conseil constitutionnel",
+   "theme": "procedure",
+   "resume": "<p>LegiFiscal recense <b>six saisines<\/b> déposées le 21 décembre contre la loi de finances pour 2027 (<span class=\"ref\">affaire n° 2026-919 DC<\/span>) : celle du <b>Premier ministre<\/b>, trois de députés et deux de sénateurs. Le Sénat confirme ce nombre.<\/p><p>Les <b>indemnités de rupture<\/b> (<span class=\"ref\">art. 2<\/span>) sont en première ligne : les requérants soutiennent que les ruptures conclues avant le <b>1er octobre 2026<\/b> étaient irréversibles et la réforme imprévisible. Pour le <b>LMNP<\/b> (<span class=\"ref\">art. 17<\/span>), les sénateurs LR relèvent que le plafond de 10 000 € frappe aussi les biens déjà acquis et s'apprécie par foyer.<\/p><p>Sont aussi visés la <b>TVA à 20 %<\/b> sur la télévision (<span class=\"ref\">art. 59<\/span>), l'abattement sur les <b>pensions<\/b> (<span class=\"ref\">art. 7<\/span>), le <b>FCTVA<\/b> (<span class=\"ref\">art. 107<\/span>) et les contrats solaires (<span class=\"ref\">art. 165<\/span>). Plusieurs recours dénoncent des amendements introduits trop tard dans la navette.<\/p><p>Dans les résumés consultés, nous n'avons pas trouvé de grief contre la surtaxe d'IS ni contre la réforme de l'apport-cession.<\/p>",
+   "refs": [
+    "Cons. const., aff. n° 2026-919 DC",
+    "Constitution, art. 45 et 61",
+    "LF 2027, art. 2, 17, 59 et 165"
+   ],
+   "retenir": "Classer les dossiers en deux groupes : ceux qui dépendent d'un article contesté, à garder conditionnels, et ceux dont l'article semble épargné, sans exclure un examen d'office par le Conseil.",
+   "amdts": [
+    "80 duodecies",
+    "LMNP",
+    "S06"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi parle-t-on tantôt de cinq, tantôt de six saisines ?",
+     "a": "<p>Les premiers articles comptaient cinq recours, celui du Premier ministre inclus. LegiFiscal et le Sénat en retiennent désormais six : le Premier ministre, trois groupes de députés et deux groupes de sénateurs. Cinq saisines sont donc parlementaires.<\/p>"
+    },
+    {
+     "q": "Une mesure non contestée est-elle à l'abri ?",
+     "a": "<p>Pas totalement. Saisi de la loi avant promulgation, le Conseil peut relever d'office une question sur un article que personne n'a critiqué, notamment pour un motif de procédure. Le risque paraît toutefois plus faible que pour les articles expressément attaqués.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien de saisines visent la loi de finances pour 2027 ?",
+     "o": [
+      "Quatre saisines",
+      "Cinq saisines",
+      "Huit saisines",
+      "Six saisines"
+     ],
+     "c": 3,
+     "e": "Le Premier ministre, trois groupes de députés et deux groupes de sénateurs : six au total."
+    },
+    {
+     "q": "Que reprochent les sénateurs LR au plafond d'amortissement LMNP ?",
+     "o": [
+      "Son absence de chiffrage budgétaire",
+      "De viser aussi les biens déjà acquis",
+      "Son application limitée aux seules sociétés civiles",
+      "De ne pas viser les meublés de tourisme"
+     ],
+     "c": 1,
+     "e": "Le plafond de 10 000 € s'appliquerait aussi aux biens déjà acquis, souvent financés à crédit."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-urgence-2026-919-dc",
+   "date": "2026-12-22",
+   "titre": "Conseil constitutionnel : une décision en urgence attendue les 27 ou 28 décembre, selon Gossement Avocats",
+   "source": "https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-le-point-sur-le-contenu-des-cinq-saisines-parlementaires-du-conseil-constitutionnel-et-la-suite-de/",
+   "sourceTitre": "Gossement Avocats — Contrats S06-S10 : le contenu des cinq saisines parlementaires et la suite de la procédure",
+   "theme": "autre",
+   "resume": "<p>Le cabinet <b>Gossement Avocats<\/b> indique que les saisines ont été mises en ligne le <b>22 décembre<\/b> et que le Conseil statuera <b>en urgence, sous huit jours<\/b>, avec une décision attendue le <b>27 ou le 28 décembre 2026<\/b>. Nous n'avons pas pu recouper ce calendrier avec une source officielle ; LegiFiscal rappelle le délai de droit commun d'un mois, tout en attendant une décision avant la fin du mois.<\/p><p>Sur la résiliation des contrats solaires <b>S06-S10<\/b> (<span class=\"ref\">art. 165<\/span>), les <b>cinq saisines parlementaires<\/b> invoquent toutes le <b>droit au maintien des conventions légalement conclues<\/b>. Elles rappellent la <span class=\"ref\">décision n° 2020-813 DC<\/span>, qui avait validé une baisse de tarif, et font valoir que la loi met cette fois fin aux contrats eux-mêmes, soit près de <b>222 000<\/b>.<\/p><p>À l'inverse, le <b>Conseil d'État<\/b>, consulté par le Gouvernement, a estimé que le dispositif ne portait pas atteinte aux conventions, car il met fin à l'ensemble du régime d'aides.<\/p>",
+   "refs": [
+    "Cons. const., aff. n° 2026-919 DC",
+    "Cons. const., déc. n° 2020-813 DC",
+    "LF 2027, art. 165"
+   ],
+   "retenir": "Se tenir prêt entre Noël et le Nouvel An : si la décision tombe les 27 ou 28 décembre, il resterait quelques jours pour ajuster les opérations à signer avant le 31.",
+   "amdts": [
+    "S06",
+    "Conseil constitutionnel"
+   ],
+   "cards": [
+    {
+     "q": "Le calendrier est-il officiel ?",
+     "a": "<p>Non, à notre connaissance. L'urgence et les dates des 27 ou 28 décembre viennent d'une seule source, un cabinet d'avocats. Le délai de huit jours, décompté depuis le 21 décembre, expirerait le 29 décembre. Il faut suivre le site du Conseil constitutionnel.<\/p>"
+    },
+    {
+     "q": "En quoi l'affaire diffère-t-elle de celle de 2020 ?",
+     "a": "<p>La loi de finances pour 2021 réduisait un tarif d'achat, ce que le Conseil avait admis. L'article 165 met fin aux contrats. Selon les saisines, ce changement de nature et le nombre de contrats en cause appellent des garanties plus fortes.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel grief figure dans les cinq saisines parlementaires sur l'article 165 ?",
+     "o": [
+      "Le droit au maintien des conventions",
+      "La seule liberté d'entreprendre des exploitants",
+      "La libre administration des communes",
+      "Le principe de laïcité"
+     ],
+     "c": 0,
+     "e": "Le droit au maintien des conventions légalement conclues est invoqué dans les cinq saisines."
+    },
+    {
+     "q": "À quelle date la décision est-elle attendue selon le cabinet Gossement ?",
+     "o": [
+      "Les 24 ou 25 décembre 2026",
+      "Les 4 ou 5 janvier 2027",
+      "Les 27 ou 28 décembre",
+      "Vers le 21 janvier 2027"
+     ],
+     "c": 2,
+     "e": "Le cabinet annonce une décision en urgence les 27 ou 28 décembre, sans confirmation officielle trouvée."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-entree-vigueur-angles-morts",
+   "date": "2026-12-23",
+   "titre": "Texte définitif : la règle d'entrée en vigueur et cinq mesures passées sous les radars",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — Texte adopté n° 413 (lecture définitive, version provisoire)",
+   "theme": "procedure",
+   "resume": "<p>L'<b>article 105<\/b> du texte définitif fixe la règle par défaut : les mesures fiscales entrent en vigueur le <b>1er janvier 2027<\/b>, mais le <b>31 décembre 2026<\/b> lorsque le fait générateur de l'impôt est l'achèvement de l'année civile ou la clôture de l'exercice. C'est ce qui expose, en l'absence de date propre, les <b>indemnités de rupture<\/b> de 2026.<\/p><p>D'autres mesures méritent l'attention :<\/p><ul><li><b>Assurance-vie<\/b> (<span class=\"ref\">art. 16<\/span>) : interdiction de loger dans un fonds dédié des titres émis par le souscripteur, ses proches ou leurs sociétés ;<\/li><li><b>TVA<\/b> (<span class=\"ref\">art. 62<\/span>) : option rétablie pour certaines opérations bancaires et financières ;<\/li><li><b>Taxe sur les bureaux<\/b> (<span class=\"ref\">art. 33<\/span>) : délais de transformation portés à six ou huit ans ;<\/li><li><b>Taxe de 3 %<\/b> (<span class=\"ref\">art. 34<\/span>) : exonération de plein droit du logement social ;<\/li><li><b>Réductions de capital<\/b> (<span class=\"ref\">art. 60<\/span>) : définitions des fusions de l'<span class=\"ref\">article 210-0 A<\/span> étendues à l'<span class=\"ref\">article 235 ter XB<\/span>.<\/li><\/ul><p>Le texte est provisoire et suspendu à la décision du Conseil constitutionnel.<\/p>",
+   "refs": [
+    "TA n° 413, art. 16, 33, 34, 60, 62 et 105",
+    "C. assur., art. L. 131-1-3",
+    "CGI, art. 235 ter XB"
+   ],
+   "retenir": "Avant le 31 décembre, recenser les clients détenant des titres de leur propre groupe dans un contrat d'assurance-vie et vérifier, mesure par mesure, si une date d'effet spéciale déroge à l'article 105.",
+   "amdts": [
+    "texte définitif",
+    "131-1-3",
+    "235 ter XB"
+   ],
+   "cards": [
+    {
+     "q": "Quand une mesure d'IS sans date propre s'applique-t-elle ?",
+     "a": "<p>Le fait générateur de l'IS étant la clôture de l'exercice, la mesure entrerait en vigueur le 31 décembre 2026. Elle toucherait donc les exercices clos à compter de cette date, y compris l'exercice 2026 des sociétés clôturant avec l'année civile, sauf disposition contraire.<\/p>"
+    },
+    {
+     "q": "Que deviennent les contrats d'assurance-vie déjà souscrits ?",
+     "a": "<p>Pour les contrats souscrits avant le 1er octobre 2026, l'interdiction s'appliquerait à compter du 1er juillet 2027. Les produits des primes versées dès le 1er octobre 2026 sur un contrat non conforme perdraient toutefois les abattements et le taux réduit de l'article 125-0 A.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "À quelle date entre en vigueur une mesure d'IS dépourvue de date propre ?",
+     "o": [
+      "Le 1er janvier 2027",
+      "Le 31 décembre 2026",
+      "Le 1er juillet 2027",
+      "Le jour de la promulgation"
+     ],
+     "c": 1,
+     "e": "L'article 105 retient le 31 décembre 2026 lorsque le fait générateur est la clôture de l'exercice."
+    },
+    {
+     "q": "Quels actifs l'article 16 bannit-il des fonds dédiés d'assurance-vie ?",
+     "o": [
+      "Toutes les actions de sociétés non cotées",
+      "Les parts de fonds immobiliers étrangers",
+      "Les obligations d'État",
+      "Les titres des sociétés du souscripteur"
+     ],
+     "c": 3,
+     "e": "Sont visés les actifs émis, garantis ou dus par le souscripteur, l'assuré, un bénéficiaire, leurs proches ou les entités contrôlées."
+    }
+   ]
+  },
   {
    "id": "2026-12-21-cinq-saisines",
    "date": "2026-12-21",
@@ -3069,7 +3364,7 @@ window.VEILLE = {
    "source": "https://fiscalonline.com/outils-fiscaux/loi-finances-2027-premier-ministre-quatre-groupes-parlementaires",
    "sourceTitre": "Fiscalonline — Loi de finances pour 2027 : le Premier ministre et quatre groupes parlementaires saisissent le Conseil",
    "theme": "procedure",
-   "resume": "<p>Le Conseil constitutionnel a enregistré le <b>21 décembre 2026 cinq recours<\/b> contre la loi de finances pour 2027, rapporte Fiscalonline. Le <b>Premier ministre<\/b> a déféré le seul <b>article 2<\/b>, relatif aux indemnités de rupture, pour savoir si le plafond d'exonération d'un <b>PASS<\/b> peut s'appliquer dès les revenus de 2026, au regard des <span class=\"ref\">articles 4 et 16 de la DDHC<\/span>.<\/p><p>Les quatre autres recours émanent de <b>députés de la majorité<\/b>, de <b>députés socialistes<\/b>, de <b>députés LFI et écologistes<\/b> et de <b>sénateurs LR<\/b>. Selon la presse, la fiscalité des indemnités de rupture et la résiliation anticipée des contrats solaires S06-S10 concentrent les critiques.<\/p><p>Le Conseil statue en principe dans un délai d'<b>un mois<\/b>, ramené à <b>huit jours<\/b> si le Gouvernement déclare l'urgence. Dans cette hypothèse, une décision interviendrait au plus tard le <b>29 décembre<\/b> ; nous n'avons pas trouvé confirmation que l'urgence ait été demandée. La saisine suspend le délai de promulgation : aucune mesure nouvelle n'est donc encore en vigueur.<\/p>",
+   "resume": "<p>Le Conseil constitutionnel a enregistré le <b>21 décembre 2026 cinq recours<\/b> contre la loi de finances pour 2027, rapporte Fiscalonline. Le <b>Premier ministre<\/b> a déféré le seul <b>article 2<\/b>, relatif aux indemnités de rupture, pour savoir si le plafond d'exonération d'un <b>PASS<\/b> peut s'appliquer dès les revenus de 2026, au regard des <span class=\"ref\">articles 4 et 16 de la DDHC<\/span>.<\/p><p>Les quatre autres recours émanent de <b>députés de la majorité<\/b>, de <b>députés socialistes<\/b>, de <b>députés LFI et écologistes<\/b> et de <b>sénateurs LR<\/b>. Selon la presse, la fiscalité des indemnités de rupture et la résiliation anticipée des contrats solaires S06-S10 concentrent les critiques.<\/p><p>Le Conseil statue en principe dans un délai d'<b>un mois<\/b>, ramené à <b>huit jours<\/b> si le Gouvernement déclare l'urgence. Dans cette hypothèse, une décision interviendrait au plus tard le <b>29 décembre<\/b> ; nous n'avons pas trouvé confirmation que l'urgence ait été demandée. La saisine suspend le délai de promulgation : aucune mesure nouvelle n'est donc encore en vigueur.<\/p><p><b>Mise à jour du 23 décembre<\/b> : le Sénat fait état de <b>six saisines<\/b> au total, celle du Premier ministre comprise.<\/p>",
    "refs": [
     "Constitution, art. 61",
     "DDHC, art. 4 et 16",
