@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "LF 2027 : décision du Conseil constitutionnel attendue avant fin décembre",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 fait l'objet de six saisines du 21 décembre, dont celle du Premier ministre sur les indemnités de rupture (art. 2). Selon un cabinet d'avocats, le Conseil statuerait en urgence, les 27 ou 28 décembre ; la promulgation est suspendue jusque-là.",
-  "alerte": "Texte non promulgué : indemnités de rupture (art. 2), LMNP (art. 17), TVA de la télévision (art. 59) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-23T06:34:13Z",
+  "titre": "LF 2027 : le Conseil constitutionnel n'a pas encore statué, promulgation suspendue",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 fait l'objet de six saisines enregistrées le 21 décembre, et nous n'avions trouvé aucune décision au matin du 24 décembre. Un cabinet d'avocats l'attend pour les 27 ou 28 décembre, sans confirmation officielle ; la loi ne peut être promulguée avant.",
+  "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
+  "majLe": "2026-12-24T06:37:40Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -98,6 +98,120 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "art2-dirigeants-revocation",
+   "num": "Art. 2 (texte du Gouvernement)",
+   "titre": "Révocation des dirigeants : exonération ramenée de trois plafonds de sécurité sociale à un seul",
+   "objet": "L'article 2 supprime les mots « trois fois » au 2 de l'article 80 duodecies du CGI : en cas de cessation forcée des fonctions d'un mandataire social, seule la fraction de l'indemnité supérieure à un plafond annuel de la sécurité sociale (48 060 € en 2026) est imposable, contre trois plafonds auparavant. L'article ne fixe pas de date propre à cette mesure.",
+   "pratique": "Exposition en principe dès les indemnités perçues en 2026, sauf censure ou réserve du Conseil constitutionnel. Recenser les révocations et transactions de l'année et prévoir une clause sur la charge fiscale dans les accords en cours.",
+   "statut": "adopte",
+   "articlePLF": "art. 2 (art. 2 du texte définitif)",
+   "cgi": "CGI, art. 80 duodecies, 2",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "salaries",
+   "etape": "Texte définitif, art. 2 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-24T06:37:40Z"
+  },
+  {
+   "id": "art25-vehicules-propres",
+   "num": "Art. 25 (texte du Gouvernement)",
+   "titre": "Véhicules propres (39 decies A) : déduction recentrée sur les utilitaires et les poids lourds de 2027 à 2030",
+   "objet": "Le nouveau I quater de l'article 39 decies A ouvre une déduction assise sur le surcoût des véhicules neufs à énergie propre acquis du 1er janvier 2027 au 31 décembre 2030 : 20 % de 2,6 à moins de 3,5 tonnes, 60 % de 3,5 à 16 tonnes, 40 % au-delà. Le crédit-bail et la location avec option d'achat y ouvrent droit ; plusieurs échéances du régime antérieur sont ramenées de 2030 à 2026.",
+   "pratique": "Comparer, avant toute commande, le régime applicable en 2026 et celui de 2027. L'assiette étant le surcoût par rapport à un véhicule comparable d'une autre énergie, conserver les devis de référence.",
+   "statut": "adopte",
+   "articlePLF": "art. 25 (art. 81 du texte définitif)",
+   "cgi": "CGI, art. 39 decies A",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 81 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-24T06:37:40Z"
+  },
+  {
+   "id": "art25-tva-vehicules-salaries",
+   "num": "Art. 25, II (texte du Gouvernement)",
+   "titre": "TVA : la voiture mise à disposition d'un salarié ou d'un dirigeant taxée au moins sur sa valeur normale",
+   "objet": "Un nouvel article L. 213-58-1 du CIBS relève la base de TVA à la valeur normale lorsque l'entreprise met un moyen de transport à la disposition d'un salarié ou d'un dirigeant pour un prix inférieur. Cette valeur est celle du marché ou, à défaut, le montant des dépenses engagées. À l'Assemblée, des amendements proposaient d'écarter cette règle.",
+   "pratique": "Les montages fondés sur un loyer modique refacturé au salarié pour ouvrir la déduction de la TVA perdent une partie de leur intérêt. Revoir contrats et refacturations avant le 1er janvier 2027, date d'effet par défaut.",
+   "statut": "adopte",
+   "articlePLF": "art. 25 (art. 81 du texte définitif)",
+   "cgi": "CIBS, art. L. 213-58-1",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 81 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-24T06:37:40Z"
+  },
+  {
+   "id": "art32-sanctions-detaxe",
+   "num": "Art. 32 (texte du Gouvernement)",
+   "titre": "TVA à l'exportation : nouvelles amendes pour les intermédiaires et les vendeurs",
+   "objet": "L'article 1788 F du CGI est complété à propos de l'exonération de l'article L. 213-15 du CIBS : amende jusqu'à 500 000 € et retrait d'agrément pour l'intermédiaire agréé qui aide un intermédiaire non agréé, jusqu'à 60 € par document irrégulier pour l'assujetti (plafond annuel d'un million d'euros), et 50 % de la TVA en cause en cas de fraude documentaire.",
+   "pratique": "Commerçants et intermédiaires ont intérêt à auditer leurs preuves d'exportation et la validité des agréments avant le 1er janvier 2027, date d'entrée en vigueur de l'article.",
+   "statut": "adopte",
+   "articlePLF": "art. 32 (art. 104 du texte définitif)",
+   "cgi": "CGI, art. 1788 F ; CIBS, art. L. 213-15",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Texte définitif, art. 104 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-24T06:37:40Z"
+  },
+  {
+   "id": "art26-zonages-2027",
+   "num": "Art. 26 (texte du Gouvernement)",
+   "titre": "Bassins urbains à dynamiser et zones de développement prioritaire : exonérations prorogées d'un an, jusqu'en 2027",
+   "objet": "L'article 84 du texte définitif reporte de 2026 à 2027 l'échéance de l'exonération d'impôt sur les bénéfices de l'article 44 sexdecies et des exonérations de cotisation foncière des entreprises des articles 1463 A et 1463 B, propres notamment aux bassins urbains à dynamiser et aux zones de développement prioritaire. Il a été adopté sans modification par rapport au projet initial.",
+   "pratique": "Une implantation prévue en 2027 dans l'une de ces zones resterait éligible, mais la prorogation ne vaut que pour un an : caler le calendrier de création de l'activité et vérifier le zonage applicable.",
+   "statut": "adopte",
+   "articlePLF": "art. 26 (art. 84 du texte définitif)",
+   "cgi": "CGI, art. 44 sexdecies, 44 septdecies, 1463 A et 1463 B",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "is",
+   "etape": "Texte définitif, art. 84 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-24T06:37:40Z"
+  },
+  {
+   "id": "senat-outremer-2030",
+   "num": "Sénat n° 93 rect. bis, 153 rect., 300 rect. quater, 1250",
+   "titre": "Investissements outre-mer : aides fiscales prorogées d'un an, jusqu'en 2030",
+   "objet": "Les amendements adoptés au Sénat le 24 novembre visaient une prorogation des aides fiscales à l'investissement outre-mer jusqu'en 2034. Le texte définitif retient une échéance plus courte : 2030 au lieu de 2029, notamment pour les articles 199 undecies B, 217 undecies, 244 quater W, X et Y du CGI.",
+   "pratique": "Le gain de visibilité se limite à une année : pour les programmes longs, conserver des conditions suspensives liées à la date d'achèvement ou de mise en service.",
+   "statut": "adopte",
+   "articlePLF": "après art. 7 (art. 29 du texte définitif)",
+   "cgi": "CGI, art. 199 undecies B, 217 undecies, 244 quater W, X et Y",
+   "auteurs": "M. Fouassin ; Mme Malet ; Mme Tetuanui ; M. Lurel",
+   "groupe": "RDPI, SER",
+   "gouv": "",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 29 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1250.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-24T06:37:40Z"
+  },
   {
    "id": "art33-entree-vigueur",
    "num": "Art. 33 (texte du Gouvernement)",
@@ -996,7 +1110,7 @@ window.VEILLE = {
    "num": "I-3654 (+ 11 identiques : I-407, I-1708, I-953, I-1094, I-3204…)",
    "titre": "Suramortissement « industrie 4.0 » étendu à l'intelligence artificielle",
    "objet": "Les logiciels et équipements recourant à l'IA pour la conception, la fabrication, la maintenance ou l'optimisation de la production deviennent éligibles. L'article 9 est adopté par 160 voix contre 4.",
-   "pratique": "Déduction de 80 % (petites) / 40 % (moyennes et ETI), régime réel, biens neufs acquis 2027-2029 sur commande ferme après le 1er oct. 2026. Point de consensus : forte probabilité de maintien. Sécuriser les dates de commande.",
+   "pratique": "Mise à jour : l'IA n'est pas nommée dans la liste des biens éligibles du texte définitif (art. 35). Un logiciel de conception, de fabrication ou de maintenance recourant à l'IA pourrait relever de la catégorie générale des logiciels, à sécuriser au cas par cas ; commande ferme à compter du 1er octobre 2026.",
    "statut": "adopte",
    "articlePLF": "art. 9",
    "cgi": "CGI art. 39 decies H (nouveau)",
@@ -1015,7 +1129,7 @@ window.VEILLE = {
    "num": "I-522, I-2277",
    "titre": "Suramortissement 4.0 : ajout des investissements de cybersécurité",
    "objet": "Les logiciels et équipements protégeant les systèmes d'information et les installations de production deviennent éligibles au suramortissement de l'article 9.",
-   "pratique": "Élargit l'assiette aux dépenses de sécurité informatique des sites industriels ; vérifier la qualification au regard de la liste finale des biens.",
+   "pratique": "Mise à jour : la cybersécurité n'est pas nommée dans la liste des biens éligibles du texte définitif (art. 35). Ne retenir ces dépenses que si elles entrent dans une autre catégorie, par exemple l'hébergement et le traitement des données, et avec prudence.",
    "statut": "adopte",
    "articlePLF": "art. 9",
    "cgi": "CGI art. 39 decies H (nouveau)",
@@ -1984,10 +2098,10 @@ window.VEILLE = {
    "num": "AN NL n° 1814",
    "titre": "Suramortissement « industrie 4.0 » : le plafond de 20 M€ du Sénat supprimé",
    "objet": "À l'article 9, l'amendement supprime plusieurs paramètres introduits par le Sénat dans le suramortissement « industrie 4.0 », dont le plafonnement des dépenses éligibles à 20 M€ par an, jugé trop restrictif pour les investissements structurants.",
-   "pratique": "Les programmes industriels importants ne seraient plus bridés par un plafond annuel ; vérifier dans le texte retenu le sort des autres ajouts du Sénat (biens reconditionnés notamment) avant de chiffrer l'avantage.",
+   "pratique": "Aucun plafond annuel dans le texte définitif. Taux : 80 % pour les petites entreprises, 40 % pour les moyennes et les ETI ; en zone d'aides à finalité régionale, 120 % et 80 % pour les petites et moyennes, sans majoration prévue pour les ETI, par ailleurs soumises au règlement de minimis.",
    "statut": "adopte",
    "articlePLF": "art. 9",
-   "cgi": "CGI, art. 39 decies (nouveau dispositif)",
+   "cgi": "CGI, art. 39 decies H",
    "auteurs": "Gouvernement",
    "groupe": "",
    "gouv": "auteur",
@@ -2209,6 +2323,53 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-24",
+   "titre": "Toujours pas de décision du Conseil constitutionnel ; dirigeants révoqués et flottes de véhicules à surveiller",
+   "intro": "Au matin du 24 décembre, nous n'avons trouvé aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC), qui n'est donc pas promulguée.",
+   "items": [
+    {
+     "phrase": "Calendrier : aucune date officielle de décision n'a été trouvée ; un cabinet évoque les 27 ou 28 décembre en procédure d'urgence, tandis que le délai de droit commun d'un mois courrait jusqu'au 21 janvier 2027.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Dirigeants : l'article 2 ramène aussi de trois plafonds de sécurité sociale à un seul (48 060 € en 2026) l'exonération des indemnités de révocation des mandataires sociaux, en principe dès les sommes perçues en 2026.",
+     "num": "Art. 2 (texte du Gouvernement)",
+     "cle": "80 duodecies"
+    },
+    {
+     "phrase": "Correction suramortissement 4.0 : l'intelligence artificielle et la cybersécurité, votées en octobre à l'Assemblée, ne sont pas nommées dans la liste définitive, et la majoration en zone d'aides régionales ne vise pas les ETI.",
+     "num": "AN NL n° 1814",
+     "cle": "39 decies H"
+    },
+    {
+     "phrase": "Véhicules propres : de 2027 à 2030, la déduction porte sur le surcoût des utilitaires et poids lourds neufs, à 20, 60 ou 40 % selon le tonnage ; les commandes de fin d'année sont à comparer sous les deux régimes.",
+     "num": "Art. 25 (texte du Gouvernement)",
+     "cle": "39 decies A"
+    },
+    {
+     "phrase": "TVA sur les voitures de fonction : une mise à disposition à prix réduit serait taxée sur la valeur normale, ce qui réduit l'intérêt des loyers modiques refacturés aux salariés et aux dirigeants.",
+     "num": "Art. 25, II (texte du Gouvernement)",
+     "cle": "L. 213-58-1"
+    },
+    {
+     "phrase": "TVA à l'exportation : de nouvelles amendes, jusqu'à 500 000 € pour un intermédiaire agréé et 60 € par document pour un vendeur, imposent d'auditer les preuves d'exportation avant le 1er janvier 2027.",
+     "num": "Art. 32 (texte du Gouvernement)",
+     "cle": "1788 F"
+    },
+    {
+     "phrase": "Investissements : les aides fiscales outre-mer sont prorogées jusqu'en 2030, et non 2034 comme le proposaient les amendements du Sénat ; plusieurs exonérations zonées sont prolongées d'un an, jusqu'en 2027.",
+     "num": "Sénat n° 1250",
+     "cle": "217 undecies"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort depuis le 4 novembre ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "titre": "Six saisines et une décision possible dès les 27 ou 28 décembre ; six mesures ajoutées",
@@ -3161,41 +3322,168 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-24",
-   "titre": "Sénat : premiers votes en séance, sur l'IR ; IS et apport-cession encore à venir",
-   "intro": "Le Sénat a commencé le 23 novembre à voter les articles de la 1re partie du texte initial, dont le scrutin d'ensemble reste attendu le 28 ou le 29 novembre.",
-   "items": [
-    {
-     "phrase": "Apprentis : le Sénat a aligné l'exonération d'IR de leurs salaires (CGI, art. 81 bis) sur celle des étudiants salariés, soit trois SMIC mensuels au lieu du SMIC annuel, mesure à signaler aux employeurs d'apprentis sous réserve de la CMP.",
-     "num": "",
-     "cle": "apprentis"
-    },
-    {
-     "phrase": "Volontariat international et réservistes : le Sénat n'a pas suivi sa commission qui voulait supprimer leurs exonérations, si bien que le régime actuel des VIE reste en l'état.",
-     "num": "",
-     "cle": "apprentis"
-    },
-    {
-     "phrase": "Indemnités journalières d'ALD entièrement imposées par 194 voix contre 146 (le Gouvernement en visait 50 %), un vote d'IR sans effet direct sur la fiscalité des entreprises.",
-     "num": "",
-     "cle": "Sénat"
-    },
-    {
-     "phrase": "Aucun vote du Sénat n'était publié ce matin sur l'apport-cession (art. 5) ni sur la surtaxe d'IS (art. 15) : les hypothèses de simulation restent celles du texte initial.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée (collecte du 24 novembre) : aucun nouvel amendement pertinent, aucune correction de statut.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-24-revocation-dirigeants",
+   "date": "2026-12-24",
+   "titre": "Indemnités de rupture : les dirigeants révoqués passent de trois plafonds à un seul",
+   "source": "https://www.adaline-partners.com/articles/indemnite-depart-dirigeant-fiscalite",
+   "sourceTitre": "Adaline Partners — Indemnité de départ du dirigeant : fiscalité et plafond 2027",
+   "theme": "salaries",
+   "resume": "<p>Le débat sur l'<b>article 2<\/b> porte surtout sur les salariés, mais la réforme atteint aussi les <b>mandataires sociaux<\/b>. Adaline Partners relève qu'il suffit au texte de retirer les mots « trois fois » au 2 de l'<span class=\"ref\">article 80 duodecies du CGI<\/span> : en cas de <b>cessation forcée<\/b> des fonctions, la part exonérée passe de trois plafonds annuels de la sécurité sociale à un. Le <b>texte adopté n° 413<\/b> confirme cette suppression.<\/p><p>Pour une révocation indemnisée <b>200 000 €<\/b> en 2026, la part exonérée tomberait de 144 180 € à <b>48 060 €<\/b>, et la part imposable passerait de 55 820 € à <b>151 940 €<\/b> (notre calcul).<\/p><p>L'article ne fixe pas de date d'effet propre à cette mesure : la règle par défaut de l'<span class=\"ref\">article 105<\/span> conduirait à viser les sommes perçues dès <b>2026<\/b>. C'est ce point que le <b>Premier ministre<\/b> soumet au Conseil constitutionnel. D'après les extraits consultés, une saisine de députés demande une <b>réserve d'interprétation<\/b> écartant les ruptures définitives avant l'entrée en vigueur.<\/p>",
+   "refs": [
+    "CGI, art. 80 duodecies",
+    "LF 2027, art. 2 et 105",
+    "Cons. const., aff. n° 2026-919 DC"
+   ],
+   "retenir": "Pour toute révocation indemnisée en 2026, chiffrer deux scénarios, avec un et trois plafonds, et attendre la décision du Conseil constitutionnel avant d'arrêter le montant net promis au dirigeant.",
+   "amdts": [
+    "80 duodecies",
+    "I-988"
+   ],
+   "cards": [
+    {
+     "q": "Quels départs de dirigeants sont concernés ?",
+     "a": "<p>La règle du 2 de l'article 80 duodecies vise la cessation forcée des fonctions, notamment la révocation. L'indemnité versée à un mandataire social qui part de son plein gré est en principe imposable en totalité : la réforme ne change donc rien pour lui.<\/p>"
+    },
+    {
+     "q": "Que changerait une réserve d'interprétation ?",
+     "a": "<p>L'article resterait dans la loi, mais ne s'appliquerait que dans la lecture retenue par le Conseil. Une réserve excluant les ruptures déjà définitives protégerait les départs de 2026 sans remettre en cause le plafond unique pour l'avenir. Rien ne permet à ce stade d'anticiper la solution.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Selon le texte définitif, quelle part de l'indemnité de révocation d'un mandataire social reste exonérée ?",
+     "o": [
+      "Trois plafonds annuels de la sécurité sociale",
+      "Un plafond annuel de la sécurité sociale",
+      "La moitié de l'indemnité versée",
+      "La totalité de l'indemnité"
+     ],
+     "c": 1,
+     "e": "La suppression des mots « trois fois » ramène le seuil à un plafond annuel, soit 48 060 € en 2026."
+    },
+    {
+     "q": "Que demande, d'après les extraits consultés, une saisine de députés sur l'article 2 ?",
+     "o": [
+      "Le retour au régime antérieur pour les seuls salariés",
+      "Un relèvement du plafond à deux PASS",
+      "Une réserve écartant les ruptures déjà définitives",
+      "Un report de la réforme à 2030"
+     ],
+     "c": 2,
+     "e": "Cette réserve d'interprétation épargnerait les ruptures devenues définitives avant l'entrée en vigueur de la loi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-vehicules-entreprise",
+   "date": "2026-12-24",
+   "titre": "Véhicules d'entreprise : ce que l'article 81 change en matière d'IS et de TVA au 1er janvier 2027",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "theme": "invest",
+   "resume": "<p>L'<b>article 81<\/b> du texte définitif (<span class=\"ref\">art. 25 du projet<\/span>) contient deux mesures à examiner ensemble pour les flottes d'entreprise.<\/p><p><b>Résultat imposable.<\/b> La déduction de l'<span class=\"ref\">article 39 decies A du CGI<\/span> est refondue pour les véhicules neufs à énergie propre acquis de <b>2027 à 2030<\/b>. Elle se calcule sur le <b>surcoût<\/b> par rapport à un véhicule comparable utilisant une autre énergie : <b>20 %<\/b> de 2,6 à moins de 3,5 tonnes, <b>60 %<\/b> de 3,5 à 16 tonnes, <b>40 %<\/b> au-delà. Le crédit-bail et la location avec option d'achat sont couverts, au profit du seul utilisateur.<\/p><p><b>TVA.<\/b> Lorsqu'une voiture est mise à la disposition d'un <b>salarié<\/b> ou d'un <b>dirigeant<\/b> pour un prix inférieur à la <b>valeur normale<\/b>, la taxe est calculée sur cette valeur (<span class=\"ref\">CIBS, art. L. 213-58-1<\/span>). À défaut de prix de marché, on retient les dépenses engagées. Des députés avaient proposé d'écarter la règle, y voyant une source d'insécurité.<\/p><p>Le texte reste suspendu à la décision du Conseil constitutionnel.<\/p>",
+   "refs": [
+    "LF 2027, art. 81",
+    "CGI, art. 39 decies A",
+    "CIBS, art. L. 213-58-1"
+   ],
+   "retenir": "Avant de renouveler une flotte, comparer les régimes de 2026 et de 2027 et revoir les loyers refacturés aux salariés, car un prix symbolique ne limiterait plus la TVA due par l'entreprise.",
+   "amdts": [
+    "39 decies A",
+    "L. 213-58-1"
+   ],
+   "cards": [
+    {
+     "q": "Sur quelle base se calcule la nouvelle déduction ?",
+     "a": "<p>Sur le surcoût, et non sur le prix total : c'est l'écart, hors frais financiers, entre la valeur du véhicule propre et celle d'un véhicule de la même catégorie utilisant une autre énergie. Il faut donc documenter le prix du véhicule de comparaison.<\/p>"
+    },
+    {
+     "q": "Quand la règle de la valeur normale joue-t-elle ?",
+     "a": "<p>Lorsque trois conditions sont réunies : la prestation est la mise à disposition d'un moyen de transport, son bénéficiaire est un salarié ou un dirigeant de l'entreprise, et il ne l'utilise pas pour une activité ouvrant droit à déduction. Le prix doit en outre être inférieur à la valeur normale.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel taux s'applique à un camion propre neuf de 12 tonnes acquis en 2027 ?",
+     "o": [
+      "60 % du surcoût",
+      "20 % du surcoût",
+      "40 % du surcoût",
+      "60 % du prix d'achat total"
+     ],
+     "c": 0,
+     "e": "De 3,5 à 16 tonnes, la déduction est de 60 %, assise sur le seul surcoût et non sur le prix total."
+    },
+    {
+     "q": "À défaut de prix de marché, à quoi correspond la valeur normale pour la TVA ?",
+     "o": [
+      "Au loyer facturé au salarié",
+      "À la moitié du prix d'achat du véhicule",
+      "Au barème kilométrique publié par l'administration",
+      "Aux dépenses engagées par l'entreprise"
+     ],
+     "c": 3,
+     "e": "Le nouvel article L. 213-58-1 du CIBS retient alors les dépenses engagées pour réaliser la prestation."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-deloitte-texte-definitif",
+   "date": "2026-12-21",
+   "titre": "Deloitte analyse le texte définitif : les taux du suramortissement 4.0 à la loupe",
+   "source": "https://blog.avocats.deloitte.fr/plf-2027-analyse-des-mesures-les-plus-significatives-du-texte-definitif/",
+   "sourceTitre": "Deloitte Société d'Avocats — PLF 2027 : analyse des mesures du texte définitif (extraits consultés)",
+   "theme": "invest",
+   "resume": "<p>Deloitte Société d'Avocats a publié une analyse des principales mesures du texte définitif, dont nous n'avons pu consulter que des <b>extraits<\/b>. Nous les avons rapprochés du <b>texte adopté n° 413<\/b>.<\/p><p><b>Suramortissement 4.0<\/b> (<span class=\"ref\">art. 35 ; CGI, art. 39 decies H<\/span>) : <b>80 %<\/b> pour les petites entreprises, <b>40 %<\/b> pour les moyennes et les ETI. Dans les zones d'aides à finalité régionale, les taux montent à <b>120 %<\/b> et <b>80 %<\/b>. À la lecture du texte, cette majoration ne vise que les petites et moyennes entreprises : les <b>ETI<\/b> n'y figurent pas.<\/p><p>Les ajouts votés en octobre à l'Assemblée sur l'<b>intelligence artificielle<\/b> et la <b>cybersécurité<\/b> ne sont pas nommés dans la liste définitive des biens éligibles.<\/p><p>Les extraits signalent aussi la contribution du <b>transport maritime<\/b>, prorogée d'un an avec un taux réduit de 12 % à <b>8 %<\/b> (<span class=\"ref\">art. 55<\/span>), et la compensation entre catégories de risques pour les <b>provisions des assureurs<\/b> (<span class=\"ref\">art. 61<\/span>).<\/p>",
+   "refs": [
+    "LF 2027, art. 35, 55 et 61",
+    "CGI, art. 39 decies H"
+   ],
+   "retenir": "Vérifier la catégorie d'entreprise à la clôture de l'exercice précédant l'acquisition : elle détermine le taux du suramortissement et l'accès à la majoration en zone aidée, que le texte ne prévoit pas pour les ETI.",
+   "amdts": [
+    "39 decies H",
+    "I-3654",
+    "I-522"
+   ],
+   "cards": [
+    {
+     "q": "Quels investissements sont couverts dans le temps ?",
+     "a": "<p>Les biens neufs acquis du 1er janvier 2027 au 31 décembre 2029, sur commande ferme passée à compter du 1er octobre 2026. Une acquisition postérieure reste possible si la commande, assortie d'un acompte d'au moins 10 %, date de cette période et si le bien est acquis dans les trente-six mois.<\/p>"
+    },
+    {
+     "q": "Une solution d'intelligence artificielle est-elle éligible ?",
+     "a": "<p>Elle n'est pas visée en tant que telle. Un logiciel utilisé pour la conception, la fabrication, la transformation ou la maintenance peut toutefois entrer dans la catégorie générale des logiciels. La qualification devra être documentée, dans l'attente des commentaires de l'administration.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel taux le texte prévoit-il pour une ETI investissant en zone d'aides à finalité régionale ?",
+     "o": [
+      "120 %, comme les petites entreprises",
+      "80 %, comme les moyennes entreprises",
+      "40 %, sans majoration",
+      "Aucune déduction en zone aidée"
+     ],
+     "c": 2,
+     "e": "La majoration est réservée aux petites et moyennes entreprises ; les ETI restent au taux de 40 %."
+    },
+    {
+     "q": "À compter de quelle date la commande ferme doit-elle avoir été passée ?",
+     "o": [
+      "Le 1er janvier 2027",
+      "Le 1er octobre 2026",
+      "Le 18 décembre 2026",
+      "Le 31 décembre 2029"
+     ],
+     "c": 1,
+     "e": "Le texte vise les biens commandés à compter du 1er octobre 2026 et acquis à partir du 1er janvier 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-22-six-saisines",
    "date": "2026-12-22",
