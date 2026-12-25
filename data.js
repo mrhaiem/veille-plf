@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "LF 2027 : le Conseil constitutionnel n'a pas encore statué, promulgation suspendue",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 fait l'objet de six saisines enregistrées le 21 décembre, et nous n'avions trouvé aucune décision au matin du 24 décembre. Un cabinet d'avocats l'attend pour les 27 ou 28 décembre, sans confirmation officielle ; la loi ne peut être promulguée avant.",
+  "titre": "LF 2027 : décision du Conseil constitutionnel attendue d'ici la fin décembre, promulgation suspendue",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par un recours du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 25 décembre. Les dates avancées vont du 27 au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
   "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-24T06:37:40Z",
+  "majLe": "2026-12-25T06:34:28Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -91,13 +91,151 @@ window.VEILLE = {
     "etat": "fait"
    },
    {
+    "date": "23 déc.",
+    "label": "Recours du groupe RN de l'Assemblée devant le Conseil constitutionnel",
+    "etat": "fait"
+   },
+   {
     "date": "Fin déc. – janv.",
-    "label": "Décision du Conseil constitutionnel (27 ou 28 déc. selon Gossement Avocats, non confirmé), puis promulgation et JO",
+    "label": "Décision du Conseil constitutionnel (entre le 27 et le 31 déc. selon les sources, non confirmé), puis promulgation et JO",
     "etat": "encours"
    }
   ]
  },
  "amendements": [
+  {
+   "id": "art14-incendies-2026",
+   "num": "Art. 14, III (texte du Gouvernement)",
+   "titre": "Incendies de l'été 2026 : dégrèvement de CFE et de taxe foncière pour les entreprises de moins de 250 salariés",
+   "objet": "Les entreprises de moins de 250 salariés situées dans une commune confinée ou évacuée de Gironde, des Landes ou du Var obtiendraient, sur réclamation, un dégrèvement de la CFE et des taxes foncières de 2026. Il faut une baisse de chiffre d'affaires d'au moins 20 % au 3e trimestre 2026 : le dégrèvement suit le taux de baisse jusqu'à 50 %, puis devient total.",
+   "pratique": "Réunir les chiffres du 3e trimestre 2025 et 2026 et l'attestation d'assurance pertes d'exploitation, l'indemnité reçue venant en déduction. La liste des communes dépend d'un arrêté et l'avantage relève des plafonds d'aides de minimis.",
+   "statut": "adopte",
+   "articlePLF": "art. 14 (art. 54 du texte définitif)",
+   "cgi": "CFE, TFPB, TFPNB et TEOM 2026 (non codifié)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 54 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
+  {
+   "id": "art14-tsca-auto",
+   "num": "Art. 14, I (texte du Gouvernement)",
+   "titre": "Assurance des véhicules : la taxe sur les conventions d'assurance passe de 18 % à 18,9 %",
+   "objet": "L'article 1001 du CGI est modifié : le taux de 18 % applicable aux contrats du 5° bis passe à 18,9 %. Selon la presse, il s'agit des garanties automobiles facultatives, la responsabilité civile obligatoire n'étant pas concernée. La hausse vise les conventions dont l'échéance intervient à compter du 1er janvier 2027.",
+   "pratique": "Surcoût modeste mais à intégrer au budget des flottes, dès la première échéance de 2027. Vérifier la ventilation des garanties sur les avis d'échéance.",
+   "statut": "adopte",
+   "articlePLF": "art. 14 (art. 54 du texte définitif)",
+   "cgi": "CGI, art. 1001",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 54 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
+  {
+   "id": "art8-pilier2-hlm",
+   "num": "Art. 8 (texte du Gouvernement)",
+   "titre": "Pilier 2 : le résultat du service d'intérêt général des organismes HLM exclu de l'impôt national complémentaire",
+   "objet": "Un nouvel article 223 WF ter exclut du résultat qualifié, pour l'impôt national complémentaire des groupes nationaux, les opérations de logement social relevant du service d'intérêt général. La règle vaut pour les exercices ouverts à compter du 31 décembre 2023. L'article prolonge aussi jusqu'en 2030 plusieurs exonérations de taxe foncière du logement social.",
+   "pratique": "Portée limitée aux groupes nationaux comprenant des organismes HLM ou assimilés, mais l'effet remonte aux exercices ouverts depuis fin 2023 : revoir les calculs déjà établis et, le cas échéant, les déclarations déposées.",
+   "statut": "adopte",
+   "articlePLF": "art. 8 (art. 31 du texte définitif)",
+   "cgi": "CGI, art. 223 WF ter (nouveau), 1384 A, 1384 C, 1384 C bis et 1384 D",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "international",
+   "etape": "Texte définitif, art. 31 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
+  {
+   "id": "art11-cice-mayotte",
+   "num": "Art. 11 (texte du Gouvernement)",
+   "titre": "CICE à Mayotte : un an de plus, jusqu'aux rémunérations versées fin 2027",
+   "objet": "L'article 244 quater C du CGI s'appliquerait aux rémunérations versées jusqu'au 31 décembre 2027. La loi de financement de la sécurité sociale pour 2026 prévoyait l'extinction du crédit d'impôt à Mayotte au 1er janvier 2027 ; les dispositions correspondantes sont abrogées. L'article n'a pas été modifié pendant la navette.",
+   "pratique": "Les employeurs mahorais peuvent maintenir le CICE dans leurs prévisions d'IS pour 2027, sous réserve de la promulgation, mais doivent préparer sa disparition au 1er janvier 2028.",
+   "statut": "adopte",
+   "articlePLF": "art. 11 (art. 37 du texte définitif)",
+   "cgi": "CGI, art. 244 quater C",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 37 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
+  {
+   "id": "art12-credits-culture-2029",
+   "num": "Art. 12, I (texte du Gouvernement)",
+   "titre": "Métiers d'art, musique, spectacle, presse et Sofica : avantages fiscaux prorogés jusqu'en 2029",
+   "objet": "Le texte définitif reporte à 2029 le terme des déductions des entreprises de presse (art. 39 bis A et 39 bis B), de la réduction d'impôt Sofica (art. 199 unvicies) et du crédit d'impôt métiers d'art (art. 244 quater O), qui expiraient en 2026. Il reporte de 2027 à 2029 celui des crédits d'impôt des articles 220 octies, 220 quindecies et 220 septdecies.",
+   "pratique": "Les plans de financement et demandes d'agrément peuvent être construits sur cet horizon une fois la loi promulguée. Les conditions de fond de chaque régime restent à contrôler séparément.",
+   "statut": "adopte",
+   "articlePLF": "art. 12 (art. 38 du texte définitif)",
+   "cgi": "CGI, art. 39 bis A, 39 bis B, 199 unvicies, 220 octies, 220 quindecies, 220 septdecies, 244 quater O",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "innovation",
+   "etape": "Texte définitif, art. 38 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
+  {
+   "id": "senat-jonum-contribution",
+   "num": "Sénat n° 2288 rect.",
+   "titre": "Jeux à objets numériques monétisables : expérimentation portée à cinq ans et contribution forfaitaire",
+   "objet": "L'amendement prolonge de trois à cinq ans l'expérimentation ouverte par la loi du 21 mai 2024 et crée une contribution forfaitaire de 2 500 € à 20 000 € selon le chiffre d'affaires. Elle est due pour deux périodes, du 22 mai 2027 au 21 mai 2028 puis du 22 mai 2028 au 21 mai 2029.",
+   "pratique": "Les exploitants devraient déclarer et payer au plus tard le 30 juin de l'année où s'achève chaque période, soit une première échéance en 2028. Coût fixe à prévoir pour les studios et plateformes concernés.",
+   "statut": "adopte",
+   "articlePLF": "après art. 12 (art. 44 du texte définitif)",
+   "cgi": "Loi n° 2024-449 du 21 mai 2024, art. 40 et 41-1 (nouveau)",
+   "auteurs": "M. Lemoyne",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Repris dans le texte définitif, art. 44 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-11-26",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2288.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
+  {
+   "id": "art31-182b-droits-auteur",
+   "num": "Art. 31, I (texte du Gouvernement)",
+   "titre": "Droits d'auteur versés à l'étranger : la retenue de l'article 182 B alignée sur la convention fiscale du pays de l'organisme de gestion",
+   "objet": "Lorsqu'un organisme français de gestion collective verse des droits d'auteur à un organisme étranger éligible, la retenue à la source suit le taux de la convention conclue avec l'État de cet organisme ; elle est nulle si la convention l'exonère ou ne la prévoit pas. L'organisme étranger doit notamment compter au moins 80 % de membres établis dans son propre État.",
+   "pratique": "Prévoir une attestation annuelle et une information sur les membres avant chaque paiement. Après deux mises en demeure restées sans effet, le taux conventionnel serait suspendu pendant deux ans.",
+   "statut": "adopte",
+   "articlePLF": "art. 31 (art. 103 du texte définitif)",
+   "cgi": "CGI, art. 182 B et 182 C",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "international",
+   "etape": "Texte définitif, art. 103 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-25T06:34:28Z"
+  },
   {
    "id": "art2-dirigeants-revocation",
    "num": "Art. 2 (texte du Gouvernement)",
@@ -2324,6 +2462,53 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-25",
+   "titre": "Le RN rejoint les recours ; sept mesures du texte définitif ajoutées à la sélection",
+   "intro": "Au matin du 25 décembre, nous n'avons trouvé aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC), qui n'est donc pas promulguée.",
+   "items": [
+    {
+     "phrase": "Nouveau recours : le groupe RN a saisi le Conseil constitutionnel le 23 décembre, après les six saisines du 21 ; il vise surtout les indemnités de rupture et, selon la presse, les amortissements en location meublée.",
+     "num": "",
+     "cle": "80 duodecies"
+    },
+    {
+     "phrase": "Calendrier : les sources annoncent une décision les 27 ou 28 décembre, au plus tard le 29 ou au plus tard le 31, sans confirmation officielle ; le délai d'un mois courrait jusqu'au 21 janvier 2027.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Entreprises sinistrées par les incendies de l'été : l'article 54 ouvre, sur réclamation, un dégrèvement de CFE et de taxe foncière de 2026 si le chiffre d'affaires du 3e trimestre a baissé d'au moins 20 %.",
+     "num": "Art. 14, III (texte du Gouvernement)",
+     "cle": "incendies"
+    },
+    {
+     "phrase": "Pilier 2 : le résultat du service d'intérêt général des organismes HLM sort de l'impôt national complémentaire pour les exercices ouverts depuis le 31 décembre 2023, ce qui peut conduire à revoir des calculs déjà faits.",
+     "num": "Art. 8 (texte du Gouvernement)",
+     "cle": "223 WF ter"
+    },
+    {
+     "phrase": "Culture et métiers d'art : les régimes presse, Sofica, métiers d'art, musique et spectacle sont prorogés jusqu'en 2029, ce qui sécurise les plans de financement une fois la loi promulguée.",
+     "num": "Art. 12, I (texte du Gouvernement)",
+     "cle": "244 quater O"
+    },
+    {
+     "phrase": "Mayotte : le CICE, qui devait disparaître au 1er janvier 2027, est maintenu pour les rémunérations versées jusqu'à fin 2027.",
+     "num": "Art. 11 (texte du Gouvernement)",
+     "cle": "244 quater C"
+    },
+    {
+     "phrase": "Flottes : la taxe sur les conventions d'assurance passe de 18 % à 18,9 % pour les garanties automobiles facultatives, dès les échéances postérieures au 1er janvier 2027.",
+     "num": "Art. 14, I (texte du Gouvernement)",
+     "cle": "1001"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort depuis le 4 novembre ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "titre": "Toujours pas de décision du Conseil constitutionnel ; dirigeants révoqués et flottes de véhicules à surveiller",
    "intro": "Au matin du 24 décembre, nous n'avons trouvé aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC), qui n'est donc pas promulguée.",
@@ -3285,46 +3470,114 @@ window.VEILLE = {
      "cle": "art. 15"
     }
    ]
-  },
-  {
-   "date": "2026-11-25",
-   "titre": "Sénat : l'apport-cession recentré voté en séance, avec l'aval du Gouvernement",
-   "intro": "Le Sénat poursuit l'examen en séance de la 1re partie du texte initial, dont il a adopté l'article 4 lundi soir ; le vote de la 1re partie reste attendu le 28 ou le 29 novembre.",
-   "items": [
-    {
-     "phrase": "Apport-cession (art. 5) : le Sénat a adopté en séance l'amendement de sa commission ne remettant en cause le report de 150-0 B ter qu'en cas de transmission après cession des titres apportés, complété de sous-amendements et avec l'avis favorable du Gouvernement selon Fiscalonline.",
-     "num": "",
-     "cle": "FINC.9"
-    },
-    {
-     "phrase": "L'appui du Gouvernement rend crédible une reprise de cette version en CMP ou dans d'éventuelles ordonnances : à intégrer dans les simulations de donation de titres de holding, sous réserve du détail des sous-amendements.",
-     "num": "",
-     "cle": "apport-cession"
-    },
-    {
-     "phrase": "Management packages : le Sénat a adopté le 24 novembre l'amendement I-2013 rect. ter (Mme Paoli-Gagin, après l'art. 5), qui remplace le multiple de 3 de l'article 163 bis H du CGI par un coefficient croissant avec la durée de détention, plafonné à 5, neutralise l'apport à une société de managers non contrôlée par l'apporteur et ajuste le report d'imposition en cas de réinvestissement ; les amendements CRCE-K durcissant le régime sont tombés ou ont été rejetés.",
-     "num": "I-2013 rect. ter",
-     "cle": "163 bis H"
-    },
-    {
-     "phrase": "CDHR : le Sénat a adopté le 23 novembre l'amendement I-2297 rect. bis (M. Delcros, après l'art. 2), qui abroge les retraitements d'assiette propres à la contribution différentielle sur les hauts revenus (CGI, art. 224, II, 2° à 6°) pour l'aligner sur le revenu fiscal de référence de la CEHR ; les amendements portant le taux minimal de 20 % à 30 % ont été rejetés.",
-     "num": "I-2297 rect. bis",
-     "cle": "contribution différentielle"
-    },
-    {
-     "phrase": "Surtaxe d'IS (art. 15) : aucun vote du Sénat n'était publié ce matin, l'hypothèse de reconduction du texte initial reste la référence.",
-     "num": "",
-     "cle": "art. 15"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base officielle de l'Assemblée (collecte du 25 novembre) : aucun nouvel amendement adopté, aucune correction de statut.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-23-recours-rn",
+   "date": "2026-12-23",
+   "titre": "Le RN saisit à son tour le Conseil constitutionnel ; décision attendue d'ici le 31 décembre selon la presse",
+   "source": "https://www.epochtimes.fr/budget-2027-le-rn-saisit-le-conseil-constitutionnel-pour-faire-censurer-plusieurs-mesures-fiscales-3419413.html",
+   "sourceTitre": "Epoch Times — Le RN saisit le Conseil constitutionnel",
+   "theme": "procedure",
+   "resume": "<p>Le <b>23 décembre<\/b>, cinq jours après l'adoption définitive, le groupe <b>RN<\/b> de l'Assemblée a déféré au Conseil constitutionnel les deux budgets pour 2027. Ce recours s'ajoute aux <b>six saisines<\/b> enregistrées le 21 décembre contre la loi de finances (<span class=\"ref\">affaire n° 2026-919 DC<\/span>).<\/p><p>D'après les extraits de presse consultés, la cible principale est l'<span class=\"ref\">article 2<\/span> : l'exonération des <b>indemnités de rupture<\/b> plafonnée à <b>48 060 €<\/b> dès les revenus de 2026. Le recours viserait aussi l'imposition d'indemnités journalières, le plafond de l'abattement sur les <b>pensions<\/b> et la limitation des amortissements en <b>location meublée<\/b>. Nous n'avons pas pu lire la saisine elle-même.<\/p><p>Sur le calendrier, les sources divergent : <b>27 ou 28 décembre<\/b> pour un cabinet, au plus tard le <b>29<\/b> ou le <b>31 décembre<\/b> pour d'autres. Le délai de droit commun d'un mois mènerait au <b>21 janvier 2027<\/b>. Aucune date officielle n'a été trouvée, ni aucune décision au matin du 25 décembre.<\/p>",
+   "refs": [
+    "Cons. const., aff. n° 2026-919 DC",
+    "Constitution, art. 61",
+    "CGI, art. 80 duodecies"
+   ],
+   "retenir": "Le recours du RN renforce la contestation de l'article 2 sans la trancher : suspendre les arbitrages sur les indemnités de 2026 et la location meublée jusqu'à la décision, possible avant la fin de l'année.",
+   "amdts": [
+    "80 duodecies",
+    "LMNP"
+   ],
+   "cards": [
+    {
+     "q": "Ce recours change-t-il la portée du contrôle ?",
+     "a": "<p>Peu sur les sujets d'affaires connus : l'article 2 et la location meublée étaient déjà contestés. Il ajoute surtout des requérants et, éventuellement, des arguments. Le Conseil peut en outre examiner d'office des dispositions que personne n'a critiquées.<\/p>"
+    },
+    {
+     "q": "Que se passe-t-il tant que la décision n'est pas rendue ?",
+     "a": "<p>La saisine suspend la promulgation : aucune mesure nouvelle ne s'applique encore. Le Conseil peut censurer certains articles et laisser le reste entrer en vigueur. Les dossiers sensibles gagnent donc à être préparés dans les deux hypothèses, avec et sans l'article contesté.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quand le groupe RN a-t-il saisi le Conseil constitutionnel ?",
+     "o": [
+      "Le 18 décembre, jour de l'adoption définitive",
+      "Le 21 décembre",
+      "Le 23 décembre",
+      "Le 24 décembre"
+     ],
+     "c": 2,
+     "e": "Le recours a été déposé le 23 décembre, cinq jours après l'adoption définitive du texte."
+    },
+    {
+     "q": "Quel est l'effet immédiat des saisines sur la loi de finances ?",
+     "o": [
+      "La promulgation est suspendue",
+      "Seuls les articles contestés sont suspendus jusqu'au 21 janvier",
+      "La loi est annulée",
+      "Aucun effet"
+     ],
+     "c": 0,
+     "e": "La saisine suspend le délai de promulgation de l'ensemble de la loi, et pas seulement des articles critiqués."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-incendies-degrevement",
+   "date": "2026-12-25",
+   "titre": "Entreprises touchées par les incendies de l'été 2026 : le dégrèvement de CFE et de taxe foncière figure à l'article 54",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "theme": "autre",
+   "resume": "<p>L'<b>article 54<\/b> du texte définitif (<span class=\"ref\">art. 14 du projet<\/span>) prévoit un dégrèvement d'impôts locaux de 2026 pour les entreprises de <b>moins de 250 salariés<\/b> installées dans les communes confinées ou évacuées de <b>Gironde<\/b>, des <b>Landes<\/b> et du <b>Var<\/b> en juillet et août 2026. Sont visées la <b>CFE<\/b>, les <b>taxes foncières<\/b> et la taxe d'enlèvement des ordures ménagères.<\/p><p>La condition est une <b>baisse de chiffre d'affaires d'au moins 20 %<\/b> entre le 1er juillet et le 30 septembre 2026, par rapport à 2025. Entre 20 % et 50 %, le dégrèvement est égal au taux de baisse ; au-delà, il est <b>total<\/b>.<\/p><p>Rien n'est automatique : il faut une <b>réclamation<\/b>, avec une attestation d'assurance pertes d'exploitation ou une déclaration sur l'honneur de non-souscription. L'<b>indemnité d'assurance<\/b> de la période est déduite, d'abord sur la CFE. Le propriétaire non exploitant doit reverser le dégrèvement à l'exploitant.<\/p><p>La liste des communes relève d'un arrêté, que nous n'avons pas trouvé. Le texte n'est pas promulgué.<\/p>",
+   "refs": [
+    "LF 2027, art. 54, III",
+    "Règlement (UE) 2023/2831 (de minimis)"
+   ],
+   "retenir": "Préparer dès maintenant la réclamation des clients sinistrés, avec les chiffres d'affaires comparés et l'attestation d'assurance, puis la déposer une fois la loi promulguée et la liste des communes publiée.",
+   "amdts": [
+    "incendies",
+    "Art. 14"
+   ],
+   "cards": [
+    {
+     "q": "Comment se calcule le dégrèvement ?",
+     "a": "<p>Une entreprise dont le chiffre d'affaires du 3e trimestre recule de 35 % obtient un dégrèvement de 35 % des impôts visés. Au-delà de 50 % de baisse, le dégrèvement est total. On retranche ensuite l'indemnité d'assurance perçue pour la perte d'exploitation de juillet à septembre 2026.<\/p>"
+    },
+    {
+     "q": "Que faire si l'exploitant est locataire ?",
+     "a": "<p>Propriétaire et exploitant peuvent présenter la réclamation de taxe foncière ensemble ou séparément. Le montant accordé doit être intégralement rétrocédé à l'exploitant. Il est donc utile de vérifier les clauses de refacturation du bail et de formaliser ce reversement par écrit.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle baisse de chiffre d'affaires ouvre droit au dégrèvement ?",
+     "o": [
+      "Au moins 10 % sur l'année 2026",
+      "Au moins 20 % au 3e trimestre 2026",
+      "Au moins 50 % au 3e trimestre 2026",
+      "Toute baisse constatée"
+     ],
+     "c": 1,
+     "e": "Le seuil est de 20 % entre le 1er juillet et le 30 septembre 2026, par rapport à la même période de 2025."
+    },
+    {
+     "q": "Comment l'indemnité d'assurance pertes d'exploitation est-elle traitée ?",
+     "o": [
+      "Elle est ignorée",
+      "Elle fait perdre tout droit au dégrèvement",
+      "Elle double le plafond applicable à la CFE",
+      "Elle est déduite du dégrèvement"
+     ],
+     "c": 3,
+     "e": "Elle s'impute d'abord sur la CFE, puis sur la taxe foncière bâtie, la TEOM et la taxe foncière non bâtie."
+    }
+   ]
+  },
   {
    "id": "2026-12-24-revocation-dirigeants",
    "date": "2026-12-24",
