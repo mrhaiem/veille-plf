@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
   "titre": "LF 2027 : décision du Conseil constitutionnel attendue d'ici la fin décembre, promulgation suspendue",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par un recours du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 25 décembre. Les dates avancées vont du 27 au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
-  "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-25T06:34:28Z",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 26 décembre. Les dates avancées vont du 27 au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
+  "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59), avoirs en déshérence (art. 79) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
+  "majLe": "2026-12-26T06:36:14Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -92,7 +92,7 @@ window.VEILLE = {
    },
    {
     "date": "23 déc.",
-    "label": "Recours du groupe RN de l'Assemblée devant le Conseil constitutionnel",
+    "label": "Recours du groupe RN de l'Assemblée devant le Conseil constitutionnel (75 députés ; article liminaire et cinq articles)",
     "etat": "fait"
    },
    {
@@ -103,6 +103,101 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "nl-1862-desherence",
+   "num": "AN NL n° 1862",
+   "titre": "Avoirs en déshérence : prélèvement exceptionnel de 40 % en 2027, y compris sur les fonds d'entreprises",
+   "objet": "L'article 79 institue pour 2027 un prélèvement sur les comptes inactifs et contrats d'assurance-vie déposés à la Caisse des dépôts, d'après le solde au 31 décembre 2026. Le taux, de 17 % au dépôt puis de 35 % au Sénat, a été porté à 40 % par le Gouvernement. En cas de restitution, l'État rend le prélèvement avec intérêts.",
+   "pratique": "Le texte n'exclut pas les avoirs dont le titulaire est une société : vérifier les comptes oubliés de sociétés dissoutes ou en liquidation et demander leur restitution. Les députés RN contestent l'article au nom du droit de propriété.",
+   "statut": "adopte",
+   "articlePLF": "art. 23 (art. 79 du texte définitif)",
+   "cgi": "CMF art. L. 312-20 ; C. assur. art. L. 132-27-2 (prélèvement non codifié)",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 79 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1862",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-26T06:36:14Z"
+  },
+  {
+   "id": "art2-frais-trajet",
+   "num": "Art. 2, III (texte définitif)",
+   "titre": "Trajets domicile-travail : prise en charge du carburant exonérée jusqu'à 1 000 € en 2026 et 2027",
+   "objet": "Pour l'imposition des revenus de 2026 et 2027, la prise en charge par l'employeur des frais de trajet est exonérée d'impôt sur le revenu dans la limite de 1 000 € pour le carburant, et de 600 € pour l'alimentation des véhicules électriques, hybrides rechargeables ou hydrogène et le forfait mobilités durables. Les conditions des trois derniers alinéas de l'article L. 3261-3 du code du travail sont écartées pour ces deux années.",
+   "pratique": "Mesure utile pour les politiques salariales de fin d'année, mais elle ne règle que l'impôt sur le revenu : pour les cotisations de 2027, un décret resterait à paraître selon LégiFiscal. Attendre aussi la promulgation.",
+   "statut": "adopte",
+   "articlePLF": "art. 2 (art. 2 du texte définitif)",
+   "cgi": "CGI art. 81, 19° ter ; C. trav. art. L. 3261-3",
+   "auteurs": "",
+   "groupe": "",
+   "gouv": "",
+   "theme": "salaries",
+   "etape": "Texte définitif, art. 2 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-26T06:36:14Z"
+  },
+  {
+   "id": "senat-215-abonnement-transport",
+   "num": "Sénat n° 215, 355 rect. bis, 963 rect. bis, 1302 rect. bis, 1422 rect. ter, 1683 rect. bis",
+   "titre": "Abonnements de transport : la prise en charge patronale exonérée jusqu'à 75 % prolongée en 2027",
+   "objet": "Le régime de faveur issu de la loi de finances rectificative pour 2022, qui expirait fin 2026, est prorogé d'un an. Il couvre la part facultative prise en charge par l'employeur au-delà de l'obligation légale de 50 %, dans la limite de 75 % du prix de l'abonnement. Certains amendements demandaient 2029 ou 2030 : seul 2027 a été retenu.",
+   "pratique": "Les employeurs qui remboursent au-delà de 50 % pourraient maintenir leur pratique en 2027 ; éviter toutefois un engagement sans terme, puisque l'avantage reste temporaire.",
+   "statut": "adopte",
+   "articlePLF": "après art. 2 (art. 6 du texte définitif)",
+   "cgi": "Loi n° 2022-1157 du 16 août 2022, art. 2, III",
+   "auteurs": "M. Lemoyne et autres sénateurs",
+   "groupe": "",
+   "gouv": "",
+   "theme": "salaries",
+   "etape": "Texte définitif, art. 6 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-215.html",
+   "sourceTitre": "Sénat — amendement n° I-215",
+   "ajoute": "2026-12-26T06:36:14Z"
+  },
+  {
+   "id": "senat-2783-zfang",
+   "num": "Sénat n° 2783 rect.",
+   "titre": "Zones franches d'activité outre-mer : la liste des activités éligibles alignée sur la nouvelle nomenclature",
+   "objet": "L'article 44 quaterdecies accorde des abattements d'impôt sur les bénéfices et d'impôts locaux à des entreprises d'outre-mer de moins de 250 salariés et de moins de 50 M€ de chiffre d'affaires. Le Gouvernement en actualise deux rubriques, dont la réparation et l'entretien de bateaux et navires civils et militaires.",
+   "pratique": "Présentée comme une coordination de nomenclature, la retouche invite surtout les entreprises de réparation navale à vérifier leur rattachement à la liste avant d'appliquer les abattements.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26 (art. 95 du texte définitif)",
+   "cgi": "CGI art. 44 quaterdecies",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "is",
+   "etape": "Texte définitif, art. 95 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2783.html",
+   "sourceTitre": "Sénat — amendement n° I-2783",
+   "ajoute": "2026-12-26T06:36:14Z"
+  },
+  {
+   "id": "senat-2778-foncieres-agricoles",
+   "num": "Sénat n° 2778 rect., 1525 rect., 1830 rect. ter, 2075 rect. bis, 2803 rect. ter",
+   "titre": "Foncières solidaires agricoles : plafond annuel de souscriptions porté de 15 à 20 M€",
+   "objet": "Le montant annuel de souscriptions ouvrant droit à la réduction d'impôt sur le revenu passe de 15 à 20 M€ par foncière solidaire agricole. Le Gouvernement met ainsi en œuvre le plafond autorisé par la décision (UE) 2025/2630. La mesure vise les souscriptions réalisées à compter du lendemain de la promulgation.",
+   "pratique": "Les foncières proches de l'ancien plafond ont intérêt à caler leurs levées après la promulgation, dont la date dépend du Conseil constitutionnel.",
+   "statut": "adopte",
+   "articlePLF": "après art. 5 (art. 12 du texte définitif)",
+   "cgi": "CGI art. 199 terdecies-0 AB",
+   "auteurs": "Gouvernement et sénateurs",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 12 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2778.html",
+   "sourceTitre": "Sénat — amendement n° I-2778",
+   "ajoute": "2026-12-26T06:36:14Z"
+  },
   {
    "id": "art14-incendies-2026",
    "num": "Art. 14, III (texte du Gouvernement)",
@@ -2388,7 +2483,7 @@ window.VEILLE = {
    "num": "AN NL n° 1834",
    "titre": "Location meublée non professionnelle : le Gouvernement assouplit la réforme de l'article 7",
    "objet": "L'article 7 aligne le régime de la location meublée non professionnelle sur le dispositif « Relance logement ». L'amendement relève de près de moitié le plafond de déduction des amortissements, à 10 000 € par an, ce qui exclurait selon l'exposé les biens d'une valeur jusqu'à 500 000 €, et prévoit d'autres aménagements, notamment pour les logements loués aux étudiants.",
-   "pratique": "Refaire les simulations sur le texte définitif : amortissement limité à 2,5 % et 10 000 € par foyer (1,5 % et 5 000 € en meublé de tourisme), excédents non reportables dès 2027. Les sénateurs LR et centristes contestent la mesure.",
+   "pratique": "Refaire les simulations sur le texte définitif : amortissement limité à 2,5 % et 10 000 € par foyer (1,5 % et 5 000 € en meublé de tourisme), excédents non reportables dès 2027. Les sénateurs LR et centristes, puis les députés RN, contestent la mesure.",
    "statut": "adopte",
    "articlePLF": "art. 7",
    "cgi": "CGI art. 39 C et 156 (amortissements LMNP)",
@@ -2461,6 +2556,48 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2026-12-26",
+   "titre": "Saisine du RN en ligne ; prélèvement de 40 % sur les avoirs en déshérence et frais de trajet ajoutés",
+   "intro": "Au matin du 26 décembre, nous n'avons trouvé aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC), qui n'est donc pas promulguée.",
+   "items": [
+    {
+     "phrase": "Saisine du RN : le texte, désormais publié, vise l'article liminaire et cinq mesures, dont les indemnités de rupture, la location meublée et les avoirs en déshérence, avec des griefs propres à chacune.",
+     "num": "",
+     "cle": "LMNP"
+    },
+    {
+     "phrase": "Avoirs en déshérence : un prélèvement de 40 % frapperait les sommes déposées à la Caisse des dépôts au 31 décembre 2026, sans exclure celles des sociétés, avec remboursement et intérêts en cas de réclamation.",
+     "num": "AN NL n° 1862",
+     "cle": "déshérence"
+    },
+    {
+     "phrase": "Frais de trajet : la prise en charge du carburant par l'employeur serait exonérée d'impôt sur le revenu jusqu'à 1 000 € en 2026 et 2027 ; un décret resterait à paraître pour les cotisations de 2027.",
+     "num": "Art. 2, III (texte définitif)",
+     "cle": "L. 3261-3"
+    },
+    {
+     "phrase": "Abonnements de transport : le régime de faveur de la prise en charge patronale jusqu'à 75 % est prolongé d'un an, jusqu'à fin 2027.",
+     "num": "Sénat n° 215, 355 rect. bis, 963 rect. bis, 1302 rect. bis, 1422 rect. ter, 1683 rect. bis",
+     "cle": "2022-1157"
+    },
+    {
+     "phrase": "Foncières solidaires agricoles : le plafond annuel de souscriptions ouvrant droit à réduction d'impôt passe de 15 à 20 M€ dès le lendemain de la promulgation.",
+     "num": "Sénat n° 2778 rect.",
+     "cle": "199 terdecies-0 AB"
+    },
+    {
+     "phrase": "Calendrier : aucune date officielle de décision ; la presse évoque le 29 décembre au plus tard si l'urgence est retenue, le délai d'un mois menant au 21 janvier 2027.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort depuis le 4 novembre ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "lecture définitive"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "titre": "Le RN rejoint les recours ; sept mesures du texte définitif ajoutées à la sélection",
@@ -3428,51 +3565,116 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "titre": "Sénat : surtaxe d'IS reconduite, pacte Papin assoupli",
-   "intro": "Le Sénat a voté les 25 et 26 novembre l'essentiel des articles 6 à 15 du texte initial et une série d'articles additionnels ; le vote de la 1re partie reste attendu le 28 ou le 29 novembre.",
-   "items": [
-    {
-     "phrase": "Surtaxe d'IS (art. 15) : le Sénat a reconduit la contribution exceptionnelle des grandes entreprises pour un 3e exercice, à taux réduit (environ 5 Md€ en 2027 selon Ouest-France), et rejeté tous les amendements de suppression : la provision redevient la règle.",
-     "num": "Sénat n° 3084",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Pacte Papin (art. 10) : le cédant pourra rester douze mois sans fonction de direction (n° 21 et identiques) et la société de reprise pourra accueillir des investisseurs minoritaires si les salariés gardent la majorité (n° 22 rect.).",
-     "num": "Sénat n° 21, 22 rect.",
-     "cle": "Papin"
-    },
-    {
-     "phrase": "Le Gouvernement a fait adopter à l'article 10 la prise en compte des reprises en Scop (n° 3127) et un volet agricole : abattement de 1 M€ pour les cessions à de nouveaux agriculteurs et droits de 0,1 % sur les immeubles ruraux.",
-     "num": "Sénat n° 3127, 2779 rect.",
-     "cle": "Scop"
-    },
-    {
-     "phrase": "Suramortissement 4.0 (art. 9) : extension aux machines reconditionnées et plafond de 20 M€ de dépenses par an ; le C3IV est ouvert à certains équipements nucléaires.",
-     "num": "Sénat n° 2769 rect., 2302 rect.",
-     "cle": "reconditionn"
-    },
-    {
-     "phrase": "Après l'art. 15 : coordination des dépréciations pour les titres inscrits au sous-compte « plus-values à long terme » (n° 1586 rect. bis), ajustements Pilier 2 du Gouvernement (n° 2770) et réduction d'IS vélos prorogée à 2030.",
-     "num": "Sénat n° 1586 rect. bis, 2770",
-     "cle": "Pilier 2"
-    },
-    {
-     "phrase": "Rejets notables : suppression de la niche Copé, relèvement ou suppression de la QPFC réduite et réformes du CIR ont toutes été écartées par le Sénat.",
-     "num": "Sénat n° 1242, 2442",
-     "cle": "QPFC"
-    },
-    {
-     "phrase": "Contrôle de la sélection contre la base de l'Assemblée (collecte du 26 novembre) : aucune correction de statut ; la fiche sur la suppression de l'art. 15 à l'AN renvoie désormais au vote du Sénat.",
-     "num": "",
-     "cle": "art. 15"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-23-saisine-rn-articles",
+   "date": "2026-12-23",
+   "titre": "Saisine du RN : cinq articles visés, dont la location meublée et les avoirs en déshérence",
+   "source": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-4.pdf",
+   "sourceTitre": "Conseil constitutionnel — saisine de députés (n° 2026-919 DC)",
+   "theme": "procedure",
+   "resume": "<p>La saisine enregistrée le <b>23 décembre<\/b> est désormais en ligne. D'après les extraits consultés, <b>75 députés<\/b> demandent la censure de l'article liminaire et des articles <b>2, 3, 7, 21 et 23<\/b>. Ces numéros semblent être ceux du projet de loi : dans le texte définitif, il s'agirait des <span class=\"ref\">articles 2, 7, 17, 77 et 79<\/span>, soit les indemnités de rupture, les pensions, la location meublée, la taxe sur le transport aérien et les avoirs en déshérence.<\/p><p>Sur la <b>location meublée<\/b>, les requérants invoquent l'atteinte aux effets attendus d'investissements passés, une distinction entre loueurs professionnels et non professionnels jugée sans lien avec le calcul du revenu, et l'imposition d'un revenu non perçu lorsque l'amortissement n'est plus reportable.<\/p><p>Sur les <b>avoirs en déshérence<\/b>, ils soutiennent que le prélèvement de <b>40 %<\/b> dépossède les épargnants par anticipation, en violation du droit de propriété. Le texte prévoit pourtant une restitution avec intérêts. Nous n'avons pas pu lire le document en entier.<\/p>",
+   "refs": [
+    "Cons. const., aff. n° 2026-919 DC",
+    "DDHC 1789, art. 2, 13 et 17",
+    "CGI, art. 39 C"
+   ],
+   "retenir": "La contestation dépasse désormais les indemnités de rupture : simuler les dossiers de location meublée avec et sans censure, et recenser dès maintenant les avoirs de sociétés déposés à la Caisse des dépôts.",
+   "amdts": [
+    "LMNP",
+    "déshérence",
+    "80 duodecies"
+   ],
+   "cards": [
+    {
+     "q": "Pourquoi les numéros d'articles diffèrent-ils ?",
+     "a": "<p>La loi a été renumérotée en fin de navette. L'article 7 du projet est devenu l'article 17, et l'article 23 est devenu l'article 79. Les saisines ne retiennent pas toutes la même numérotation : mieux vaut identifier chaque mesure par son objet et par l'article du code concerné.<\/p>"
+    },
+    {
+     "q": "Le prélèvement de 40 % fait-il perdre l'argent au titulaire ?",
+     "a": "<p>Pas définitivement, selon le texte. Si le titulaire ou ses ayants droit réclament les fonds, l'État reverse le prélèvement, augmenté d'intérêts. Les requérants répondent que la dépossession intervient néanmoins avant l'expiration du délai de prescription, ce que le Conseil devra apprécier.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel est le taux du prélèvement sur les avoirs en déshérence dans le texte définitif ?",
+     "o": [
+      "17 %, comme au dépôt",
+      "40 %",
+      "35 %, comme au Sénat",
+      "50 %"
+     ],
+     "c": 1,
+     "e": "Fixé à 17 % au dépôt puis à 35 % au Sénat, le taux a été porté à 40 % par l'amendement du Gouvernement n° 1862."
+    },
+    {
+     "q": "Dans le texte définitif, où figure la réforme de la location meublée non professionnelle ?",
+     "o": [
+      "À l'article 7, sans changement de numéro",
+      "À l'article 23",
+      "À l'article 79",
+      "À l'article 17"
+     ],
+     "c": 3,
+     "e": "L'article 7 du projet de loi est devenu l'article 17 du texte définitif."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-frais-trajet",
+   "date": "2026-12-25",
+   "titre": "Frais de trajet domicile-travail : ce que la loi de finances assouplit pour 2026 et 2027",
+   "source": "https://www.legifiscal.fr/actualites-fiscales/4806-prime-carburant-prime-transport-forfait-mobilites-durables-change-loi-finances-2027.html",
+   "sourceTitre": "LégiFiscal — Prime carburant, prime transport, forfait mobilités durables",
+   "theme": "salaries",
+   "resume": "<p>LégiFiscal revient sur un volet peu commenté de l'<span class=\"ref\">article 2<\/span>, surtout connu pour les indemnités de rupture. Pour l'imposition des revenus de <b>2026 et 2027<\/b>, la prise en charge des frais de trajet par l'employeur serait exonérée d'impôt sur le revenu jusqu'à <b>1 000 €<\/b> pour le carburant.<\/p><p>La limite est de <b>600 €<\/b> pour l'alimentation des véhicules électriques, hybrides rechargeables ou hydrogène et pour le forfait mobilités durables. L'accès à la prime est aussi élargi : les conditions restrictives de l'<span class=\"ref\">article L. 3261-3<\/span> du code du travail sont écartées pendant ces deux années.<\/p><p>L'<span class=\"ref\">article 6<\/span> prolonge par ailleurs jusqu'en <b>2027<\/b> le régime de faveur des abonnements de transport pris en charge jusqu'à <b>75 %<\/b>.<\/p><p>Deux réserves : la loi n'est pas promulguée, et le régime de cotisations sociales pour 2027 dépendrait encore d'un décret, selon LégiFiscal.<\/p>",
+   "refs": [
+    "CGI, art. 81, 19° ter",
+    "C. trav., art. L. 3261-3 et L. 3261-3-1",
+    "Loi n° 2022-1157 du 16 août 2022, art. 2"
+   ],
+   "retenir": "L'exonération d'impôt sur le revenu couvrirait 2026 et 2027, mais le volet social de 2027 reste ouvert : ne pas promettre une prime entièrement exonérée avant la promulgation et la parution du décret.",
+   "amdts": [
+    "L. 3261-3",
+    "2022-1157"
+   ],
+   "cards": [
+    {
+     "q": "Le plafond de 1 000 € vaut-il pour un véhicule électrique ?",
+     "a": "<p>Non. Le texte réserve la limite de 1 000 € aux frais de carburant. L'alimentation des véhicules électriques, hybrides rechargeables ou hydrogène relève d'une limite de 600 €, comme les frais du forfait mobilités durables. La note de service interne doit donc distinguer les deux catégories.<\/p>"
+    },
+    {
+     "q": "Que devient la prise en charge des abonnements de transport ?",
+     "a": "<p>L'employeur doit déjà rembourser la moitié de l'abonnement. Le régime temporaire favorise une prise en charge facultative plus élevée, jusqu'à 75 % du prix. Il devait s'éteindre fin 2026 ; l'article 6 du texte définitif le prolonge d'un an, donc jusqu'à fin 2027.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle limite d'exonération d'impôt sur le revenu le texte prévoit-il pour le carburant ?",
+     "o": [
+      "1 000 € en 2026 et 2027",
+      "600 € en 2026 et 2027",
+      "1 000 € en 2026, puis 600 € à partir de 2027",
+      "300 €"
+     ],
+     "c": 0,
+     "e": "Le III de l'article 2 fixe la limite à 1 000 € pour les frais de carburant, pour les revenus de 2026 et 2027."
+    },
+    {
+     "q": "Jusqu'à quand le régime des abonnements pris en charge à 75 % est-il prorogé ?",
+     "o": [
+      "Fin 2029, comme le proposait un amendement",
+      "Fin 2030",
+      "Fin 2027",
+      "Sans limite de durée"
+     ],
+     "c": 2,
+     "e": "L'article 6 du texte définitif remplace seulement l'année 2026 par 2027."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-recours-rn",
    "date": "2026-12-23",
@@ -3480,7 +3682,7 @@ window.VEILLE = {
    "source": "https://www.epochtimes.fr/budget-2027-le-rn-saisit-le-conseil-constitutionnel-pour-faire-censurer-plusieurs-mesures-fiscales-3419413.html",
    "sourceTitre": "Epoch Times — Le RN saisit le Conseil constitutionnel",
    "theme": "procedure",
-   "resume": "<p>Le <b>23 décembre<\/b>, cinq jours après l'adoption définitive, le groupe <b>RN<\/b> de l'Assemblée a déféré au Conseil constitutionnel les deux budgets pour 2027. Ce recours s'ajoute aux <b>six saisines<\/b> enregistrées le 21 décembre contre la loi de finances (<span class=\"ref\">affaire n° 2026-919 DC<\/span>).<\/p><p>D'après les extraits de presse consultés, la cible principale est l'<span class=\"ref\">article 2<\/span> : l'exonération des <b>indemnités de rupture<\/b> plafonnée à <b>48 060 €<\/b> dès les revenus de 2026. Le recours viserait aussi l'imposition d'indemnités journalières, le plafond de l'abattement sur les <b>pensions<\/b> et la limitation des amortissements en <b>location meublée<\/b>. Nous n'avons pas pu lire la saisine elle-même.<\/p><p>Sur le calendrier, les sources divergent : <b>27 ou 28 décembre<\/b> pour un cabinet, au plus tard le <b>29<\/b> ou le <b>31 décembre<\/b> pour d'autres. Le délai de droit commun d'un mois mènerait au <b>21 janvier 2027<\/b>. Aucune date officielle n'a été trouvée, ni aucune décision au matin du 25 décembre.<\/p>",
+   "resume": "<p>Le <b>23 décembre<\/b>, cinq jours après l'adoption définitive, le groupe <b>RN<\/b> de l'Assemblée a déféré au Conseil constitutionnel les deux budgets pour 2027. Ce recours s'ajoute aux <b>six saisines<\/b> enregistrées le 21 décembre contre la loi de finances (<span class=\"ref\">affaire n° 2026-919 DC<\/span>).<\/p><p>D'après les extraits de presse consultés, la cible principale est l'<span class=\"ref\">article 2<\/span> : l'exonération des <b>indemnités de rupture<\/b> plafonnée à <b>48 060 €<\/b> dès les revenus de 2026. Le recours viserait aussi l'imposition d'indemnités journalières, le plafond de l'abattement sur les <b>pensions<\/b> et la limitation des amortissements en <b>location meublée<\/b>. La saisine, publiée depuis, est détaillée dans une fiche distincte.<\/p><p>Sur le calendrier, les sources divergent : <b>27 ou 28 décembre<\/b> pour un cabinet, au plus tard le <b>29<\/b> ou le <b>31 décembre<\/b> pour d'autres. Le délai de droit commun d'un mois mènerait au <b>21 janvier 2027<\/b>. Aucune date officielle n'a été trouvée, ni aucune décision au matin du 25 décembre.<\/p>",
    "refs": [
     "Cons. const., aff. n° 2026-919 DC",
     "Constitution, art. 61",
