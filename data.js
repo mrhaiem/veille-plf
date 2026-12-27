@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
   "titre": "LF 2027 : décision du Conseil constitutionnel attendue d'ici la fin décembre, promulgation suspendue",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 26 décembre. Les dates avancées vont du 27 au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 27 décembre. Les dates avancées vont jusqu'au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
   "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59), avoirs en déshérence (art. 79) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-26T06:36:14Z",
+  "majLe": "2026-12-27T06:34:08Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -97,12 +97,145 @@ window.VEILLE = {
    },
    {
     "date": "Fin déc. – janv.",
-    "label": "Décision du Conseil constitutionnel (entre le 27 et le 31 déc. selon les sources, non confirmé), puis promulgation et JO",
+    "label": "Décision du Conseil constitutionnel (d'ici le 31 déc. selon les sources, non confirmé), puis promulgation et JO",
     "etat": "encours"
    }
   ]
  },
  "amendements": [
+  {
+   "id": "senat-2631-autoconsommation",
+   "num": "Sénat n° 2631 rect.",
+   "titre": "Autoconsommation collective : l'électricité partagée par le réseau public perd l'exonération d'accise",
+   "objet": "L'article 68 réserve l'avantage d'accise à l'électricité consommée sur son site de production, sans transit par le réseau public de distribution. L'électricité partagée à distance entre un producteur et des consommateurs en sort. L'amendement, adopté au Sénat le 27 novembre, a été conservé tel quel dans le texte définitif.",
+   "pratique": "Aucune clause ne protège les opérations en cours : à défaut de date propre, la règle s'appliquerait au 1er janvier 2027. Revoir les plans d'affaires et les clauses de prix des contrats de partage d'électricité.",
+   "statut": "adopte",
+   "articlePLF": "après art. 19 (art. 68 du texte définitif)",
+   "cgi": "CIBS, art. L. 312-17 et L. 312-87",
+   "auteurs": "M. Sautarel",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 68 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2631.html",
+   "sourceTitre": "Sénat — amendement n° I-2631",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
+  {
+   "id": "senat-2685-ta-acomptes",
+   "num": "Sénat n° 2685 rect.",
+   "titre": "Taxe d'aménagement : acomptes dès 500 m² et premier versement au sixième mois",
+   "objet": "L'article 90 abaisse de 3 000 à 500 m² le seuil des projets soumis à acomptes et avance le premier du neuvième au sixième mois. Le solde fait l'objet d'un titre unique de perception. Le seuil et le calendrier visent les autorisations d'urbanisme délivrées à compter du lendemain de la publication de la loi.",
+   "pratique": "Des opérations de taille moyenne (entrepôts, commerces, petits programmes) devraient préfinancer la taxe avant l'achèvement : l'intégrer au plan de trésorerie et vérifier la date de délivrance du permis.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26 (art. 90 du texte définitif)",
+   "cgi": "CGI, art. 1635 quater P, 1679 octies et 1679 nonies",
+   "auteurs": "Mme Briquet",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 90 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2685.html",
+   "sourceTitre": "Sénat — amendement n° I-2685",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
+  {
+   "id": "senat-40-ta-assiette",
+   "num": "Sénat n° 40 rect.",
+   "titre": "Taxe d'aménagement : annexes hors du champ, surface réelle et contrôle contradictoire",
+   "objet": "L'article 89 exclut les annexes autres que les stationnements, retient la surface réelle mesurée entre les murs et aménage les exonérations. Il retire aussi la taxe de la liste de l'article L. 56 du LPF, qui écarte la procédure de rectification contradictoire. Une partie des changements ne vaut que pour les autorisations délivrées à compter du 1er janvier 2028.",
+   "pratique": "Refaire le calcul de surface pour les permis délivrés après la promulgation. En contrôle, vérifier la date d'engagement : la nouvelle règle de procédure vise les contrôles engagés à compter du lendemain de la publication.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26 (art. 89 du texte définitif)",
+   "cgi": "CGI, art. 1635 quater B à 1635 quater J ; LPF, art. L. 56, L. 175 A et L. 212",
+   "auteurs": "Mme Lavarde (commission des finances)",
+   "groupe": "",
+   "gouv": "",
+   "theme": "procedure",
+   "etape": "Texte définitif, art. 89 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-40.html",
+   "sourceTitre": "Sénat — amendement n° I-40",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
+  {
+   "id": "senat-2343-versement-mobilite",
+   "num": "Sénat n° 2343 rect. bis",
+   "titre": "Versement mobilité : création et changement de taux au 1er janvier ou au 1er juillet seulement",
+   "objet": "L'article 86 aligne la création du versement mobilité sur le calendrier des changements de taux : effet au 1er janvier ou au 1er juillet, si la délibération est transmise aux organismes de recouvrement avant le 1er novembre ou le 1er mai. Ceux-ci communiquent le taux aux assujettis au plus tard un mois après ces dates. Le versement régional suit la même règle.",
+   "pratique": "Les employeurs assujettis gagnent en prévisibilité. En cas de nouveau taux, contrôler la date de transmission de la délibération, et non seulement celle du vote.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26 (art. 86 du texte définitif)",
+   "cgi": "CGCT, art. L. 2333-66, L. 2333-67, L. 4332-8-1 et L. 5722-7",
+   "auteurs": "M. Delcros",
+   "groupe": "",
+   "gouv": "",
+   "theme": "salaries",
+   "etape": "Texte définitif, art. 86 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2343.html",
+   "sourceTitre": "Sénat — amendement n° I-2343",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
+  {
+   "id": "senat-136-tva-chanvre",
+   "num": "Sénat n° 136, 626 rect. bis, 941, 1455 rect. ter, 2017 rect. bis, 2203",
+   "titre": "TVA : taux normal confirmé pour les fleurs de chanvre et les produits qui en sont principalement composés",
+   "objet": "L'article 67 soumet expressément au taux normal les fleurs et sommités fleuries brutes de chanvre dont la teneur en THC ne dépasse pas 0,30 %, ainsi que les produits dont elles sont le composant principal. Les auteurs invoquent des divergences d'interprétation selon la présentation commerciale.",
+   "pratique": "Les opérateurs du CBD qui appliquent un taux réduit doivent revoir leur paramétrage. Le texte ne dit pas expressément ce qu'il en est des périodes passées, qui restent à apprécier au cas par cas.",
+   "statut": "adopte",
+   "articlePLF": "après art. 19 (art. 67 du texte définitif)",
+   "cgi": "CIBS, art. L. 213-158, L. 213-161, L. 213-174 et L. 213-262",
+   "auteurs": "M. Coste et autres sénateurs",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 67 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-136.html",
+   "sourceTitre": "Sénat — amendement n° I-136",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
+  {
+   "id": "art22-teitld",
+   "num": "Art. 22 (texte du Gouvernement)",
+   "titre": "Autoroutes et grands aéroports : la taxe sur les infrastructures passe d'un taux unique à un barème de 4,6 % à 12,2 %",
+   "objet": "L'article 78 remplace le taux unique de 4,6 % de la taxe sur l'exploitation des infrastructures de transport de longue distance par un barème selon la rentabilité de l'exploitant : 4,6 % sous 20 %, taux progressif de 20 à 30 %, puis 12,2 % à partir de 30 %. La rentabilité retenue est celle de l'année civile précédente.",
+   "pratique": "Portée limitée aux concessionnaires et exploitants concernés, mais sensible pour les valorisations, les financements d'infrastructures et les clauses de répercussion fiscale des contrats de concession.",
+   "statut": "adopte",
+   "articlePLF": "art. 22 (art. 78 du texte définitif)",
+   "cgi": "CIBS, art. L. 425-7 et L. 425-12",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 78 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413 (version provisoire)",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
+  {
+   "id": "senat-1368-serres",
+   "num": "Sénat n° 1368 rect.",
+   "titre": "Serres agricoles : accise réduite à 0,54 €/MWh sur l'électricité de chauffage",
+   "objet": "L'article 69 crée un tarif réduit d'accise de 0,54 €/MWh pour l'électricité servant à produire la chaleur des serres affectées à une production végétale. L'objectif affiché est un alignement sur le tarif du gaz naturel. Le Gouvernement a retouché l'article en nouvelle lecture (AN NL n° 1840).",
+   "pratique": "Les exploitants qui envisagent d'électrifier leurs serres peuvent intégrer ce tarif à leurs simulations, sous réserve de la promulgation, en isolant la consommation de chauffage éligible.",
+   "statut": "adopte",
+   "articlePLF": "après art. 19 (art. 69 du texte définitif)",
+   "cgi": "CIBS, art. L. 312-60 et L. 312-62-1 (nouveau)",
+   "auteurs": "M. Sol",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 69 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1368.html",
+   "sourceTitre": "Sénat — amendement n° I-1368",
+   "ajoute": "2026-12-27T06:34:08Z"
+  },
   {
    "id": "nl-1862-desherence",
    "num": "AN NL n° 1862",
@@ -2557,6 +2690,53 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-27",
+   "titre": "Autoconsommation collective, taxe d'aménagement, versement mobilité : sept mesures du texte définitif ajoutées",
+   "intro": "Au matin du 27 décembre, nos recherches n'ont fait apparaître aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC) ; son site n'a pas pu être consulté directement.",
+   "items": [
+    {
+     "phrase": "Autoconsommation collective : l'électricité partagée par le réseau public perdrait l'exonération d'accise dès le 1er janvier 2027, sans régime transitoire, ce qui impose de relire les clauses de prix des contrats en cours.",
+     "num": "Sénat n° 2631 rect.",
+     "cle": "autoconsommation"
+    },
+    {
+     "phrase": "Taxe d'aménagement, paiement : les acomptes viseraient les projets dès 500 m² au lieu de 3 000, avec un premier versement au sixième mois, pour les autorisations délivrées après la publication de la loi.",
+     "num": "Sénat n° 2685 rect.",
+     "cle": "1679 nonies"
+    },
+    {
+     "phrase": "Taxe d'aménagement, assiette : les annexes hors stationnement sortent du champ, la surface réelle devient la référence et la procédure de rectification contradictoire s'appliquerait aux nouveaux contrôles.",
+     "num": "Sénat n° 40 rect.",
+     "cle": "1635 quater"
+    },
+    {
+     "phrase": "Versement mobilité : toute création ou tout changement de taux ne prendrait effet qu'au 1er janvier ou au 1er juillet, selon la date de transmission de la délibération, que les employeurs ont intérêt à contrôler.",
+     "num": "Sénat n° 2343 rect. bis",
+     "cle": "L. 2333-66"
+    },
+    {
+     "phrase": "Autoroutes et grands aéroports : la taxe sur les infrastructures de longue distance passe d'un taux unique de 4,6 % à un barème allant jusqu'à 12,2 % selon la rentabilité de l'exploitant.",
+     "num": "Art. 22 (texte du Gouvernement)",
+     "cle": "L. 425-12"
+    },
+    {
+     "phrase": "TVA sur le chanvre : le taux normal est expressément retenu pour les fleurs et les produits qui en sont principalement composés, ce qui oblige les vendeurs de CBD à vérifier leur paramétrage.",
+     "num": "Sénat n° 136, 626 rect. bis, 941, 1455 rect. ter, 2017 rect. bis, 2203",
+     "cle": "chanvre"
+    },
+    {
+     "phrase": "Calendrier : aucune date officielle de décision ; la presse évoque le 29 décembre au plus tard si l'urgence est retenue, ou le 31, le délai d'un mois menant au 21 janvier 2027.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort depuis le 4 novembre ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "texte rejeté le 4 nov."
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "titre": "Saisine du RN en ligne ; prélèvement de 40 % sur les avoirs en déshérence et frais de trajet ajoutés",
    "intro": "Au matin du 26 décembre, nous n'avons trouvé aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC), qui n'est donc pas promulguée.",
@@ -3533,41 +3713,115 @@ window.VEILLE = {
      "cle": "tombé"
     }
    ]
-  },
-  {
-   "date": "2026-11-27",
-   "titre": "Indemnités de rupture : réforme au 1er janvier 2027 ; échec de la CMP sur le PLFSS",
-   "intro": "Le Sénat poursuit l'examen de la 1re partie du PLF 2027, dont le vote est attendu le 28 novembre ; la CMP sur le budget de la Sécurité sociale a échoué le 26 novembre.",
-   "items": [
-    {
-     "phrase": "Indemnités de rupture (art. 2) : le Sénat a réservé le plafond d'exonération d'un PASS aux ruptures notifiées ou convenues à compter du 1er janvier 2027, ce qui ouvre une fenêtre pour sécuriser les départs négociés en 2026.",
-     "num": "Sénat n° 4 rect., 2023 rect.",
-     "cle": "rupture"
-    },
-    {
-     "phrase": "Le plafond d'un PASS s'apprécierait sur l'ensemble des indemnités de rupture (n° 2649, avis favorable du Gouvernement) : le cumul d'indemnités ne multiplierait pas l'exonération.",
-     "num": "Sénat n° 2649",
-     "cle": "80 duodecies"
-    },
-    {
-     "phrase": "PLFSS 2027 : la CMP du 26 novembre a échoué ; le texte repart en nouvelle lecture à l'Assemblée, et le volet social de la réforme des indemnités de rupture reste en suspens.",
-     "num": "",
-     "cle": "PLFSS"
-    },
-    {
-     "phrase": "Prélèvement forfaitaire unique : selon Public Sénat, les amendements de la gauche visant à supprimer ou modifier la flat tax ont été rejetés, avec le soutien du Gouvernement ; le régime des dividendes reste inchangé à ce stade.",
-     "num": "",
-     "cle": "PFU"
-    },
-    {
-     "phrase": "Base de l'Assemblée vérifiée : aucun nouveau sort sur le périmètre de la veille, les statuts de la sélection sont conformes (amendements AN tombés avec le rejet du 4 novembre).",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-27-autoconsommation-accise",
+   "date": "2026-12-27",
+   "titre": "Autoconsommation collective : la fin de l'exonération d'accise figure à l'article 68, sans clause pour les opérations en cours",
+   "source": "https://www.lechodusolaire.fr/autoconsommation-collective-le-senat-supprime-lexoneration-daccise-de-lelectricite-partagee-par-le-reseau/",
+   "sourceTitre": "L'Écho du Solaire — autoconsommation collective et accise",
+   "theme": "autre",
+   "resume": "<p>Depuis la loi de finances pour 2025, l'électricité partagée dans une opération d'<b>autoconsommation collective<\/b> échappe à l'accise, dans la limite, selon la presse spécialisée, d'installations de moins de 1 MW. Producteur et consommateurs peuvent alors être éloignés et reliés par le réseau public.<\/p><p>L'amendement <b>n° 2631 rect.<\/b> de M. Sautarel, adopté au Sénat le <b>27 novembre<\/b>, met fin à cet avantage pour l'électricité qui transite par le réseau public de distribution. Le texte définitif le reprend à l'<span class=\"ref\">article 68<\/span> : seule resterait favorisée la consommation sur le site de production.<\/p><p>L'article ne prévoit ni date propre ni disposition transitoire. La règle par défaut de l'<span class=\"ref\">article 105<\/span> conduirait à une application au <b>1er janvier 2027<\/b>, y compris aux opérations déjà en service.<\/p><p>La loi reste soumise au Conseil constitutionnel et n'est pas promulguée. Nous avons travaillé sur le texte définitif et des extraits d'articles, sans pouvoir ouvrir ces derniers en entier.<\/p>",
+   "refs": [
+    "CIBS, art. L. 312-17",
+    "CIBS, art. L. 312-87",
+    "Texte définitif, art. 68 et 105"
+   ],
+   "retenir": "Faire l'inventaire des opérations de partage d'électricité, y compris intragroupe, et vérifier qui supporte l'accise au contrat : l'exonération tomberait dès le 1er janvier 2027 pour les flux passant par le réseau public.",
+   "amdts": [
+    "L. 312-17",
+    "autoconsommation"
+   ],
+   "cards": [
+    {
+     "q": "Une entreprise qui consomme l'électricité de sa propre toiture est-elle touchée ?",
+     "a": "<p>En principe non, si l'électricité est consommée sur le site où elle est produite, sans passer par le réseau public de distribution. C'est précisément le cas que le nouveau texte continue de favoriser. Les autres conditions du régime, notamment de puissance, restent à vérifier.<\/p>"
+    },
+    {
+     "q": "Que faire des contrats déjà signés ?",
+     "a": "<p>Relire les clauses de prix, de révision et de changement de fiscalité. Le texte ne contient pas de régime transitoire pour les opérations en service. Si le contrat est silencieux sur l'accise, la charge nouvelle peut devenir un sujet de renégociation entre producteur, consommateurs et personne morale organisatrice.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel critère conditionne désormais l'avantage d'accise ?",
+     "o": [
+      "La taille de l'entreprise qui consomme l'électricité",
+      "L'absence de transit par le réseau public",
+      "L'appartenance du producteur et du consommateur au même groupe",
+      "La durée du contrat"
+     ],
+     "c": 1,
+     "e": "L'article 68 exige une consommation sur le site de production, sans transit par le réseau public de distribution."
+    },
+    {
+     "q": "Que prévoit l'article 68 pour les opérations déjà en service ?",
+     "o": [
+      "Un maintien de l'exonération jusqu'à fin 2029",
+      "Une sortie progressive sur trois ans",
+      "Une option à exercer avant le 1er juillet 2027",
+      "Aucune disposition transitoire"
+     ],
+     "c": 3,
+     "e": "L'article ne comporte ni date propre ni régime transitoire ; la règle générale d'entrée en vigueur s'appliquerait."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-landot-amenagement",
+   "date": "2026-12-24",
+   "titre": "Taxe d'aménagement et versement mobilité : ce que les entreprises doivent retenir des mesures destinées aux collectivités",
+   "source": "https://blog.landot-avocats.net/2026/12/24/projet-de-loi-de-finances-definitivement-adopte-pour-2027-survol-des-principales-dispositions-pour-les-collectivitesarticle-et-video-2/",
+   "sourceTitre": "Landot & Associés — survol du texte pour les collectivités",
+   "theme": "autre",
+   "resume": "<p>Le cabinet Landot recense les mesures du texte définitif qui touchent les collectivités. Deux d'entre elles concernent directement les entreprises.<\/p><p><b>Taxe d'aménagement.<\/b> L'<span class=\"ref\">article 90<\/span> abaisse de <b>3 000 à 500 m²<\/b> le seuil des projets soumis à acomptes et avance le premier versement du neuvième au <b>sixième mois<\/b>. L'<span class=\"ref\">article 89<\/span> revoit l'assiette : les annexes autres que les stationnements sortent du champ, et la surface devient la surface réelle mesurée entre les murs. Les seuils nouveaux visent les autorisations d'urbanisme délivrées après la publication de la loi.<\/p><p><b>Versement mobilité.<\/b> L'<span class=\"ref\">article 86<\/span> fixe deux dates d'effet, le <b>1er janvier<\/b> et le <b>1er juillet<\/b>, pour toute création ou tout changement de taux. La délibération doit être transmise aux organismes de recouvrement avant le 1er novembre ou le 1er mai.<\/p><p>La loi n'est pas promulguée, et la numérotation des articles pourrait encore changer après la décision du Conseil constitutionnel.<\/p>",
+   "refs": [
+    "CGI, art. 1635 quater B et s.",
+    "CGI, art. 1679 nonies",
+    "CGCT, art. L. 2333-66"
+   ],
+   "retenir": "Pour tout projet de plus de 500 m², la date de délivrance du permis devient décisive : après la publication de la loi, la taxe d'aménagement devrait être en partie payée dès le sixième mois.",
+   "amdts": [
+    "1635 quater",
+    "L. 2333-66"
+   ],
+   "cards": [
+    {
+     "q": "Quels projets basculent dans le régime des acomptes ?",
+     "a": "<p>Ceux dont la surface dépasse 500 m², contre 3 000 m² auparavant, lorsque l'autorisation d'urbanisme est délivrée à compter du lendemain de la publication de la loi. Un permis délivré avant cette date resterait soumis à l'ancien seuil. Entrepôts, commerces et petits programmes immobiliers sont donc les premiers concernés.<\/p>"
+    },
+    {
+     "q": "Comment vérifier un nouveau taux de versement mobilité ?",
+     "a": "<p>Il faut regarder la date à laquelle la délibération a été transmise à l'organisme de recouvrement. Transmise après le 1er mai, elle ne pourrait pas produire d'effet au 1er juillet et glisserait au 1er janvier suivant. La seule date du vote ne suffit donc pas.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "À partir de quelle surface les acomptes de taxe d'aménagement s'appliqueraient-ils ?",
+     "o": [
+      "500 m²",
+      "1 500 m²",
+      "3 000 m², seuil inchangé",
+      "5 000 m²"
+     ],
+     "c": 0,
+     "e": "L'article 90 remplace le seuil de 3 000 m² par 500 m² à l'article 1679 nonies du CGI."
+    },
+    {
+     "q": "Quand un nouveau taux de versement mobilité peut-il prendre effet ?",
+     "o": [
+      "Le premier jour du mois qui suit le vote de la délibération",
+      "À tout moment",
+      "Le 1er janvier ou le 1er juillet",
+      "Seulement le 1er janvier"
+     ],
+     "c": 2,
+     "e": "L'article 86 retient deux dates d'effet, sous condition de transmission préalable de la délibération."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-saisine-rn-articles",
    "date": "2026-12-23",
