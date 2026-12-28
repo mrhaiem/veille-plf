@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
   "titre": "LF 2027 : décision du Conseil constitutionnel attendue d'ici la fin décembre, promulgation suspendue",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 27 décembre. Les dates avancées vont jusqu'au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 28 décembre. Les dates avancées vont jusqu'au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
   "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59), avoirs en déshérence (art. 79) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-27T06:34:08Z",
+  "majLe": "2026-12-28T06:35:05Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -103,6 +103,158 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "nl-1853-dons-argent",
+   "num": "AN NL n° 1853",
+   "titre": "Dons d'argent en 2027 : taux de 6 % jusqu'à 150 000 € et exonération de l'article 790 G portée à 70 000 €",
+   "objet": "Pour les dons de sommes d'argent consentis en 2027 à un descendant majeur ou, à défaut de descendance, à un neveu ou une nièce, l'article 9 fixe un taux de 6 %, dans la limite de 150 000 € par donateur et de 300 000 € par donataire, sans rappel au titre de l'article 784. En parallèle, l'exonération de l'article 790 G passe à 70 000 € pour l'année, sans condition d'âge du donateur.",
+   "pratique": "Utile pour financer une reprise ou un apport familial en numéraire ; les donations de titres restent hors du dispositif. Le don au taux de 6 % est à déclarer ou enregistrer dans le mois. Attendre la publication de la loi avant de verser les fonds.",
+   "statut": "adopte",
+   "articlePLF": "art. 4 (art. 9 du texte définitif)",
+   "cgi": "CGI, art. 790 G et 784",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "transmission",
+   "etape": "Texte définitif, art. 9 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1853",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "nl-1825-tiruert-iricc",
+   "num": "AN NL n° 1825, 1846",
+   "titre": "Carburants : la TIRUERT est prolongée et relevée, avant l'IRICC au plus tard le 1er janvier 2028",
+   "objet": "L'article 80 maintient en 2027 la taxe incitative sur les énergies renouvelables dans les transports et relève ses deux cibles, de 10,5 à 11,1 % et de 9,4 à 10,6 %. Le Gouvernement a rétabli le mécanisme appelé à lui succéder, l'IRICC, que le Sénat avait retiré : une obligation de réduire l'intensité carbone des carburants, assortie de sanctions administratives. La bascule aurait lieu à une date fixée par décret, au plus tard le 1er janvier 2028.",
+   "pratique": "Metteurs à la consommation, raffineurs et opérateurs de recharge doivent prévoir deux régimes successifs, peut-être dans la même année. Vérifier dans les contrats de cession de certificats la clause de changement de dispositif.",
+   "statut": "adopte",
+   "articlePLF": "art. 24 (art. 80 du texte définitif)",
+   "cgi": "CGI, art. 300 bis ; C. énergie, art. L. 287-1 et s.",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 80 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1825",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "nl-1826-carburants-synthese",
+   "num": "AN NL n° 1826",
+   "titre": "Carburéacteurs : une contribution nouvelle pour financer les carburants de synthèse de l'aviation",
+   "objet": "L'article 80 crée une contribution due par les redevables de l'accise sur les carburéacteurs mis à la consommation en métropole. Elle finance une société détenue à 100 % par l'État, chargée d'acheter des carburants de synthèse aux producteurs, par contrats de quinze ans au plus et dans la limite de 160 000 tonnes par an, puis de les revendre aux fournisseurs. L'amendement prévoit des acomptes et supprime la condition de production en France ajoutée par le Sénat.",
+   "pratique": "Entrée en vigueur par décret, au plus tard six mois après la décision de la Commission européenne sur les aides d'État. Les fournisseurs et compagnies ont intérêt à prévoir dès maintenant la répercussion de cette charge dans leurs contrats.",
+   "statut": "adopte",
+   "articlePLF": "art. 24 (art. 80 du texte définitif)",
+   "cgi": "CIBS, art. L. 322-83 à L. 322-92 ; C. énergie, art. L. 286-1 et s.",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 80 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1826",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "nl-1852-accise-zni",
+   "num": "AN NL n° 1852",
+   "titre": "Accise sur les énergies de chauffage : majoration fixée à 6,24 €/MWh de février à juillet 2027",
+   "objet": "L'article 80 déroge pour 2027 au calcul de la majoration d'accise qui finance la solidarité avec les zones non interconnectées au réseau. Son montant est fixé à 6,24 € par MWh pour les consommations du 1er février au 31 juillet 2027, puis constaté par arrêté selon une formule pour la période du 1er août 2027 au 31 janvier 2028.",
+   "pratique": "À intégrer dans les budgets d'énergie des sites soumis au tarif normal. Le second semestre restera inconnu jusqu'à l'arrêté : vérifier que les contrats de fourniture organisent la répercussion des taxes.",
+   "statut": "adopte",
+   "articlePLF": "art. 24 (art. 80 du texte définitif)",
+   "cgi": "CIBS, art. L. 312-37-1",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 80 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1852",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "nl-1829-pourboires",
+   "num": "AN NL n° 1829",
+   "titre": "Pourboires : l'exonération prolongée d'un an, jusqu'au 31 décembre 2029",
+   "objet": "Le Sénat avait rendu permanente l'exonération d'impôt sur le revenu des pourboires volontaires. Le Gouvernement a rétabli un régime temporaire : l'article 5 du texte définitif remplace seulement 2028 par 2029 dans la loi de finances pour 2022.",
+   "pratique": "Pas de changement de paramétrage immédiat pour les employeurs de l'hôtellerie-restauration et des services : les conditions du régime, dont le plafond de rémunération, restent à respecter. Éviter toute clause supposant un avantage définitif.",
+   "statut": "adopte",
+   "articlePLF": "après art. 2 (art. 5 du texte définitif)",
+   "cgi": "Loi n° 2021-1900, art. 5",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "salaries",
+   "etape": "Texte définitif, art. 5 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1829",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "senat-1807-tst-distributeurs",
+   "num": "Sénat n° 1807 rect. ter",
+   "titre": "Taxe sur les distributeurs de services de télévision : les opérateurs établis hors de France entrent dans le champ",
+   "objet": "L'article 39 supprime la condition d'établissement en France du distributeur. Serait visée toute offre payante fournie à des personnes établies, domiciliées ou résidant habituellement sur le territoire. L'exposé cite les fabricants de téléviseurs connectés et les interfaces de diffusion en ligne ; l'amendement a été conservé tel quel.",
+   "pratique": "Les groupes étrangers qui commercialisent des bouquets auprès de clients français doivent vérifier leur qualité de distributeur et leurs obligations déclaratives, en principe dès le 1er janvier 2027.",
+   "statut": "adopte",
+   "articlePLF": "après art. 12 (art. 39 du texte définitif)",
+   "cgi": "CIBS, art. L. 453-14",
+   "auteurs": "M. Redon-Sarrazy",
+   "groupe": "",
+   "gouv": "",
+   "theme": "international",
+   "etape": "Texte définitif, art. 39 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1807.html",
+   "sourceTitre": "Sénat — amendement n° I-1807",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "senat-348-tva-csr",
+   "num": "Sénat n° 348 rect. ter, 940",
+   "titre": "TVA des réseaux de chaleur : les combustibles solides de récupération comptent pour le taux réduit",
+   "objet": "Le taux réduit de 5,5 % suppose que la chaleur du réseau provienne à 50 % au moins d'énergies renouvelables ou de récupération. L'article 64 y inclut expressément l'énergie tirée des combustibles solides de récupération, que la doctrine administrative écartait selon l'un des exposés.",
+   "pratique": "Exploitants et industriels raccordés peuvent recalculer la part éligible de leur réseau et le taux facturé. Pour le passé, l'exposé présente la mesure comme une clarification, mais le texte ne lui donne pas de portée rétroactive expresse.",
+   "statut": "adopte",
+   "articlePLF": "après art. 19 (art. 64 du texte définitif)",
+   "cgi": "CIBS, art. L. 213-192",
+   "auteurs": "Mme de Cidrac ; Mme Blatrix Contat",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 64 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-348.html",
+   "sourceTitre": "Sénat — amendement n° I-348",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
+  {
+   "id": "senat-558-gemapi",
+   "num": "Sénat n° 558 rect., 2286 rect.",
+   "titre": "Taxe GEMAPI : le plafond passe de 40 à 60 € par habitant",
+   "objet": "L'article 85 relève le plafond du produit que les collectivités compétentes peuvent voter pour financer la gestion des milieux aquatiques et la prévention des inondations. L'exposé vise notamment la défense contre l'érosion côtière.",
+   "pratique": "Ce prélèvement s'ajoute aux impôts locaux, dont la taxe foncière et la CFE : les entreprises implantées sur le littoral ou en zone inondable peuvent surveiller les délibérations. Le relèvement ne vaut que pour le plafond ; la hausse n'est pas automatique.",
+   "statut": "adopte",
+   "articlePLF": "après art. 26 (art. 85 du texte définitif)",
+   "cgi": "CGI, art. 1530 bis",
+   "auteurs": "Mme Gosselin ; M. Mickaël Vallet",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 85 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-558.html",
+   "sourceTitre": "Sénat — amendement n° I-558",
+   "ajoute": "2026-12-28T06:35:05Z"
+  },
   {
    "id": "senat-2631-autoconsommation",
    "num": "Sénat n° 2631 rect.",
@@ -2690,6 +2842,53 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-28",
+   "titre": "Toujours pas de décision ; dons d'argent, carburants et pourboires : huit mesures du texte définitif ajoutées",
+   "intro": "Au matin du 28 décembre, nos recherches n'ont fait apparaître aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC) ; son site n'a pas pu être consulté directement.",
+   "items": [
+    {
+     "phrase": "Indemnités de rupture : le volet social viserait les ruptures prenant effet dès 2027, alors que l'impôt atteindrait les sommes perçues dès 2026, ce qui impose deux calculs pour chaque départ.",
+     "num": "",
+     "cle": "80 duodecies"
+    },
+    {
+     "phrase": "Dons d'argent : en 2027, 70 000 € seraient exonérés et 150 000 € par donateur taxés à 6 %, un levier pour financer une reprise familiale, mais qui ne couvre pas les donations de titres.",
+     "num": "AN NL n° 1853",
+     "cle": "790 G"
+    },
+    {
+     "phrase": "Carburants : la TIRUERT est maintenue en 2027 avec des cibles relevées, puis remplacée par l'IRICC au plus tard le 1er janvier 2028, ce qui oblige à adapter les contrats de certificats.",
+     "num": "AN NL n° 1825, 1846",
+     "cle": "IRICC"
+    },
+    {
+     "phrase": "Aviation : une contribution nouvelle sur les carburéacteurs financerait les carburants de synthèse, après décision de la Commission européenne puis décret.",
+     "num": "AN NL n° 1826",
+     "cle": "L. 322-83"
+    },
+    {
+     "phrase": "Télévision : la taxe sur les distributeurs s'étendrait aux opérateurs établis hors de France qui vendent des offres payantes à des clients français.",
+     "num": "Sénat n° 1807 rect. ter",
+     "cle": "L. 453-14"
+    },
+    {
+     "phrase": "Charges courantes : l'accise sur les énergies de chauffage serait majorée de 6,24 €/MWh de février à juillet 2027, et le plafond de la taxe GEMAPI passerait de 40 à 60 € par habitant.",
+     "num": "AN NL n° 1852",
+     "cle": "L. 312-37-1"
+    },
+    {
+     "phrase": "Calendrier : aucune date officielle de décision ; la presse évoque le 31 décembre au plus tard, le délai d'un mois menant au 21 janvier 2027.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Base Assemblée : aucun nouveau sort depuis le 4 novembre ; les statuts de la sélection restent conformes aux sorts officiels.",
+     "num": "",
+     "cle": "texte rejeté le 4 nov."
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "titre": "Autoconsommation collective, taxe d'aménagement, versement mobilité : sept mesures du texte définitif ajoutées",
    "intro": "Au matin du 27 décembre, nos recherches n'ont fait apparaître aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC) ; son site n'a pas pu être consulté directement.",
@@ -3666,56 +3865,168 @@ window.VEILLE = {
      "cle": "Sénat"
     }
    ]
-  },
-  {
-   "date": "2026-11-28",
-   "titre": "Sénat : taxe YouTube durcie, TVA Canal+ préservée, TVA à 5,5 % pour le neuf Jeanbrun",
-   "intro": "Le Sénat a poursuivi jusqu'au 28 novembre l'examen de la 1re partie du PLF 2027 (articles additionnels après l'article 26, puis articles 28 à 42 restant à examiner) ; le vote sur la 1re partie est attendu en fin de semaine.",
-   "items": [
-    {
-     "phrase": "Correction : la suppression de l'article 16 (TVA des services de télévision portée de 10 % à 20 %) n'est plus seulement un vote de commission, le Sénat l'a adoptée en séance le 26 novembre (n° 29 et identiques).",
-     "num": "Sénat n° 29",
-     "cle": "art. 16"
-    },
-    {
-     "phrase": "TVA immobilière : le Sénat a voté le taux de 5,5 % pour les logements neufs vendus à des investisseurs Jeanbrun, y compris après achèvement, au-delà du taux intermédiaire proposé par le Gouvernement.",
-     "num": "Sénat n° 3151, 3153 rect. bis",
-     "cle": "Jeanbrun"
-    },
-    {
-     "phrase": "Plateformes : l'abattement de la taxe sur la publicité des plateformes de partage de vidéos (TSV-G) est supprimé, et une taxe de 3 % sur les recettes des services exploitant des contenus journalistiques est créée contre l'avis du Gouvernement.",
-     "num": "Sénat n° 25, 3054 rect. bis",
-     "cle": "TSV-G"
-    },
-    {
-     "phrase": "Négoce de spiritueux et de vins : un régime d'exonération de TVA est créé pour les entreprises réalisant plus de 85 % de ventes à l'export ou intracommunautaires, afin de limiter les crédits de TVA.",
-     "num": "Sénat n° 1833 rect. ter",
-     "cle": "1833"
-    },
-    {
-     "phrase": "Fiscalité agricole : DEP plafonnée à 250 000 €, réintégration ramenée à 50 %, suramortissement PAA ouvert aux coopératives et CUMA, et règle des cinq ans de l'article 151 septies adaptée aux jeunes agriculteurs en société.",
-     "num": "Sénat n° 516 rect., 2285 rect. bis, 2283 rect. quater",
-     "cle": "151 septies"
-    },
-    {
-     "phrase": "Crédits d'impôt culturels : C2I prorogé jusqu'en 2031, crédit cinéma à 40 % pour l'animation et crédit jeu vidéo assoupli, utiles pour les plans de financement des studios.",
-     "num": "Sénat n° 1957 rect., 1960 rect.",
-     "cle": "220 sexies"
-    },
-    {
-     "phrase": "Rejets : la taxe sur les rachats d'actions (art. 17), la taxation au tonnage et les conditions du CIR ne sont pas durcies par le Sénat.",
-     "num": "Sénat n° 1069, 2869 rect. bis, 1246",
-     "cle": "rachats"
-    },
-    {
-     "phrase": "Base de l'Assemblée vérifiée : aucun nouveau sort depuis le rejet du 4 novembre, les statuts AN de la sélection sont conformes.",
-     "num": "",
-     "cle": "tombé"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-28-rupture-deux-calendriers",
+   "date": "2026-12-28",
+   "titre": "Indemnités de rupture : l'impôt et les cotisations ne suivraient pas le même calendrier",
+   "source": "https://www.lexpertise-droit-social.fr/veille/rupture-conventionnelle-2027-plafond-exoneration/",
+   "sourceTitre": "L'Expertise Droit social — rupture conventionnelle 2027, où en est la réforme",
+   "theme": "salaries",
+   "resume": "<p>Les deux textes budgétaires de 2027 ramènent l'exonération des indemnités de rupture à <b>un plafond annuel de la sécurité sociale<\/b>, mais leurs dates d'effet divergent. Selon la presse spécialisée, le volet social, à l'article 6 du projet de financement de la sécurité sociale, viserait les ruptures <b>prenant effet à compter du 1er janvier 2027<\/b>.<\/p><p>Côté impôt, l'<span class=\"ref\">article 2<\/span> du texte définitif de la loi de finances ne comporte pas de date propre à cette mesure. La règle générale de l'<span class=\"ref\">article 105<\/span> conduirait à viser les sommes perçues <b>dès 2026<\/b>, point que le Premier ministre a soumis au Conseil constitutionnel.<\/p><p>Autre détail utile : le plafond fiscal est celui <b>en vigueur à la date du versement<\/b> (<span class=\"ref\">CGI, art. 80 duodecies<\/span>). Il est de <b>48 060 €<\/b> en 2026 et serait de <b>48 900 €<\/b> en 2027 d'après les sources consultées.<\/p><p>Aucune décision n'a été trouvée au matin du 28 décembre. Pour le volet social, nous n'avons travaillé que sur des extraits de presse.<\/p>",
+   "refs": [
+    "CGI, art. 80 duodecies",
+    "Texte définitif, art. 2 et 105",
+    "PLFSS 2027, art. 6"
+   ],
+   "retenir": "Dans chaque accord de départ, traiter séparément l'impôt et les cotisations : la date de versement compte pour le premier, la prise d'effet de la rupture pour les secondes, sous réserve du Conseil constitutionnel.",
+   "amdts": [
+    "80 duodecies",
+    "indemnités de rupture"
+   ],
+   "cards": [
+    {
+     "q": "Quel effet pour une rupture achevée et payée en 2026 ?",
+     "a": "<p>Sur le plan social, le nouveau plafond ne devrait pas s'appliquer, puisque la rupture a pris effet avant 2027. Sur le plan fiscal, la part supérieure à 48 060 € serait imposable si le Conseil constitutionnel valide l'application aux revenus de 2026. Une même indemnité pourrait donc relever de deux logiques différentes.<\/p>"
+    },
+    {
+     "q": "Le décalage du versement à janvier 2027 change-t-il la donne ?",
+     "a": "<p>Il ferait retenir le plafond de 2027, un peu plus élevé, et rattacherait la somme aux revenus de 2027. Il n'écarterait pas la réforme fiscale, qui s'appliquerait de toute façon à cette date. L'intérêt est donc limité, et le calendrier de paiement doit respecter les obligations de l'employeur.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel plafond de sécurité sociale l'article 2 retient-il ?",
+     "o": [
+      "Celui de l'année de signature de la convention",
+      "Celui en vigueur au 1er janvier de l'année de la rupture",
+      "Celui en vigueur à la date du versement",
+      "La moyenne des trois dernières années"
+     ],
+     "c": 2,
+     "e": "Le texte vise le plafond en vigueur à la date du versement des indemnités."
+    },
+    {
+     "q": "Selon la presse, quelles ruptures le volet social viserait-il ?",
+     "o": [
+      "Celles prenant effet dès le 1er janvier 2027",
+      "Toutes celles indemnisées en 2026, quelle que soit leur date",
+      "Les seuls licenciements économiques",
+      "Celles conclues après la publication d'un décret d'application"
+     ],
+     "c": 0,
+     "e": "Les extraits consultés rattachent le volet social aux ruptures prenant effet à compter du 1er janvier 2027."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-dons-argent-2027",
+   "date": "2026-12-28",
+   "titre": "Dons d'argent en 2027 : 70 000 € exonérés et 150 000 € à 6 %, une fenêtre d'un an",
+   "source": "https://jbbullet.notaires.fr/loi-de-finances-2027/",
+   "sourceTitre": "Office notarial JB Bullet — loi de finances 2027, ce qui change pour les donations",
+   "theme": "transmission",
+   "resume": "<p>L'<span class=\"ref\">article 9<\/span> du texte définitif ouvre, pour les dons de sommes d'argent consentis en pleine propriété entre le <b>1er janvier et le 31 décembre 2027<\/b>, deux avantages distincts, réécrits par le Gouvernement en nouvelle lecture (amendement <b>n° 1853<\/b>).<\/p><p>D'abord, l'exonération de l'<span class=\"ref\">article 790 G du CGI<\/span> passe à <b>70 000 €<\/b>, contre 31 865 € aujourd'hui, quel que soit l'âge du donateur et dans la limite de 300 000 € par donataire.<\/p><p>Ensuite, un <b>taux unique de 6 %<\/b> s'applique dans la limite de <b>150 000 €<\/b> par donateur et par donataire, et de 300 000 € par donataire. Il tombe à 5 % si le bénéficiaire verse à certains organismes au moins 1,1 % des sommes reçues. Ces dons ne sont pas repris dans le rappel fiscal de l'<span class=\"ref\">article 784<\/span>.<\/p><p>Sont visés les descendants majeurs ou, sans descendance, les neveux et nièces. Les <b>titres de société<\/b> restent en dehors. La loi n'est pas promulguée ; nous n'avons pas relevé cet article parmi ceux que visent les saisines.<\/p>",
+   "refs": [
+    "CGI, art. 790 G",
+    "CGI, art. 784",
+    "Texte définitif, art. 9"
+   ],
+   "retenir": "Pour une reprise familiale, comparer un don d'argent au taux de 6 % finançant l'achat des titres et une donation des titres eux-mêmes, notamment sous pacte Dutreil, avant de figer le schéma en 2027.",
+   "amdts": [
+    "790 G",
+    "dons d'argent"
+   ],
+   "cards": [
+    {
+     "q": "Quel serait le coût d'un don de 150 000 € au taux de 6 % ?",
+     "a": "<p>Le droit serait de 9 000 €, selon notre calcul, si la totalité relève du taux de 6 %. L'articulation avec l'exonération de l'article 790 G et avec l'abattement personnel du bénéficiaire peut réduire ce montant. L'ordre d'imputation mérite d'être vérifié dans les commentaires de l'administration.<\/p>"
+    },
+    {
+     "q": "Quelles formalités prévoir ?",
+     "a": "<p>Le bénéficiaire doit déclarer ou faire enregistrer le don au taux de 6 % dans le mois qui suit. Il convient aussi de garder la preuve de la date et de l'origine des fonds. Un don versé avant 2027, ou avant la publication de la loi, comporterait un risque inutile.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel bien peut être transmis au taux de 6 % ?",
+     "o": [
+      "Des titres d'une société opérationnelle",
+      "Un immeuble donné en nue-propriété",
+      "Un fonds de commerce exploité depuis deux ans",
+      "Une somme d'argent en pleine propriété"
+     ],
+     "c": 3,
+     "e": "L'article 9 ne vise que les dons de sommes d'argent consentis en pleine propriété."
+    },
+    {
+     "q": "Dans quel délai le don à 6 % doit-il être déclaré ou enregistré ?",
+     "o": [
+      "Avant le 31 décembre 2027",
+      "Un mois à compter du don",
+      "Six mois à compter de la publication de la loi",
+      "Lors de la prochaine déclaration de revenus"
+     ],
+     "c": 1,
+     "e": "Le texte impose une déclaration ou un enregistrement dans le mois du don."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-tiruert-iricc",
+   "date": "2026-12-28",
+   "titre": "Carburants : la TIRUERT continue en 2027, l'IRICC rétablie pour lui succéder",
+   "source": "https://www.senat.fr/rap/r26-284/r26-2847.html",
+   "sourceTitre": "Sénat — rapport sur le PLF 2027 (n° 284, 2026-2027)",
+   "theme": "autre",
+   "resume": "<p>L'<span class=\"ref\">article 80<\/span> du texte définitif règle la transition entre deux régimes applicables aux <b>metteurs à la consommation de carburants<\/b>. La taxe incitative dite TIRUERT (<span class=\"ref\">CGI, art. 300 bis<\/span>) reste en vigueur en 2027, avec deux cibles relevées à <b>11,1 %<\/b> et <b>10,6 %<\/b>.<\/p><p>Elle céderait la place à l'<b>IRICC<\/b>, un mécanisme de réduction de l'intensité carbone des carburants, à une date fixée par décret et <b>au plus tard le 1er janvier 2028<\/b>. Le Sénat l'avait retiré du texte ; d'après un extrait de rapport sénatorial, il y voyait un risque de cavalier budgétaire. Le Gouvernement l'a rétabli par l'amendement <b>n° 1825<\/b>.<\/p><p>Le nouveau régime repose sur des certificats, des obligations annuelles et des <b>sanctions administratives<\/b>, dans la limite de plafonds légaux. Une pénalité de <b>10 % par mois<\/b> de retard s'ajoute au titre de recettes impayé (<span class=\"ref\">C. énergie, art. L. 287-17<\/span>).<\/p><p>Nous n'avons pas relevé cet article parmi ceux que visent les saisines, mais le Conseil constitutionnel peut examiner d'office la place d'une disposition en loi de finances.<\/p>",
+   "refs": [
+    "CGI, art. 300 bis",
+    "C. énergie, art. L. 287-1 à L. 287-25",
+    "Texte définitif, art. 80"
+   ],
+   "retenir": "Prévoir dans les contrats d'achat de carburants et de cession de certificats une clause couvrant le passage de la TIRUERT à l'IRICC, dont la date dépendra d'un décret attendu au plus tard pour début 2028.",
+   "amdts": [
+    "300 bis",
+    "IRICC"
+   ],
+   "cards": [
+    {
+     "q": "Les opérateurs de bornes de recharge sont-ils concernés ?",
+     "a": "<p>Oui, indirectement. L'électricité renouvelable fournie par des bornes ouvertes au public, ou à des poids lourds et bus par des bornes privées, peut être prise en compte dans le nouveau régime. Les conditions de calcul et d'éligibilité relèveront d'arrêtés, qui pèseront sur la valeur des certificats.<\/p>"
+    },
+    {
+     "q": "Que se passerait-il en cas de bascule en cours d'année 2027 ?",
+     "a": "<p>Le texte prévoit une période d'obligation réduite, de la date de bascule au 31 décembre 2027. Il organise aussi, sous conditions, la reprise de volumes mis à la consommation plus tôt dans l'année et non déjà comptés pour la taxe. Un suivi distinct des quantités serait donc prudent.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "À quelle date limite l'IRICC doit-elle remplacer la TIRUERT ?",
+     "o": [
+      "Le 1er juillet 2027, sans report possible",
+      "Le 31 décembre 2030",
+      "Le 1er janvier 2028",
+      "Six mois après la décision du Conseil constitutionnel"
+     ],
+     "c": 2,
+     "e": "La bascule est fixée par décret, au plus tard le 1er janvier 2028."
+    },
+    {
+     "q": "Quelle pénalité frappe le paiement tardif de la sanction IRICC ?",
+     "o": [
+      "10 % par mois de retard",
+      "Un intérêt annuel au taux légal majoré de cinq points",
+      "Une amende fixe de 7 500 €",
+      "5 % du chiffre d'affaires annuel"
+     ],
+     "c": 0,
+     "e": "L'article L. 287-17 prévoit une pénalité de 10 % du montant pour chaque mois de retard."
+    }
+   ]
+  },
   {
    "id": "2026-12-27-autoconsommation-accise",
    "date": "2026-12-27",
