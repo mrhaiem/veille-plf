@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "LF 2027 : décision du Conseil constitutionnel attendue d'ici la fin décembre, promulgation suspendue",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 28 décembre. Les dates avancées vont jusqu'au 31 décembre, sans confirmation officielle, et la loi ne peut être promulguée avant.",
+  "titre": "LF 2027 : décision du Conseil constitutionnel toujours attendue à deux jours de la fin de l'année",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 29 décembre. La presse évoque le 31 décembre au plus tard, sans confirmation officielle, et la loi ne peut être promulguée avant.",
   "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59), avoirs en déshérence (art. 79) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-28T06:35:05Z",
+  "majLe": "2026-12-29T06:34:08Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -103,6 +103,101 @@ window.VEILLE = {
   ]
  },
  "amendements": [
+  {
+   "id": "senat-2063-chambres-hotes",
+   "num": "Sénat n° 2063",
+   "titre": "Chambres d'hôtes : retour au micro-BIC à 71 % d'abattement, jusqu'à 203 100 € de recettes",
+   "objet": "Adopté par le Sénat le 24 novembre et conservé ensuite, l'article 27 retire les chambres d'hôtes (code du tourisme, art. L. 324-3 à L. 324-5) de la catégorie des locations meublées du régime micro-BIC. Selon le rapport de nouvelle lecture, elles retrouvent un abattement de 71 % et un plafond de recettes de 203 100 €, contre 50 % et 83 600 € aujourd'hui.",
+   "pratique": "L'article ne fixe pas de date propre : la règle générale de l'article 105 conduirait à l'appliquer dès les revenus de 2026, sous réserve du Conseil constitutionnel. L'arbitrage entre micro et réel est à refaire ; les meublés de tourisme ne sont pas concernés.",
+   "statut": "adopte",
+   "articlePLF": "après art. 7 (art. 27 du texte définitif)",
+   "cgi": "CGI, art. 50-0",
+   "auteurs": "M. Rietmann",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 27 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2063.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-29T06:34:08Z"
+  },
+  {
+   "id": "senat-2260-surelevation",
+   "num": "Sénat n° 2260 rect.",
+   "titre": "Droit de surélévation : l'exonération de plus-value des particuliers prolongée jusqu'à fin 2029",
+   "objet": "L'article 28 reporte du 31 décembre 2026 au 31 décembre 2029 la fin de l'exonération de la plus-value réalisée par les particuliers qui cèdent un droit de surélévation (CGI, art. 150 U, II, 9°). Il vise les cessions réalisées à compter du 1er janvier 2027. Un amendement de même objet (n° I-2275) avait été adopté à l'Assemblée le 16 octobre, avant le rejet du texte.",
+   "pratique": "Intéresse les promoteurs et foncières qui achètent ces droits : l'exonération du vendeur dépend de la réalisation de logements par l'acquéreur dans les quatre ans. Prévoir dans l'acte les engagements et la charge d'un éventuel manquement.",
+   "statut": "adopte",
+   "articlePLF": "après art. 7 (art. 28 du texte définitif)",
+   "cgi": "CGI, art. 150 U, II, 9°",
+   "auteurs": "Mme Gasto Oustric",
+   "groupe": "",
+   "gouv": "",
+   "theme": "plusvalues",
+   "etape": "Texte définitif, art. 28 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2260.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-29T06:34:08Z"
+  },
+  {
+   "id": "senat-496-provision-elevage",
+   "num": "Sénat n° 496 rect., 2682, 2763 rect., 2824 rect. bis",
+   "titre": "Provision des éleveurs (73 A) : le plafond doublé, de 15 000 à 30 000 €",
+   "objet": "L'article 50 porte de 15 000 à 30 000 € le plafond de la provision que les éleveurs peuvent constituer lorsque la valeur de leurs stocks de vaches laitières et allaitantes augmente. Issu de quatre amendements adoptés au Sénat le 26 novembre, il a été conservé tel quel dans le texte définitif.",
+   "pratique": "Faute de date propre, la mesure s'appliquerait en principe aux exercices clos à compter du 31 décembre 2026 (art. 105). À simuler avec la déduction pour épargne de précaution avant l'arrêté des comptes, sous réserve du Conseil constitutionnel.",
+   "statut": "adopte",
+   "articlePLF": "après art. 13 (art. 50 du texte définitif)",
+   "cgi": "CGI, art. 73 A",
+   "auteurs": "M. Menonville, Mme Espagnac, Mme Pauline Martin, M. Duplomb",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 50 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-496.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-29T06:34:08Z"
+  },
+  {
+   "id": "senat-185-cuma-micro-ba",
+   "num": "Sénat n° 185 rect. bis, 1019 rect. bis, 1808 rect. ter, 1918 rect. bis",
+   "titre": "Crédit d'impôt mécanisation collective : les exploitants au micro-BA y auraient droit",
+   "objet": "L'article 49 ouvre le crédit d'impôt de l'article 244 quater K, créé par la loi de finances pour 2026 au titre des dépenses de mécanisation réalisées avec une coopérative d'utilisation de matériel agricole, aux exploitants relevant du régime micro-BA (art. 64 bis). Il était jusqu'ici réservé aux exploitants imposés au réel.",
+   "pratique": "Seules comptent les dépenses engagées à compter du 1er janvier 2027 : le rattachement des factures de fin 2026 est à surveiller. Le choix entre micro et réel ne dépendrait plus de l'accès à cet avantage.",
+   "statut": "adopte",
+   "articlePLF": "après art. 13 (art. 49 du texte définitif)",
+   "cgi": "CGI, art. 244 quater K et 64 bis",
+   "auteurs": "M. Canévet, M. Masset, M. Redon-Sarrazy, M. Uzenat",
+   "groupe": "",
+   "gouv": "",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 49 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-185.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-29T06:34:08Z"
+  },
+  {
+   "id": "nl-1861-aeroports-t2s",
+   "num": "AN NL n° 1861, 1851",
+   "titre": "Transport aérien : le plafond du tarif de sûreté passe à 22 € dans les petits aéroports",
+   "objet": "L'article 77 crée, pour les aéroports de 5 001 à 700 000 passagers, une classe « 3 bis » dont le tarif de sûreté et de sécurité peut atteindre 22 €, contre 20 € aujourd'hui ; le plafond de la première classe passe de 11,8 à 12,8 €. L'Assemblée en première lecture, puis le Sénat, avaient voté le maintien à 20 € : le Gouvernement a rétabli 22 € en nouvelle lecture. Le tarif de solidarité devient nul pour les résidents d'outre-mer sur les services de la première catégorie.",
+   "pratique": "Compagnies et exploitants d'aéroports devraient vérifier les clauses de répercussion des taxes et leurs outils de billetterie. Le tarif nul des résidents suppose que le passager justifie de sa résidence selon des modalités fixées par décret.",
+   "statut": "adopte",
+   "articlePLF": "art. 21 (art. 77 du texte définitif)",
+   "cgi": "CIBS, art. L. 422-23, L. 422-25-1 et L. 422-25-2",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 77 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1861",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-29T06:34:08Z"
+  },
   {
    "id": "nl-1853-dons-argent",
    "num": "AN NL n° 1853",
@@ -2842,6 +2937,53 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-29",
+   "titre": "Toujours pas de décision ; chambres d'hôtes, surélévation, éleveurs et aéroports : cinq mesures du texte définitif ajoutées",
+   "intro": "Au matin du 29 décembre, nos recherches n'ont fait apparaître aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC) ; son site n'a pas pu être consulté directement.",
+   "items": [
+    {
+     "phrase": "Chambres d'hôtes : elles retrouveraient au micro-BIC un abattement de 71 % jusqu'à 203 100 € de recettes, probablement dès les revenus de 2026, ce qui impose de refaire l'arbitrage avec le réel.",
+     "num": "Sénat n° 2063",
+     "cle": "chambres d'hôtes"
+    },
+    {
+     "phrase": "Indemnités de rupture : une proposition de loi déposée au Sénat maintiendrait l'ancien régime pour les ruptures d'avant 2027, mais elle n'a pas de date d'examen et ne sécurise aucun dossier.",
+     "num": "",
+     "cle": "80 duodecies"
+    },
+    {
+     "phrase": "Surélévation : l'exonération de plus-value des particuliers est prolongée jusqu'à fin 2029, un argument de négociation pour les opérateurs qui achètent ces droits afin d'y construire des logements.",
+     "num": "Sénat n° 2260 rect.",
+     "cle": "surélévation"
+    },
+    {
+     "phrase": "Éleveurs : la provision pour hausse de valeur du cheptel bovin serait plafonnée à 30 000 € au lieu de 15 000, en principe dès les exercices clos au 31 décembre 2026.",
+     "num": "Sénat n° 496 rect.",
+     "cle": "73 A"
+    },
+    {
+     "phrase": "Mécanisation collective : le crédit d'impôt s'ouvrirait aux exploitants au micro-BA, pour les seules dépenses engagées à compter du 1er janvier 2027.",
+     "num": "Sénat n° 185 rect. bis",
+     "cle": "244 quater K"
+    },
+    {
+     "phrase": "Transport aérien : le plafond du tarif de sûreté passe à 22 € dans les aéroports de 5 001 à 700 000 passagers, malgré les votes contraires des deux assemblées.",
+     "num": "AN NL n° 1861",
+     "cle": "L. 422-23"
+    },
+    {
+     "phrase": "Calendrier : aucune date officielle de décision ; la presse évoque le 31 décembre au plus tard, le délai d'un mois menant au 21 janvier 2027.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Base Assemblée : aucun changement de sort depuis hier ; cinq numéros de la sélection (I-784, I-2305, I-2592, I-4006 et I-4007) n'y figurent pas, et leur statut n'a donc pas pu y être recontrôlé.",
+     "num": "",
+     "cle": "texte rejeté le 4 nov."
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "titre": "Toujours pas de décision ; dons d'argent, carburants et pourboires : huit mesures du texte définitif ajoutées",
    "intro": "Au matin du 28 décembre, nos recherches n'ont fait apparaître aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC) ; son site n'a pas pu être consulté directement.",
@@ -3818,56 +3960,115 @@ window.VEILLE = {
      "cle": "QPFC"
     }
    ]
-  },
-  {
-   "date": "2026-11-29",
-   "titre": "Sénat, fin de la 1re partie : fraude durcie, rescrit maintenu, carrières et navires verts",
-   "intro": "Le Sénat a achevé dans la nuit du 28 au 29 novembre l'examen des articles de la 1re partie (articles 27 à 54) ; la 2e partie s'ouvre le 30 novembre.",
-   "items": [
-    {
-     "phrase": "Fraude : le Sénat permet des visites et saisies L. 16 B chez les personnes présumées fournir des instruments de fraude à des tiers, sans client identifié.",
-     "num": "Sénat n° 1575",
-     "cle": "L. 16 B"
-    },
-    {
-     "phrase": "Article 30 : l'amende pour refus de communication dans le contrôle L. 80 R (banques, crypto-actifs, plateformes) passe de 10 000 € à 50 000 € par demande.",
-     "num": "Sénat n° 829 rect., 2545",
-     "cle": "L. 80 R"
-    },
-    {
-     "phrase": "Rescrit : l'amendement de suppression de l'article 29 a été rejeté, l'expérimentation « silence vaut accord » pour les entreprises partenaires reste dans le texte.",
-     "num": "Sénat n° 204",
-     "cle": "rescrit"
-    },
-    {
-     "phrase": "Carrières : la taxe foncière est recadrée après la jurisprudence de 2025, avec une minoration réglementaire de la surface inexploitable.",
-     "num": "Sénat n° 1915 rect. bis, 3161 rect.",
-     "cle": "carrières"
-    },
-    {
-     "phrase": "Suramortissement « navires verts » (39 decies C) prorogé jusqu'au 31 décembre 2030.",
-     "num": "Sénat n° 2235 rect. bis",
-     "cle": "39 decies C"
-    },
-    {
-     "phrase": "Valeurs locatives : le Sénat vote une réévaluation à chaque mutation, mais rejette les allègements de CFE et de foncier des établissements industriels.",
-     "num": "Sénat n° 532 rect., 900 rect.",
-     "cle": "valeur locative"
-    },
-    {
-     "phrase": "Prix de transfert : rejet de l'amendement rendant la documentation opposable avec une amende plafonnée à 5 % des transactions.",
-     "num": "Sénat n° 2529",
-     "cle": "prix de transfert"
-    },
-    {
-     "phrase": "Vérification : les statuts des 73 fiches de la sélection sont conformes aux bases officielles de l'Assemblée et du Sénat, aucune correction n'a été nécessaire.",
-     "num": "",
-     "cle": "Sénat"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-29-chambres-hotes-71",
+   "date": "2026-12-29",
+   "titre": "Chambres d'hôtes : l'abattement de 71 % revient, peut-être dès les recettes de 2026",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b3615-v1_rapport-fond.pdf",
+   "sourceTitre": "Assemblée nationale — rapport de nouvelle lecture n° 3615 (art. 7 duodecies)",
+   "theme": "autre",
+   "resume": "<p>Le texte définitif sort les <b>chambres d'hôtes<\/b> de la catégorie des locations meublées pour l'application du micro-BIC (<span class=\"ref\">art. 27<\/span>, ex-article 7 duodecies). D'après le rapport de nouvelle lecture, elles retrouvent un abattement de <b>71 %<\/b> et un plafond de recettes de <b>203 100 €<\/b>.<\/p><p>La doctrine administrative retient pour 2026 un seuil de <b>83 600 €<\/b> et un abattement de <b>50 %<\/b>, après la loi du 19 novembre 2024 sur les meublés de tourisme. L'amendement sénatorial à l'origine de la mesure entendait distinguer cette activité, encadrée par le code du tourisme, des autres hébergements.<\/p><p>Aucune date n'est fixée dans l'article. La règle générale de l'<span class=\"ref\">article 105<\/span> conduirait à viser les <b>revenus de 2026<\/b>, lecture que partage au moins un site spécialisé. À l'Assemblée, un vote d'octobre étendait le retour à 71 % aux gîtes et aux meublés classés ; il est tombé avec le rejet du texte le 4 novembre.<\/p><p>La mesure attend, comme les autres, la décision du Conseil constitutionnel et la publication de la loi.<\/p>",
+   "refs": [
+    "CGI, art. 50-0",
+    "Code du tourisme, art. L. 324-3 à L. 324-5",
+    "Texte définitif, art. 27 et 105"
+   ],
+   "retenir": "Avant la déclaration des revenus de 2026, comparer micro-BIC à 71 % et régime réel pour les exploitants de chambres d'hôtes, après avoir vérifié la publication de la loi et la qualification exacte de l'activité.",
+   "amdts": [
+    "chambres d'hôtes",
+    "50-0"
+   ],
+   "cards": [
+    {
+     "q": "Que change la mesure sur un exemple simple ?",
+     "a": "<p>Pour 60 000 € de recettes, l'abattement de 50 % laisse 30 000 € imposables. À 71 %, la base tomberait à 17 400 €. L'écart de 12 600 € peut suffire à rendre le micro-BIC plus favorable que le réel, sauf si l'exploitant supporte des charges et des amortissements importants. Le calcul reste à faire dossier par dossier.<\/p>"
+    },
+    {
+     "q": "Un gîte ou un meublé de tourisme classé en profite-t-il ?",
+     "a": "<p>Non. L'article 27 ne vise que les hébergements des articles L. 324-3 à L. 324-5 du code du tourisme, c'est-à-dire les chambres d'hôtes. Les meublés de tourisme gardent leurs propres seuils et abattements. Une activité mixte impose donc de ventiler les recettes et de documenter la nature de chaque hébergement.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel plafond de recettes le rapport de nouvelle lecture mentionne-t-il pour les chambres d'hôtes ?",
+     "o": [
+      "15 000 €",
+      "83 600 €",
+      "188 700 €",
+      "203 100 €"
+     ],
+     "c": 3,
+     "e": "Le rapport n° 3615 indique 203 100 €, avec un abattement de 71 %."
+    },
+    {
+     "q": "Pourquoi la mesure pourrait-elle viser les revenus de 2026 ?",
+     "o": [
+      "Un décret le prévoit expressément pour tout le secteur",
+      "L'article 105 fixe une règle générale d'entrée en vigueur",
+      "Le Conseil constitutionnel l'a déjà jugé dans sa décision",
+      "La loi du 19 novembre 2024 est abrogée rétroactivement"
+     ],
+     "c": 1,
+     "e": "L'article 27 n'a pas de date propre : la règle par défaut de l'article 105 s'appliquerait."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-ppl-289-ruptures",
+   "date": "2026-12-29",
+   "titre": "Indemnités de rupture : une proposition de loi sénatoriale pour protéger les départs d'avant 2027",
+   "source": "https://www.senat.fr/leg/ppl26-289.html",
+   "sourceTitre": "Sénat — proposition de loi n° 289 (2026-2027)",
+   "theme": "salaries",
+   "resume": "<p>Le jour de l'adoption définitive du budget, le 18 décembre, la sénatrice Marie-Claire Carrère-Gée a déposé la <b>proposition de loi n° 289<\/b>. Elle porte sur l'application dans le temps du régime fiscal des indemnités de rupture du contrat de travail et de cessation de fonctions (<span class=\"ref\">CGI, art. 80 duodecies<\/span>).<\/p><p>Le texte maintiendrait les <b>anciennes règles d'exonération<\/b> pour toute rupture ou cessation intervenue <b>avant le 1er janvier 2027<\/b>, quelle que soit la date de versement. Il répond à l'<span class=\"ref\">article 2<\/span> de la loi de finances, qui ramène l'exonération à un plafond annuel de la sécurité sociale, soit <b>48 060 €<\/b> en 2026, dès les sommes perçues cette année-là.<\/p><p>Renvoyée à la commission des finances, la proposition n'a <b>pas de date d'examen garantie<\/b>. Dans l'immédiat, la réponse viendra plutôt du Conseil constitutionnel, saisi de ce même article par le Premier ministre et par des parlementaires. Le groupe socialiste demande notamment une réserve écartant les ruptures définitivement actées avant l'entrée en vigueur de la loi.<\/p><p>Nous avons travaillé à partir d'extraits des sources, sans accès direct au site du Sénat.<\/p>",
+   "refs": [
+    "CGI, art. 80 duodecies",
+    "PPL Sénat n° 289 (2026-2027)",
+    "Texte définitif, art. 2"
+   ],
+   "retenir": "Ne pas fonder un accord de départ sur cette proposition de loi : elle n'est ni examinée ni votée, et la décision du Conseil constitutionnel reste la première échéance pour les indemnités perçues en 2026.",
+   "amdts": [
+    "80 duodecies",
+    "indemnités de rupture"
+   ],
+   "cards": [
+    {
+     "q": "En quoi le critère de la proposition diffère-t-il de celui de l'article 2 ?",
+     "a": "<p>L'article 2 s'attache aux sommes perçues, dès 2026. La proposition retiendrait la date de la rupture ou de la cessation des fonctions. Un départ intervenu en 2026 et indemnisé en 2027 resterait ainsi sous l'ancien régime, alors que le texte adopté lui appliquerait le nouveau plafond.<\/p>"
+    },
+    {
+     "q": "Que faire pour les dossiers de 2026 en attendant ?",
+     "a": "<p>Conserver les pièces établissant la date de la rupture, la nature de l'indemnité et sa date de versement. Informer le client que deux calculs restent possibles. Si l'article 2 est validé sans réserve, la proposition de loi serait l'une des rares voies de correction, sans certitude sur son calendrier ni sur son issue.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel critère la proposition de loi n° 289 retient-elle ?",
+     "o": [
+      "La date de la rupture ou de la cessation",
+      "La date du versement effectif de l'indemnité au bénéficiaire",
+      "La date de signature du contrat de travail",
+      "La date de la déclaration de revenus du salarié"
+     ],
+     "c": 0,
+     "e": "Les ruptures intervenues avant le 1er janvier 2027 garderaient l'ancien régime, quelle que soit la date de versement."
+    },
+    {
+     "q": "Où en est ce texte ?",
+     "o": [
+      "Il a été adopté par le Sénat le 18 décembre 2026",
+      "Il est annexé à la loi de finances définitive",
+      "Il est renvoyé en commission, sans date",
+      "Il a été rejeté par la commission des finances"
+     ],
+     "c": 2,
+     "e": "Déposé le 18 décembre, il a été renvoyé à la commission des finances ; aucune date d'examen n'est garantie."
+    }
+   ]
+  },
   {
    "id": "2026-12-28-rupture-deux-calendriers",
    "date": "2026-12-28",
