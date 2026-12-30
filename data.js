@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "LF 2027 : décision du Conseil constitutionnel toujours attendue à deux jours de la fin de l'année",
-  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 est contestée par six saisines enregistrées le 21 décembre, puis par celle du groupe RN le 23 ; nous n'avions trouvé aucune décision au matin du 29 décembre. La presse évoque le 31 décembre au plus tard, sans confirmation officielle, et la loi ne peut être promulguée avant.",
+  "titre": "LF 2027 : le Conseil constitutionnel doit se prononcer ce mercredi 30 décembre, selon la presse",
+  "texte": "Définitivement adoptée le 18 décembre, la loi de finances pour 2027 fait l'objet de sept recours ; plusieurs médias annoncent la décision du Conseil constitutionnel pour aujourd'hui, mais nous n'en avions trouvé aucune au petit matin du 30 décembre. La loi ne peut être promulguée et publiée au JO qu'après cette décision.",
   "alerte": "Texte non promulgué : indemnités de rupture, y compris celles des dirigeants révoqués (art. 2), LMNP (art. 17), TVA de la télévision (art. 59), avoirs en déshérence (art. 79) et contrats solaires S06-S10 (art. 165) sont contestés ; les autres mesures attendent aussi la décision et la publication au JO.",
-  "majLe": "2026-12-29T06:34:08Z",
+  "majLe": "2026-12-30T06:33:44Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -96,13 +96,108 @@ window.VEILLE = {
     "etat": "fait"
    },
    {
-    "date": "Fin déc. – janv.",
-    "label": "Décision du Conseil constitutionnel (d'ici le 31 déc. selon les sources, non confirmé), puis promulgation et JO",
+    "date": "30 déc.",
+    "label": "Décision du Conseil constitutionnel annoncée par la presse pour le 30 décembre, puis promulgation et JO",
     "etat": "encours"
    }
   ]
  },
  "amendements": [
+  {
+   "id": "nl-1822-jeanbrun",
+   "num": "AN NL n° 1822",
+   "titre": "Investissement locatif « Jeanbrun » : plafond d'amortissement relevé, location à la famille et plus-value allégée dans le neuf",
+   "objet": "L'article 23 relève de 8 000 à 10 000 € le plafond annuel d'amortissement prévu par l'article 31 du CGI ; selon l'exposé des motifs, la hausse est de 2 000 € pour chaque type de location. L'interdiction de louer à un parent ou allié est levée : seuls restent exclus les membres du foyer fiscal. Pour les logements acquis neufs, les amortissements déduits ne seraient plus réintégrés dans la plus-value de cession.",
+   "pratique": "L'avantage à la revente ne vaut que pour le volet neuf et pour les cessions postérieures à la publication de la loi. À intégrer dans la comparaison avec la location meublée (LMNP), dont la réforme est contestée devant le Conseil constitutionnel.",
+   "statut": "adopte",
+   "articlePLF": "art. 7 octies (art. 23 du texte définitif)",
+   "cgi": "CGI, art. 31, I, 1°, i et j ; art. 150 VB, III",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 23 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1822",
+   "sourceTitre": "Assemblée nationale — amendement (nouvelle lecture, texte n° 3609)",
+   "ajoute": "2026-12-30T06:33:44Z"
+  },
+  {
+   "id": "senat-3126-loyers-jeanbrun",
+   "num": "Sénat n° 3126",
+   "titre": "Investissement locatif « Jeanbrun » : plafonds de loyer intermédiaire majorés de 10 %",
+   "objet": "L'article 24 majore de 10 % les plafonds de loyer intermédiaire du dispositif « Relance logement », dans le neuf comme dans l'ancien. Il s'applique aux baux conclus à compter du lendemain de la promulgation de la loi. L'Assemblée a conservé cet article tel que le Sénat l'avait voté.",
+   "pratique": "La date du bail est décisive : un bail signé avant la promulgation resterait soumis aux anciens plafonds. Attendre la publication pour signer peut donc avoir un intérêt, sous réserve de la décision du Conseil constitutionnel.",
+   "statut": "adopte",
+   "articlePLF": "art. 7 nonies (art. 24 du texte définitif)",
+   "cgi": "CGI, art. 31, I, 1°, i et j ; art. 199 novovicies",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 24 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-3126.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-30T06:33:44Z"
+  },
+  {
+   "id": "senat-2276-denormandie",
+   "num": "Sénat n° 2276 rect.",
+   "titre": "Rénovation dans l'ancien : la réduction d'impôt « Denormandie » prolongée jusqu'à fin 2028",
+   "objet": "L'article 32 reporte du 31 décembre 2027 au 31 décembre 2028 la fin de la réduction d'impôt accordée aux particuliers qui achètent un logement ancien, le rénovent et le louent (CGI, art. 199 novovicies). Le Sénat l'a votée le 25 novembre et l'Assemblée l'a conservée sans changement.",
+   "pratique": "Donne un an de visibilité supplémentaire aux opérateurs et marchands de biens qui commercialisent des programmes de rénovation en centre-ville. Les autres conditions du dispositif ne sont pas modifiées par cet article.",
+   "statut": "adopte",
+   "articlePLF": "art. 8 ter (art. 32 du texte définitif)",
+   "cgi": "CGI, art. 199 novovicies, I, B, 5°",
+   "auteurs": "Mme Primas",
+   "groupe": "",
+   "gouv": "",
+   "theme": "invest",
+   "etape": "Texte définitif, art. 32 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2276.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-30T06:33:44Z"
+  },
+  {
+   "id": "senat-2870-poids-lourds-zero-emission",
+   "num": "Sénat n° 2870 rect. bis ; AN NL n° 1811",
+   "titre": "Taxe poids lourds : exonération possible pour les véhicules à émission nulle, jusqu'au 30 juin 2031",
+   "objet": "L'article 82 permet à l'autorité qui institue la taxe sur l'utilisation de certaines routes par les poids lourds d'exonérer du tarif d'infrastructure tout véhicule à émission nulle. À l'initiative du Gouvernement, la faculté disparaît le 1er juillet 2031, date à laquelle un taux de 25 % remplace le taux de 0 % dans le barème. L'exposé du Sénat vise les projets de la Collectivité européenne d'Alsace et de la région Grand Est.",
+   "pratique": "L'exonération n'est pas automatique : elle dépend d'une décision de la collectivité. Les transporteurs devraient vérifier les délibérations locales avant de l'intégrer au plan de financement d'une flotte électrique ou à hydrogène.",
+   "statut": "adopte",
+   "articlePLF": "art. 25 ter (art. 82 du texte définitif)",
+   "cgi": "CIBS, art. L. 421-220 et L. 421-221-1 (nouveau)",
+   "auteurs": "Mme Richardot ; Gouvernement",
+   "groupe": "",
+   "gouv": "auteur (n° 1811)",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 82 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2870.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-30T06:33:44Z"
+  },
+  {
+   "id": "senat-891-archeologie",
+   "num": "Sénat n° 891 rect. ter, 2349 rect. ter",
+   "titre": "Archéologie préventive : les exonérations de redevance étendues aux diagnostics demandés par anticipation",
+   "objet": "L'article 41 applique aux demandes de diagnostic anticipé les exonérations de redevance d'archéologie préventive déjà prévues pour les demandes d'autorisation classiques. Selon l'exposé des motifs, l'aménageur qui anticipait son diagnostic perdait jusqu'ici ces exonérations. Le texte vise les demandes déposées à compter du 1er janvier 2027. Un amendement de même objet (n° I-1197) avait été adopté à l'Assemblée le 2 novembre, avant le rejet du texte.",
+   "pratique": "Pour un projet qui entre dans un cas d'exonération, une demande déposée en 2027 plutôt qu'à la fin de 2026 pourrait éviter la redevance. La mesure ne crée pas d'exonération générale au profit de tous les diagnostics anticipés.",
+   "statut": "adopte",
+   "articlePLF": "art. 12 nonies (art. 41 du texte définitif)",
+   "cgi": "Code du patrimoine, art. L. 524-2 à L. 524-4",
+   "auteurs": "M. Canévet ; M. Delcros",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 41 (18 déc.) ; Conseil constitutionnel saisi le 21 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-891.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2026-12-30T06:33:44Z"
+  },
   {
    "id": "senat-2063-chambres-hotes",
    "num": "Sénat n° 2063",
@@ -2937,6 +3032,53 @@ window.VEILLE = {
  ],
  "briefs": [
   {
+   "date": "2026-12-30",
+   "titre": "Décision du Conseil constitutionnel annoncée pour aujourd'hui ; investissement locatif, poids lourds et archéologie : cinq mesures ajoutées",
+   "intro": "Selon plusieurs médias, le Conseil constitutionnel se prononce ce mercredi 30 décembre sur les budgets de 2027 ; au petit matin, nous n'avions trouvé aucune décision, et son site n'a pas pu être consulté directement.",
+   "items": [
+    {
+     "phrase": "Calendrier : la décision est annoncée pour aujourd'hui après sept recours contre la loi de finances, ce qui invite à ne rien arrêter sur les mesures contestées avant de l'avoir lue.",
+     "num": "",
+     "cle": "Conseil constitutionnel"
+    },
+    {
+     "phrase": "Indemnités de rupture : leur imposition dès les sommes perçues en 2026 est le grief le plus commenté, et une censure partielle pourrait changer le traitement des départs de cette année.",
+     "num": "",
+     "cle": "80 duodecies"
+    },
+    {
+     "phrase": "Investissement « Jeanbrun » : le plafond d'amortissement passerait à 10 000 €, la location à un parent hors foyer fiscal serait permise et la revente d'un logement acquis neuf serait moins taxée.",
+     "num": "AN NL n° 1822",
+     "cle": "Jeanbrun"
+    },
+    {
+     "phrase": "Loyers « Jeanbrun » : les plafonds intermédiaires seraient majorés de 10 % pour les seuls baux conclus après la promulgation, d'où l'intérêt de surveiller la date de signature.",
+     "num": "Sénat n° 3126",
+     "cle": "plafonds de loyer"
+    },
+    {
+     "phrase": "Denormandie : la réduction d'impôt pour la rénovation de logements anciens loués serait prolongée d'un an, jusqu'au 31 décembre 2028.",
+     "num": "Sénat n° 2276 rect.",
+     "cle": "Denormandie"
+    },
+    {
+     "phrase": "Poids lourds : les collectivités pourraient exonérer les véhicules à émission nulle du tarif d'infrastructure jusqu'au 30 juin 2031, mais l'avantage dépend d'une décision locale.",
+     "num": "Sénat n° 2870 rect. bis ; AN NL n° 1811",
+     "cle": "L. 421-221-1"
+    },
+    {
+     "phrase": "Archéologie préventive : les exonérations de redevance vaudraient aussi pour les diagnostics demandés par anticipation à compter du 1er janvier 2027, ce qui peut justifier de décaler un dépôt.",
+     "num": "Sénat n° 891 rect. ter",
+     "cle": "archéologie"
+    },
+    {
+     "phrase": "Base Assemblée : aucun changement de sort depuis hier ; cinq numéros de la sélection (I-784, I-2305, I-2592, I-4006 et I-4007) n'y figurent toujours pas et n'ont pas pu être recontrôlés.",
+     "num": "",
+     "cle": "texte rejeté le 4 nov."
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "titre": "Toujours pas de décision ; chambres d'hôtes, surélévation, éleveurs et aéroports : cinq mesures du texte définitif ajoutées",
    "intro": "Au matin du 29 décembre, nos recherches n'ont fait apparaître aucune décision du Conseil constitutionnel sur la loi de finances pour 2027 (affaire n° 2026-919 DC) ; son site n'a pas pu être consulté directement.",
@@ -3923,46 +4065,117 @@ window.VEILLE = {
      "cle": "I-CF1737"
     }
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Sénat : la partie « recettes » adoptée (194 – 119), les dépenses s'ouvrent",
-   "intro": "Le Sénat a adopté le 29 novembre la première partie du PLF 2027 par 194 voix contre 119 ; l'examen de la seconde partie commence le 30 novembre, avant le vote sur l'ensemble du 9 décembre.",
-   "items": [
-    {
-     "phrase": "Vote clé : en adoptant la partie recettes, le Sénat évite le rejet définitif du texte, qui devient la base de la future CMP (surtaxe d'IS reconduite, pacte Papin, anti-fraude).",
-     "num": "",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Contentieux : la contribution pour l'aide juridique s'appliquerait aussi aux recours devant le juge administratif, montant modulé selon la juridiction.",
-     "num": "Sénat n° 41, 3123 rect. ter",
-     "cle": "1635 bis Q"
-    },
-    {
-     "phrase": "Accise sur les énergies : les contrôles douaniers resteraient régis par le code des douanes jusqu'à fin 2027 pendant le transfert vers la DGFiP.",
-     "num": "Sénat n° 92 rect., 2772 rect.",
-     "cle": "accise"
-    },
-    {
-     "phrase": "Zone France ruralités revitalisation (44 quindecies A) étendue à toutes les communes rurales des DROM.",
-     "num": "Sénat n° 1254",
-     "cle": "44 quindecies A"
-    },
-    {
-     "phrase": "Rejets : pas d'encadrement de la publication des sanctions pour fraude avant qu'elles soient définitives, ni de TVA solidaire des entrepôts, ni d'agrément « CumCum » des intermédiaires.",
-     "num": "Sénat n° 1746 rect., 1892, 1319",
-     "cle": "1746"
-    },
-    {
-     "phrase": "Vérification : les statuts des 80 fiches de la sélection sont conformes aux bases de l'Assemblée et du Sénat ; seule précision, une partie des rejets QPFC et CIR date du 25 et non du 26 novembre.",
-     "num": "Sénat n° 1242, 1244, 2442",
-     "cle": "QPFC"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2026-12-30-cc-mercredi",
+   "date": "2026-12-30",
+   "titre": "Conseil constitutionnel : la décision sur le budget 2027 est annoncée pour ce mercredi 30 décembre",
+   "source": "https://www.europe1.fr/politique/budget-2027-le-conseil-constitutionnel-se-prononce-mercredi-apres-onze-recours-1265683",
+   "sourceTitre": "Europe 1 (article repéré par ses extraits, page non consultée)",
+   "theme": "procedure",
+   "resume": "<p>Selon plusieurs médias, dont Europe 1, le Conseil constitutionnel doit se prononcer ce <b>mercredi 30 décembre<\/b> sur les deux budgets de 2027. Au moment de notre collecte, au petit matin, nous n'avions trouvé <b>aucune décision publiée<\/b>.<\/p><p>La presse compte <b>onze recours<\/b>, un nombre présenté comme sans précédent : sept contre la loi de finances (<span class=\"ref\">n° 2026-919 DC<\/span>) et quatre contre la loi de financement de la sécurité sociale. Les sept premiers correspondent aux six saisines du 21 décembre et à celle du groupe RN, le 23.<\/p><p>Le point le plus discuté reste l'imposition des <b>indemnités de rupture<\/b> perçues dès 2026 (<span class=\"ref\">art. 2<\/span>). La fin anticipée des contrats solaires S06 et S10 (<span class=\"ref\">art. 165<\/span>) est aussi très exposée. Les recours visent encore la location meublée, la TVA de la télévision et les avoirs en déshérence.<\/p><p>Le Conseil peut censurer un article sans faire tomber le reste. La loi pourrait alors être promulguée et publiée avant la fin de l'année, ce que la presse présente comme l'objectif.<\/p>",
+   "refs": [
+    "Constitution, art. 61 et 62",
+    "Affaire n° 2026-919 DC",
+    "Texte définitif, art. 2, 17, 59, 79 et 165"
+   ],
+   "retenir": "Suspendre jusqu'à la lecture de la décision les courriers définitifs sur les indemnités de rupture, la location meublée et les contrats solaires, puis vérifier au Journal officiel le texte réellement promulgué.",
+   "amdts": [
+    "Conseil constitutionnel",
+    "80 duodecies",
+    "S06"
+   ],
+   "cards": [
+    {
+     "q": "Que se passe-t-il si l'article 2 est censuré en partie ?",
+     "a": "<p>Tout dépend de la portée de la censure. Si elle se limite aux sommes perçues ou aux ruptures intervenues avant la loi, la réforme subsisterait pour l'avenir. Si elle atteint tout le dispositif, l'ancien régime continuerait de s'appliquer. Il faut donc lire le dispositif de la décision, et pas seulement le communiqué, avant de chiffrer un dossier.<\/p>"
+    },
+    {
+     "q": "Une mesure non contestée est-elle à l'abri ?",
+     "a": "<p>Pas totalement. Saisi d'une loi, le Conseil peut examiner d'office d'autres articles, notamment ceux qui n'ont pas leur place dans une loi de finances. Plusieurs mesures issues d'amendements restent donc à vérifier après la décision, même si aucun recours ne les cite. Seul le texte publié au Journal officiel fera foi.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Combien de recours visent la loi de finances pour 2027, selon la presse ?",
+     "o": [
+      "Quatre",
+      "Six",
+      "Sept",
+      "Onze"
+     ],
+     "c": 2,
+     "e": "Sept visent la loi de finances et quatre la loi de financement de la sécurité sociale, soit onze au total."
+    },
+    {
+     "q": "Quel est l'effet d'une censure limitée à un seul article ?",
+     "o": [
+      "Le reste de la loi peut être promulgué",
+      "La loi entière retourne devant l'Assemblée nationale",
+      "Le Gouvernement doit engager de nouveau l'article 49.3",
+      "La loi de finances de 2026 est reconduite pour un an"
+     ],
+     "c": 0,
+     "e": "Une censure partielle n'empêche pas, en principe, la promulgation des autres dispositions."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-jeanbrun-definitif",
+   "date": "2026-12-30",
+   "titre": "Investissement locatif « Jeanbrun » : ce que le texte définitif change à l'achat, au loyer et à la revente",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1822",
+   "sourceTitre": "Assemblée nationale — amendement n° 1822 du Gouvernement (nouvelle lecture)",
+   "theme": "invest",
+   "resume": "<p>Le dispositif d'amortissement créé par la loi de finances pour 2026 est retouché par trois articles du texte définitif.<\/p><p><b>Pendant la location.<\/b> Le plafond annuel d'amortissement passe de <b>8 000 à 10 000 €<\/b> (<span class=\"ref\">art. 23<\/span>), et la hausse de 2 000 € vaut pour chaque type de location selon l'exposé des motifs. Le bien pourrait être loué à un ascendant ou à un descendant, dès lors qu'il n'appartient pas au foyer fiscal du bailleur. Les plafonds de loyer intermédiaire sont majorés de <b>10 %<\/b> pour les baux conclus après la promulgation (<span class=\"ref\">art. 24<\/span>).<\/p><p><b>À l'achat.<\/b> Les logements neufs éligibles relèveraient du taux intermédiaire de TVA (<span class=\"ref\">art. 66<\/span>), et non du taux de 5,5 % voté par le Sénat.<\/p><p><b>À la revente.<\/b> Les amortissements déduits ne seraient plus réintégrés dans la plus-value pour les logements <b>acquis neufs<\/b>. La réintégration demeure dans l'ancien.<\/p><p>Les règles que le Sénat avait votées pour les SCPI et les travaux dans l'ancien n'ont pas été retenues : le Gouvernement renvoie ces sujets au projet de loi sur le logement. L'ensemble attend encore la décision du Conseil constitutionnel.<\/p>",
+   "refs": [
+    "CGI, art. 31, I, 1°, i et j",
+    "CGI, art. 150 VB, III",
+    "CIBS, art. L. 231-75-1",
+    "Texte définitif, art. 23, 24 et 66"
+   ],
+   "retenir": "Refaire les simulations d'investissement en séparant neuf et ancien, car seul le neuf échapperait à la réintégration des amortissements à la revente, et attendre la promulgation avant de fixer un loyer majoré.",
+   "amdts": [
+    "Jeanbrun",
+    "150 VB"
+   ],
+   "cards": [
+    {
+     "q": "Quel est l'effet concret à la revente d'un logement neuf ?",
+     "a": "<p>Prenons 10 000 € d'amortissement déduits chaque année pendant neuf ans, soit 90 000 €. Avec la règle de 2026, ce montant vient diminuer le prix d'acquisition et augmente d'autant la plus-value brute. Avec l'article 23, il n'aurait plus cet effet pour un logement acquis neuf, si la vente intervient après la publication de la loi.<\/p>"
+    },
+    {
+     "q": "Peut-on louer à son enfant étudiant ?",
+     "a": "<p>Seulement s'il n'est plus rattaché au foyer fiscal du bailleur. L'interdiction ne viserait plus que les membres de ce foyer. Les autres conditions demeurent, en particulier les plafonds de loyer et de ressources. Il est prudent de conserver le bail, les preuves de paiement et la déclaration de revenus distincte de l'enfant.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Pour quels logements la réintégration des amortissements serait-elle supprimée ?",
+     "o": [
+      "Les logements anciens rénovés",
+      "Tous les logements loués nus",
+      "Les meublés de tourisme classés",
+      "Les logements acquis neufs"
+     ],
+     "c": 3,
+     "e": "L'article 23 retire du III de l'article 150 VB la seule référence au i de l'article 31, qui correspond au volet neuf."
+    },
+    {
+     "q": "À quels baux s'applique la majoration de 10 % des plafonds de loyer ?",
+     "o": [
+      "Aux baux en cours au 1er janvier 2026",
+      "Aux baux conclus après la promulgation",
+      "Aux baux signés avec un parent du bailleur",
+      "Aux baux renouvelés avant la fin de l'année 2026"
+     ],
+     "c": 1,
+     "e": "L'article 24 vise les baux conclus à compter du lendemain de la promulgation de la loi."
+    }
+   ]
+  },
   {
    "id": "2026-12-29-chambres-hotes-71",
    "date": "2026-12-29",
