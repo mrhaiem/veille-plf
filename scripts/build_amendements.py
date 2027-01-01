@@ -24,6 +24,9 @@ def fetch(url, tries=3):
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600) as r:
                 data = r.read()
             print("  ->", len(data) // 1024, "Ko", flush=True)
+            # site en maintenance : l'AN renvoie une petite page à la place de l'archive
+            if url.endswith(".zip") and not zipfile.is_zipfile(io.BytesIO(data)):
+                raise ValueError("réponse reçue, mais ce n'est pas une archive zip (site en maintenance ?)")
             return data
         except Exception as e:
             print("  !!", e, flush=True)
@@ -37,6 +40,12 @@ def first(*urls):
         if d:
             return d
     return None
+
+
+def indisponible(quoi, out):
+    """Source AN indisponible : on garde le fichier déjà publié et on sort sans erreur (simple avertissement)."""
+    print(f"::warning::Open data de l'Assemblée indisponible ({quoi}) : {out} conservé tel quel", flush=True)
+    sys.exit(0)
 
 
 def S(v):
@@ -435,9 +444,10 @@ def main(out="amendements.json", mode=""):
     nl = mode == "--nl"
     data = first(*AMDT_URLS)
     if not data:
-        print("ERREUR : open data indisponible", flush=True)
-        sys.exit(1)
+        indisponible("amendements", out)
     grp = groups_map()
+    if not grp:   # sans cette liste, on publierait les amendements sans leur groupe politique
+        indisponible("groupes politiques", out)
     rows, sample = [], None
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         names = [n for n in z.namelist() if n.endswith(".json")]
