@@ -1,9 +1,9 @@
 window.VEILLE = {
  "meta": {
-  "titre": "LF 2027 : loi n° 2026-1330 du 30 décembre 2026, publiée au Journal officiel du 31 décembre",
-  "texte": "La loi de finances pour 2027 est publiée et entre en vigueur, après la censure de huit dispositions par le Conseil constitutionnel. Les mesures sans date propre s'appliquent au 1er janvier 2027, ou dès le 31 décembre 2026 pour les impôts liés à la fin de l'année ou à la clôture de l'exercice.",
-  "alerte": "Clôtures au 31 décembre 2026 : les mesures d'IS et d'IR sans date propre s'y appliquent déjà. Indemnités de rupture : plafond unique de 48 060 € dès les sommes perçues en 2026. Contrôler les numéros d'article sur Légifrance avant toute position écrite.",
-  "majLe": "2027-01-01T06:36:20Z",
+  "titre": "LF 2027 : loi n° 2026-1330 en vigueur ; place aux décrets et aux commentaires de l'administration",
+  "texte": "La loi de finances pour 2027, publiée au Journal officiel du 31 décembre, est en vigueur après la censure de huit dispositions. Les règles de TVA figurent depuis le 1er janvier dans le code des impositions sur les biens et services, et les premiers décrets paraissent.",
+  "alerte": "Clôtures au 31 décembre 2026 : les mesures d'IS et d'IR sans date propre s'y appliquent déjà. Indemnités de rupture : plafond unique de 48 060 € pour les sommes versées en 2026, 48 900 € en 2027. Contrôler les numéros d'article sur Légifrance avant toute position écrite.",
+  "majLe": "2027-01-02T06:35:04Z",
   "etapes": [
    {
     "date": "1er oct.",
@@ -107,12 +107,107 @@ window.VEILLE = {
    },
    {
     "date": "1er janv. 2027",
-    "label": "Entrée en vigueur ; décrets d'application et commentaires de l'administration attendus",
+    "label": "Entrée en vigueur ; TVA transférée dans le CIBS ; décrets d'application et commentaires de l'administration attendus",
     "etat": "encours"
    }
   ]
  },
  "amendements": [
+  {
+   "id": "art62-baux-droit-reel",
+   "num": "Art. 19 (texte du Gouvernement)",
+   "titre": "TVA : bail à construction et bail emphytéotique gardent leur option dans le nouveau code",
+   "objet": "L'article 62 crée l'article L. 231-35-1 du CIBS : les locations d'immeubles résultant d'un bail conférant un droit réel sont exonérées de TVA, mais le bailleur peut écarter cette exonération sur option, opération par opération. La recodification n'avait pas repris ce régime propre, ce qui aurait fermé l'option dans certains cas, notamment pour des terrains destinés au logement.",
+   "pratique": "Pour les baux à droit réel signés en 2027, viser le nouvel article et formaliser l'option. Ses modalités dépendent d'un arrêté que nous n'avons pas repéré : prévoir une clause de sauvegarde dans l'attente.",
+   "statut": "adopte",
+   "articlePLF": "art. 19 (art. 62 du texte définitif)",
+   "cgi": "CIBS, art. L. 231-35-1",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 62 (18 déc.) ; non censuré (Conseil constitutionnel, 30 déc.) ; loi n° 2026-1330, JO du 31 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413",
+   "ajoute": "2027-01-02T06:35:04Z"
+  },
+  {
+   "id": "senat-3085-vefa-exigibilite",
+   "num": "Sénat n° 3085",
+   "titre": "Ventes d'immeubles à construire : la TVA reste exigible au fil des encaissements",
+   "objet": "Le nouvel article L. 231-36-1 du CIBS prévoit que, pour une vente d'immeubles à construire (code civil, art. 1601-1), la TVA devient exigible à chaque perception d'une partie du prix. Le Gouvernement proposait cette dérogation à l'article 19 ; l'amendement de la rapporteure générale du Sénat précise que la livraison visée est celle réalisée dans le cadre d'une telle vente.",
+   "pratique": "Les promoteurs peuvent conserver un plan de trésorerie calé sur les appels de fonds encaissés. Mettre à jour les renvois au CGI dans les actes et vérifier le paramétrage des logiciels.",
+   "statut": "adopte",
+   "articlePLF": "art. 19 (art. 62 du texte définitif)",
+   "cgi": "CIBS, art. L. 231-36-1 et L. 214-2",
+   "auteurs": "Mme Lavarde (commission des finances)",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 62 (18 déc.) ; non censuré (Conseil constitutionnel, 30 déc.) ; loi n° 2026-1330, JO du 31 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-3085.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2027-01-02T06:35:04Z"
+  },
+  {
+   "id": "senat-439-dep-fourrage",
+   "num": "Sénat n° 163 rect. quater, 439 rect., 518 rect. bis, 607 rect. quinquies, 862 rect., 1620 rect. bis, 1953 rect. bis, 2282 rect., 2372 rect. bis, 2781, 2949 rect. bis",
+   "titre": "Épargne de précaution agricole : deux exercices de plus pour reconstituer le fourrage consommé",
+   "objet": "L'article 52 assouplit la déduction pour épargne de précaution. Lorsque la consommation du stock de fourrage fait passer l'épargne professionnelle sous le seuil légal, la réintégration peut intervenir l'année de la consommation ou l'un des deux exercices suivants. Elle est évitée si l'exploitant reconstitue le stock à due concurrence dans ce délai.",
+   "pratique": "Faute de date propre, la mesure s'applique en principe aux exercices clos à compter du 31 décembre 2026 (art. 105). Suivre les stocks consommés et reconstitués pour justifier le report lors d'un contrôle.",
+   "statut": "adopte",
+   "articlePLF": "après art. 13 (art. 52 du texte définitif)",
+   "cgi": "CGI, art. 73, II",
+   "auteurs": "MM. Cuypers, Menonville, Rhimini, Coste, Daubet, Duplomb, Lahellec, Mmes Bouquin, Delattre, Santoni ; Gouvernement",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 52 (18 déc.) ; non censuré (Conseil constitutionnel, 30 déc.) ; loi n° 2026-1330, JO du 31 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-439.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2027-01-02T06:35:04Z"
+  },
+  {
+   "id": "senat-1748-redevance-hydro",
+   "num": "Sénat n° 1747 rect. ter, 1748 rect. ter, 2629 rect., 2630 rect.",
+   "titre": "Hydroélectricité : les pertes deviennent reportables sur la nouvelle redevance, dont les seuils sont indexés",
+   "objet": "Deux articles retouchent la redevance due à l'État par les exploitants hydroélectriques (code de l'énergie, art. L. 543-1), issue de la réforme de juin 2026. L'article 70 indexe chaque année les seuils du barème sur l'inflation hors tabac. L'article 71 annule la redevance en cas de résultat net négatif et permet de reporter la perte, dans la limite de 80 % du résultat positif de chaque année suivante.",
+   "pratique": "Le report suit ses propres règles, distinctes de celles des déficits d'IS : tenir un suivi séparé dans la comptabilité dédiée. La première révision des seuils intervient au 1er janvier de l'année suivant l'entrée en vigueur.",
+   "statut": "adopte",
+   "articlePLF": "après art. 19 (art. 70 et 71 du texte définitif)",
+   "cgi": "Code de l'énergie, art. L. 543-1",
+   "auteurs": "Mme Artigalas, Mme Saint-Pé",
+   "groupe": "",
+   "gouv": "",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 70 et 71 (18 déc.) ; non censuré (Conseil constitutionnel, 30 déc.) ; loi n° 2026-1330, JO du 31 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1748.html",
+   "sourceTitre": "Sénat — amendement",
+   "ajoute": "2027-01-02T06:35:04Z"
+  },
+  {
+   "id": "art73-nucleaire-construction",
+   "num": "Art. 20 (texte du Gouvernement)",
+   "titre": "Installations nucléaires : les taxes courent dès la construction, avec effet au 1er janvier 2026",
+   "objet": "L'article 73 étend les taxes du CIBS sur les installations nucléaires aux installations « en construction », c'est-à-dire de la publication de l'autorisation de création à la veille de celle de la mise en service. Pour la période ouverte le 1er janvier 2026, les tarifs sont fixés par arrêté dans les limites de la loi.",
+   "pratique": "Ne concerne que les exploitants et porteurs de projets nucléaires. L'application à compter du 1er janvier 2026 invite à vérifier les montants déjà déclarés ou provisionnés au titre de 2026.",
+   "statut": "adopte",
+   "articlePLF": "art. 20 (art. 73 du texte définitif)",
+   "cgi": "CIBS, art. L. 322-41 à L. 322-60 et L. 433-8 à L. 433-25",
+   "auteurs": "Gouvernement",
+   "groupe": "",
+   "gouv": "auteur",
+   "theme": "autre",
+   "etape": "Texte définitif, art. 73 (18 déc.) ; non censuré (Conseil constitutionnel, 30 déc.) ; loi n° 2026-1330, JO du 31 déc.",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance",
+   "sourceTitre": "Assemblée nationale — texte adopté n° 413",
+   "ajoute": "2027-01-02T06:35:04Z"
+  },
   {
    "id": "nl-1822-jeanbrun",
    "num": "AN NL n° 1822",
@@ -820,7 +915,7 @@ window.VEILLE = {
    "id": "art2-dirigeants-revocation",
    "num": "Art. 2 (texte du Gouvernement)",
    "titre": "Révocation des dirigeants : exonération ramenée de trois plafonds de sécurité sociale à un seul",
-   "objet": "L'article 2 supprime les mots « trois fois » au 2 de l'article 80 duodecies du CGI : en cas de cessation forcée des fonctions d'un mandataire social, seule la fraction de l'indemnité supérieure à un plafond annuel de la sécurité sociale (48 060 € en 2026) est imposable, contre trois plafonds auparavant. L'article ne fixe pas de date propre à cette mesure.",
+   "objet": "L'article 2 supprime les mots « trois fois » au 2 de l'article 80 duodecies du CGI : en cas de cessation forcée des fonctions d'un mandataire social, seule la fraction de l'indemnité supérieure à un plafond annuel de la sécurité sociale (48 060 € pour un versement en 2026, 48 900 € en 2027) est imposable, contre trois plafonds auparavant. L'article ne fixe pas de date propre à cette mesure.",
    "pratique": "Exposition en principe dès les indemnités perçues en 2026 : l'article 2 n'est pas censuré, mais les motifs que nous avons pu lire visent les ruptures de contrat de travail. Recenser les révocations de l'année et prévoir une clause sur la charge fiscale dans les accords en cours.",
    "statut": "adopte",
    "articlePLF": "art. 2 (art. 2 du texte définitif)",
@@ -2664,7 +2759,7 @@ window.VEILLE = {
    "num": "I-1729, I-2894",
    "titre": "Facturation électronique : allègement pour les assujettis qui ne collectent pas de TVA",
    "objet": "À compter du 1er janvier 2027, les petits indépendants, artisans en franchise en base et bailleurs exonérés seraient dispensés de recevoir leurs factures par une plateforme agréée. Un amendement voisin (I-3426, LFI) proposait un moratoire plus large pour TPE, PME et agriculteurs.",
-   "pratique": "Intéresse surtout la clientèle de TPE et de professionnels en franchise : la réforme de la facturation électronique pourrait être assouplie pour eux. À suivre au Sénat ; l'adoption à l'Assemblée n'a plus d'effet juridique.",
+   "pratique": "L'adoption à l'Assemblée n'a plus d'effet, et nous ne retrouvons pas cette dispense dans le texte définitif. L'obligation de recevoir les factures par une plateforme agréée demeure donc pour ces clients, y compris en franchise de TVA.",
    "statut": "adopte",
    "articlePLF": "après art. 32",
    "cgi": "Code des impositions sur les biens et services (facturation électronique)",
@@ -2740,7 +2835,7 @@ window.VEILLE = {
    "num": "Sénat n° II-1604",
    "titre": "Aides publiques aux entreprises liées à un État non coopératif : le Sénat refuse la conditionnalité",
    "objet": "L'amendement interdisait que les crédits 2027 financent des subventions directes, avances remboursables ou prêts nouveaux au profit d'entreprises liées à des États et territoires non coopératifs au sens de la loi fiscale. Il a été rejeté en séance le 9 décembre.",
-   "pratique": "Pas de nouvelle condition d'implantation fiscale pour l'accès aux aides directes de l'État en 2027 dans le texte du Sénat ; le sujet de la conditionnalité des aides pourrait toutefois revenir dans la négociation finale.",
+   "pratique": "Le Sénat n'a pas créé de condition d'implantation fiscale pour l'accès aux aides directes de l'État en 2027. Les conditions propres à chaque aide restent à vérifier.",
    "statut": "rejete",
    "articlePLF": "après art. 70",
    "cgi": "CGI, art. 238-0 A",
@@ -3041,6 +3136,53 @@ window.VEILLE = {
   }
  ],
  "briefs": [
+  {
+   "date": "2027-01-02",
+   "titre": "La TVA change de code ; plafond de 48 900 € pour les indemnités de rupture versées en 2027",
+   "intro": "La navette est close et la loi n° 2026-1330 est en vigueur ; ce point porte sur les textes d'application et sur cinq mesures du texte définitif absentes jusqu'ici de la sélection.",
+   "items": [
+    {
+     "phrase": "Correction, indemnités de rupture : le plafond est celui de la date du versement, soit 48 060 € pour 2026 mais 48 900 € pour toute somme versée en 2027.",
+     "num": "",
+     "cle": "80 duodecies"
+    },
+    {
+     "phrase": "TVA : les règles figurent depuis hier dans le code des impositions sur les biens et services, et les anciennes références au CGI resteraient admises sur les factures jusqu'au 30 juin 2028.",
+     "num": "",
+     "cle": "CIBS"
+    },
+    {
+     "phrase": "Bail à construction et bail emphytéotique : l'option pour la TVA, oubliée par la recodification, est rétablie, mais ses modalités dépendent d'un arrêté à surveiller.",
+     "num": "",
+     "cle": "droit réel"
+    },
+    {
+     "phrase": "Promotion immobilière : dans les ventes d'immeubles à construire, la TVA reste due à chaque encaissement, ce qui préserve la trésorerie des promoteurs.",
+     "num": "Sénat n° 3085",
+     "cle": "immeubles à construire"
+    },
+    {
+     "phrase": "Facturation électronique : aucun texte ne prolonge en 2027 la promesse de non-sanction, et la dispense votée à l'Assemblée (I-1729) ne figure pas dans la loi.",
+     "num": "I-1729",
+     "cle": "Facturation électronique"
+    },
+    {
+     "phrase": "Paie : le décret n° 2026-1364 fixe les paramètres 2027 de la réduction générale, mais les extraits lus ne disent rien de l'épargne salariale.",
+     "num": "",
+     "cle": "décret"
+    },
+    {
+     "phrase": "Hydroélectricité et élevage : les pertes s'imputent désormais sur la redevance des exploitants, et le fourrage consommé peut être reconstitué sur deux exercices sans réintégration.",
+     "num": "Sénat n° 1748 rect. ter ; Sénat n° 439 rect.",
+     "cle": "L. 543-1"
+    },
+    {
+     "phrase": "Base Assemblée : elle est figée au 30 décembre, aucun sort n'a changé, et cinq numéros (I-784, I-2305, I-2592, I-4006 et I-4007) restent introuvables.",
+     "num": "",
+     "cle": "texte rejeté le 4 nov."
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "titre": "La loi de finances pour 2027 est publiée : loi n° 2026-1330, Journal officiel du 31 décembre",
@@ -4073,41 +4215,219 @@ window.VEILLE = {
      "cle": "I-CF1737"
     }
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Le Conseil des ministres arme le 49.3, sans en fixer la date",
-   "intro": "Le Sénat poursuit l'examen des crédits jusqu'au vote du 9 décembre ; l'exécutif s'est donné juridiquement la possibilité d'un 49.3 sur les deux budgets.",
-   "items": [
-    {
-     "phrase": "Navette : le Conseil des ministres du 2 décembre a délibéré sur un éventuel 49.3 pour les budgets de l'État et de la Sécurité sociale, sans choix définitif ni date, de sorte que le contenu fiscal final reste ouvert.",
-     "num": "",
-     "cle": "surtaxe"
-    },
-    {
-     "phrase": "Conjoncture : Sébastien Lecornu admet une croissance 2027 inférieure à 1 % tout en visant 5 % de déficit, ce qui accroît la pression sur les allègements entreprises votés au Sénat (pacte Papin, aménagements de la surtaxe d'IS).",
-     "num": "",
-     "cle": "Papin"
-    },
-    {
-     "phrase": "Censure : faute de majorité absolue, un 49.3 suppose l'abstention du RN ou des socialistes ; le RN fait de la désindexation des retraites une ligne rouge, et la gauche réclame plus de justice fiscale.",
-     "num": "",
-     "cle": "holding"
-    },
-    {
-     "phrase": "Sénat, 2 déc. : les 19 amendements adoptés portent sur des crédits et les APL étudiantes ; aucune mesure de fiscalité des affaires n'a été votée, les articles non rattachés viendront en fin d'examen.",
-     "num": "",
-     "cle": "CIR"
-    },
-    {
-     "phrase": "Vérification : les statuts de la sélection restent conformes aux bases de l'Assemblée et du Sénat ; aucun nouvel amendement adopté en fiscalité des affaires à ajouter.",
-     "num": "",
-     "cle": "I-CF1737"
-    }
-   ]
   }
  ],
  "actus": [
+  {
+   "id": "2027-01-02-tva-cibs",
+   "date": "2027-01-02",
+   "titre": "TVA : depuis le 1er janvier, les règles ont quitté le CGI pour le code des impositions sur les biens et services",
+   "source": "https://www.dikoo.fr/actualites/tva-et-code-des-impositions-l-ordonnance-n-2026-671-du-27-juillet-2026-ajuste-le",
+   "sourceTitre": "Dikoo — ordonnance n° 2026-671 (lu par extraits)",
+   "theme": "procedure",
+   "resume": "<p>Le transfert des règles de TVA vers le <b>code des impositions sur les biens et services<\/b> (CIBS) a pris effet le <b>1er janvier 2027<\/b>. Prévu d'abord au 1er septembre 2026, il avait été reporté par l'<span class=\"ref\">ordonnance n° 2026-671 du 27 juillet 2026<\/span>. La recodification est présentée comme faite à droit constant.<\/p><p>La loi de finances complète l'opération. Son <span class=\"ref\">article 62<\/span> ratifie les deux ordonnances et corrige des oublis : option pour les opérations bancaires, baux conférant un droit réel, exigibilité de la taxe dans les ventes d'immeubles à construire.<\/p><p>Selon les commentaires consultés, deux garanties accompagnent la bascule :<\/p><ul><li>les anciennes références au CGI restent admises sur les factures jusqu'au <b>30 juin 2028<\/b> ; des articles plus anciens citent encore le 31 décembre 2027 ;<\/li><li>la doctrine publiée sur les articles du CGI reste opposable pour les articles qui les reprennent.<\/li><\/ul><p>Pour la franchise en base, la référence devient l'<span class=\"ref\">article L. 233-3 du CIBS<\/span>, au lieu de l'article 293 B du CGI. Nous n'avons pas pu ouvrir les textes officiels : ces points sont à contrôler sur Légifrance.<\/p>",
+   "refs": [
+    "Ordonnance n° 2026-671 du 27 juillet 2026",
+    "Ordonnance n° 2025-1247 du 17 décembre 2025",
+    "Loi n° 2026-1330, art. 62"
+   ],
+   "retenir": "Viser le CIBS dans les actes et consultations de TVA rédigés en 2027, conserver une table de concordance avec le CGI et vérifier que chaque option ancienne trouve son équivalent.",
+   "amdts": [
+    "art. 62",
+    "CIBS"
+   ],
+   "cards": [
+    {
+     "q": "Faut-il modifier toutes les factures dès janvier ?",
+     "a": "<p>Non, selon les commentaires consultés : les références au CGI restent admises jusqu'au 30 juin 2028. Mieux vaut toutefois mettre à jour les modèles dès maintenant, car les logiciels, les conditions générales et les contrats sont souvent révisés en même temps. La facturation électronique suit un calendrier distinct.<\/p>"
+    },
+    {
+     "q": "Un rescrit obtenu sous le CGI garde-t-il sa valeur ?",
+     "a": "<p>En principe oui. L'ordonnance de juillet 2026 prévoirait que l'interprétation donnée sur un article du CGI transféré vaut pour l'article du CIBS qui le reprend. Il faut donc vérifier que la règle a bien été reprise à l'identique, puis garder au dossier la correspondance entre les deux textes.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Jusqu'à quand les références au CGI seraient-elles admises sur les factures ?",
+     "o": [
+      "31 décembre 2026",
+      "1er septembre 2027",
+      "30 juin 2028",
+      "31 décembre 2030"
+     ],
+     "c": 2,
+     "e": "Cette date, reportée par l'ordonnance du 27 juillet 2026, est à vérifier sur Légifrance."
+    },
+    {
+     "q": "Quel article de la loi de finances ratifie les ordonnances de recodification ?",
+     "o": [
+      "L'article 62",
+      "L'article 105 du texte définitif",
+      "L'article 2",
+      "L'article 81"
+     ],
+     "c": 0,
+     "e": "L'article 62 ratifie les ordonnances du 17 décembre 2025 et du 27 juillet 2026."
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-factures-sanctions",
+   "date": "2027-01-02",
+   "titre": "Facturation électronique : la promesse de non-sanction visait 2026, et aucun texte ne la prolonge",
+   "source": "https://www.legifiscal.fr/actualites-fiscales/4819-change-2027-ir-donations-lmnp-tva-facturation-electronique.html",
+   "sourceTitre": "LégiFiscal (lu par extraits)",
+   "theme": "procedure",
+   "resume": "<p>Toutes les entreprises doivent pouvoir recevoir des factures électroniques depuis le <b>1er septembre 2026<\/b>. Les grandes entreprises et les ETI doivent aussi en émettre depuis cette date ; les PME et microentreprises y seront tenues le <b>1er septembre 2027<\/b>.<\/p><p>L'administration avait promis de ne pas sanctionner les retards de 2026. LégiFiscal ne relève <b>aucun texte officiel<\/b> prolongeant cette tolérance, malgré la demande de députés fin décembre. Le guide de la DGFiP mis à jour en décembre annoncerait plutôt un examen au cas par cas des démarches engagées. Les sites spécialisés l'interprètent différemment.<\/p><p>Les amendes citées sont les suivantes :<\/p><ul><li>absence de plateforme de réception : <b>500 €<\/b> après une mise en demeure restée sans effet pendant trois mois, puis 1 000 € par trimestre ;<\/li><li>facture non émise au format électronique : <b>50 €<\/b> par facture, dans la limite de 15 000 € par an.<\/li><\/ul><p>Les dispenses votées à l'Assemblée en novembre sont tombées avec le rejet du texte, et nous ne les retrouvons pas dans la loi définitive.<\/p>",
+   "refs": [
+    "CGI, art. 1737, III",
+    "Guide DGFiP, décembre 2026"
+   ],
+   "retenir": "Faire désigner sans attendre une plateforme agréée par les clients en retard et conserver la preuve des démarches, car la bienveillance annoncée pour 2026 n'est pas garantie en 2027.",
+   "amdts": [
+    "I-1729",
+    "Facturation électronique"
+   ],
+   "cards": [
+    {
+     "q": "Une PME risque-t-elle une amende pour ses factures émises en janvier ?",
+     "a": "<p>Pas au titre de l'émission électronique, qui ne s'impose à elle que le 1er septembre 2027. En revanche, l'obligation de réception s'applique déjà. Une PME sans plateforme agréée s'expose donc à une mise en demeure, puis à une amende si elle ne régularise pas dans les trois mois.<\/p>"
+    },
+    {
+     "q": "Peut-on opposer la tolérance à l'administration ?",
+     "a": "<p>C'est incertain. LégiFiscal la présente comme réservée aux entreprises de bonne foi et non opposable. Il est donc prudent de constituer un dossier : contrat ou devis de plateforme, échanges avec l'éditeur, calendrier de mise en conformité et incidents techniques rencontrés.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle amende est citée pour une facture non émise au format électronique ?",
+     "o": [
+      "15 € par facture",
+      "50 € par facture",
+      "500 € par facture",
+      "1 000 € par trimestre"
+     ],
+     "c": 1,
+     "e": "Le total annuel est plafonné à 15 000 €."
+    },
+    {
+     "q": "Quand les PME devront-elles émettre des factures électroniques ?",
+     "o": [
+      "Le 1er janvier 2027",
+      "Le 1er avril 2027",
+      "Le 31 décembre 2027, après la tolérance",
+      "Le 1er septembre 2027"
+     ],
+     "c": 3,
+     "e": "La réception est obligatoire pour toutes les entreprises depuis le 1er septembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-indemnites-48900",
+   "date": "2027-01-02",
+   "titre": "Indemnités de rupture : le plafond passe à 48 900 € pour les sommes versées en 2027",
+   "source": "https://www.dairia-avocats.com/blog/lfss-loi-finances-2027-changements-employeur-1er-janvier",
+   "sourceTitre": "Dairia Avocats (lu par extraits)",
+   "theme": "salaries",
+   "resume": "<p>L'<span class=\"ref\">article 2<\/span> de la loi de finances n'exonère les indemnités de rupture que dans la limite d'un plafond annuel de la sécurité sociale. Le texte retient le plafond <b>en vigueur à la date du versement<\/b>. Il faut donc distinguer deux montants :<\/p><ul><li><b>48 060 €<\/b> pour une somme versée en 2026 ;<\/li><li><b>48 900 €<\/b> pour une somme versée en 2027, le plafond mensuel étant porté à 4 075 €.<\/li><\/ul><p>Cette règle complète nos fiches précédentes, qui ne citaient que le montant de 2026. L'écart est de 840 €. Il ne justifie pas à lui seul de décaler un paiement, mais il compte dans le calcul du net.<\/p><p>Le cabinet Dairia signale une différence entre impôt et cotisations : la loi de financement de la sécurité sociale prévoirait une dérogation pour certains départs liés à un <b>plan de sauvegarde de l'emploi<\/b>, sans équivalent dans la loi de finances. Une même indemnité pourrait alors être traitée différemment par l'administration fiscale et par l'Urssaf. Ce point est à vérifier dans les deux lois publiées.<\/p>",
+   "refs": [
+    "Loi n° 2026-1330, art. 2",
+    "CGI, art. 80 duodecies",
+    "CSS, art. L. 241-3"
+   ],
+   "retenir": "Retenir le plafond de l'année du versement, soit 48 900 € en 2027, et calculer séparément l'impôt et les cotisations, surtout pour les départs inscrits dans un plan de sauvegarde.",
+   "amdts": [
+    "80 duodecies",
+    "Révocation des dirigeants"
+   ],
+   "cards": [
+    {
+     "q": "Quel plafond pour une rupture signée en 2026 mais payée en janvier 2027 ?",
+     "a": "<p>Pour l'impôt, le texte se réfère au plafond en vigueur à la date du versement : ce serait donc 48 900 €. La date de signature n'est pas le critère retenu par cet article. Pour les cotisations, la règle d'entrée en vigueur est différente et doit être contrôlée dans la loi de financement.<\/p>"
+    },
+    {
+     "q": "Le même montant vaut-il pour un dirigeant révoqué ?",
+     "a": "<p>Oui dans son principe : la loi ramène aussi à un seul plafond l'exonération applicable en cas de cessation forcée des fonctions d'un mandataire social, contre trois auparavant. Il reste à vérifier le caractère forcé du départ, la qualification des sommes et la date exacte de leur mise à disposition.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle date détermine le plafond applicable pour l'impôt ?",
+     "o": [
+      "La signature de la convention",
+      "La date du versement",
+      "La notification de la rupture du contrat",
+      "La clôture de l'exercice"
+     ],
+     "c": 1,
+     "e": "L'article 2 vise le plafond en vigueur à la date du versement des indemnités."
+    },
+    {
+     "q": "Quel est le plafond annuel de la sécurité sociale en 2027 ?",
+     "o": [
+      "48 060 €",
+      "47 100 €",
+      "50 000 €",
+      "48 900 €"
+     ],
+     "c": 3,
+     "e": "Il correspond à douze fois le plafond mensuel de 4 075 €."
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-decret-rgdu",
+   "date": "2027-01-02",
+   "titre": "Réduction générale de cotisations : le décret n° 2026-1364 fixe les paramètres de 2027",
+   "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+   "sourceTitre": "Légifrance — décret n° 2026-1364 (repéré par ses extraits, page non consultée)",
+   "theme": "salaries",
+   "resume": "<p>Le <span class=\"ref\">décret n° 2026-1364 du 30 décembre 2026<\/span>, publié au Journal officiel du 31 décembre, règle plusieurs paramètres de la paie pour les périodes d'emploi courant à compter du <b>1er janvier 2027<\/b>.<\/p><ul><li>La cotisation patronale maladie du régime général passe de 13 % à <b>12,93 %<\/b>, en contrepartie d'une hausse de la cotisation accidents du travail.<\/li><li>Le paramètre Tdelta de la réduction générale passe de 0,3781 à <b>0,3778<\/b>, ou de 0,3821 à <b>0,3818<\/b> selon la contribution au logement due par l'employeur.<\/li><li>Le seuil de sortie reste fixé à trois fois le Smic applicable au 1er janvier 2026.<\/li><\/ul><p>L'effet est limité, mais ce gel du Smic de référence réduit peu à peu le nombre de salaires éligibles.<\/p><p>En revanche, les extraits consultés ne mentionnent pas l'<b>épargne salariale<\/b>. Or la loi n° 2026-1331 l'intègre au calcul dès janvier, dans des limites qu'un décret doit préciser. Nous n'avons pas trouvé ce second texte : la réserve formulée hier demeure.<\/p>",
+   "refs": [
+    "Décret n° 2026-1364 du 30 décembre 2026",
+    "Loi n° 2026-1331 du 30 décembre 2026",
+    "CSS, art. L. 241-13"
+   ],
+   "retenir": "Mettre à jour le paramétrage de la paie de janvier, mais prévoir une régularisation pour l'intéressement, la participation et l'abondement tant que le décret qui doit les encadrer n'est pas identifié.",
+   "amdts": [
+    "Partage de la valeur"
+   ],
+   "cards": [
+    {
+     "q": "Peut-on déjà chiffrer l'effet de l'intéressement sur la réduction ?",
+     "a": "<p>Seulement à titre de simulation. La loi pose le principe, mais les sommes retenues et leurs limites relèvent d'un décret que nous n'avons pas identifié. Une fourchette peut être présentée au client, en signalant que le calcul annuel permettra une régularisation au cours de l'année 2027.<\/p>"
+    },
+    {
+     "q": "Pourquoi le seuil de trois Smic mérite-t-il une attention particulière ?",
+     "a": "<p>Parce qu'il reste calculé sur le Smic du 1er janvier 2026, alors que celui-ci a augmenté depuis. Un salaire légèrement supérieur au seuil fait perdre la réduction. L'ajout de l'épargne salariale dans la rémunération de référence pourrait rendre ce franchissement plus fréquent.<\/p>"
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel Smic sert de référence au seuil de sortie en 2027 ?",
+     "o": [
+      "Celui du 1er janvier 2026",
+      "Celui du mois de paie",
+      "Celui du 1er décembre 2026, revalorisé",
+      "Celui du 1er janvier 2027"
+     ],
+     "c": 0,
+     "e": "Le décret maintient le seuil à trois fois le Smic applicable au 1er janvier 2026."
+    },
+    {
+     "q": "Quel point n'apparaît pas dans les extraits consultés du décret ?",
+     "o": [
+      "Le taux maladie",
+      "La date d'application aux périodes d'emploi",
+      "L'épargne salariale",
+      "Le paramètre Tdelta"
+     ],
+     "c": 2,
+     "e": "La loi renvoie les limites applicables à un décret que nous n'avons pas trouvé."
+    }
+   ]
+  },
   {
    "id": "2027-01-01-loi-publiee",
    "date": "2027-01-01",
